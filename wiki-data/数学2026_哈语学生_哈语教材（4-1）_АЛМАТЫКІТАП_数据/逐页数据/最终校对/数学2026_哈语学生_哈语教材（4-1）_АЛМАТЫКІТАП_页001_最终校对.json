@@ -1,0 +1,816 @@
+{
+  "page": 1,
+  "pdf_page_number": 1,
+  "width": 1190,
+  "height": 1684,
+  "lines": [
+    {
+      "id": "0",
+      "text": "СЫНЫП",
+      "bbox": [
+        522,
+        275,
+        665,
+        314
+      ],
+      "poly": [
+        [
+          522,
+          275
+        ],
+        [
+          665,
+          275
+        ],
+        [
+          665,
+          314
+        ],
+        [
+          522,
+          314
+        ]
+      ],
+      "score": 0.5701043605804443,
+      "raw_text": "СЫНЫП",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "1",
+      "text": "МАТЕМАТИКА",
+      "bbox": [
+        66,
+        366,
+        1115,
+        552
+      ],
+      "poly": [
+        [
+          66,
+          371
+        ],
+        [
+          1114,
+          366
+        ],
+        [
+          1115,
+          548
+        ],
+        [
+          67,
+          552
+        ]
+      ],
+      "score": 0.6611407995223999,
+      "raw_text": "МАТЕМАТИКА",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "2",
+      "text": "",
+      "bbox": [
+        341,
+        536,
+        482,
+        583
+      ],
+      "poly": [
+        [
+          341,
+          539
+        ],
+        [
+          481,
+          536
+        ],
+        [
+          482,
+          580
+        ],
+        [
+          343,
+          583
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "3",
+      "text": "",
+      "bbox": [
+        295,
+        832,
+        400,
+        967
+      ],
+      "poly": [
+        [
+          330,
+          832
+        ],
+        [
+          400,
+          945
+        ],
+        [
+          365,
+          967
+        ],
+        [
+          295,
+          853
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        444,
+        837,
+        498,
+        949
+      ],
+      "poly": [
+        [
+          458,
+          837
+        ],
+        [
+          498,
+          842
+        ],
+        [
+          484,
+          949
+        ],
+        [
+          444,
+          944
+        ]
+      ],
+      "score": 0.2783978283405304,
+      "raw_text": "6",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        808,
+        842,
+        917,
+        974
+      ],
+      "poly": [
+        [
+          808,
+          950
+        ],
+        [
+          880,
+          842
+        ],
+        [
+          917,
+          866
+        ],
+        [
+          845,
+          974
+        ]
+      ],
+      "score": 0.34981971979141235,
+      "raw_text": "79",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        723,
+        847,
+        765,
+        944
+      ],
+      "poly": [
+        [
+          723,
+          850
+        ],
+        [
+          756,
+          847
+        ],
+        [
+          765,
+          941
+        ],
+        [
+          732,
+          944
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        837,
+        1151,
+        849,
+        1158
+      ],
+      "poly": [
+        [
+          837,
+          1151
+        ],
+        [
+          849,
+          1151
+        ],
+        [
+          849,
+          1158
+        ],
+        [
+          837,
+          1158
+        ]
+      ],
+      "score": 0.687934935092926,
+      "raw_text": "o",
+      "review_decision": "localized_math_region",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        786,
+        1164,
+        801,
+        1172
+      ],
+      "poly": [
+        [
+          786,
+          1164
+        ],
+        [
+          801,
+          1164
+        ],
+        [
+          801,
+          1172
+        ],
+        [
+          786,
+          1172
+        ]
+      ],
+      "score": 0.9030713438987732,
+      "raw_text": "6",
+      "review_decision": "localized_math_region",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "9",
+      "text": "",
+      "bbox": [
+        814,
+        1163,
+        827,
+        1171
+      ],
+      "poly": [
+        [
+          814,
+          1163
+        ],
+        [
+          827,
+          1163
+        ],
+        [
+          827,
+          1171
+        ],
+        [
+          814,
+          1171
+        ]
+      ],
+      "score": 0.397027850151062,
+      "raw_text": "Z",
+      "review_decision": "localized_math_region",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "10",
+      "text": "",
+      "bbox": [
+        838,
+        1161,
+        853,
+        1173
+      ],
+      "poly": [
+        [
+          838,
+          1161
+        ],
+        [
+          853,
+          1161
+        ],
+        [
+          853,
+          1173
+        ],
+        [
+          838,
+          1173
+        ]
+      ],
+      "score": 0.5145943760871887,
+      "raw_text": "V",
+      "review_decision": "localized_math_region",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        763,
+        1178,
+        778,
+        1186
+      ],
+      "poly": [
+        [
+          763,
+          1178
+        ],
+        [
+          778,
+          1178
+        ],
+        [
+          778,
+          1186
+        ],
+        [
+          763,
+          1186
+        ]
+      ],
+      "score": 0.7162558436393738,
+      "raw_text": "X",
+      "review_decision": "localized_math_region",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "12",
+      "text": "",
+      "bbox": [
+        811,
+        1174,
+        833,
+        1186
+      ],
+      "poly": [
+        [
+          811,
+          1174
+        ],
+        [
+          833,
+          1174
+        ],
+        [
+          833,
+          1186
+        ],
+        [
+          811,
+          1186
+        ]
+      ],
+      "score": 0.8903229832649231,
+      "raw_text": "8",
+      "review_decision": "localized_math_region",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "13",
+      "text": "",
+      "bbox": [
+        838,
+        1173,
+        857,
+        1185
+      ],
+      "poly": [
+        [
+          838,
+          1173
+        ],
+        [
+          857,
+          1173
+        ],
+        [
+          857,
+          1185
+        ],
+        [
+          838,
+          1185
+        ]
+      ],
+      "score": 0.34919872879981995,
+      "raw_text": "4",
+      "review_decision": "localized_math_region",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "15",
+      "text": "6 см",
+      "bbox": [
+        956,
+        1185,
+        989,
+        1205
+      ],
+      "poly": [
+        [
+          956,
+          1191
+        ],
+        [
+          986,
+          1185
+        ],
+        [
+          989,
+          1198
+        ],
+        [
+          959,
+          1205
+        ]
+      ],
+      "score": 0.8757857084274292,
+      "raw_text": "CM",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        222,
+        1192,
+        332,
+        1267
+      ],
+      "poly": [
+        [
+          222,
+          1243
+        ],
+        [
+          318,
+          1192
+        ],
+        [
+          332,
+          1216
+        ],
+        [
+          235,
+          1267
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "14",
+      "text": "",
+      "bbox": [
+        815,
+        1188,
+        836,
+        1198
+      ],
+      "poly": [
+        [
+          815,
+          1188
+        ],
+        [
+          836,
+          1188
+        ],
+        [
+          836,
+          1198
+        ],
+        [
+          815,
+          1198
+        ]
+      ],
+      "score": 0.9993284940719604,
+      "raw_text": "8",
+      "review_decision": "localized_math_region",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "17",
+      "text": "1-бөлім",
+      "bbox": [
+        73,
+        1438,
+        243,
+        1490
+      ],
+      "poly": [
+        [
+          73,
+          1438
+        ],
+        [
+          243,
+          1438
+        ],
+        [
+          243,
+          1490
+        ],
+        [
+          73,
+          1490
+        ]
+      ],
+      "score": 0.9839507341384888,
+      "raw_text": "1-бөлім",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "19",
+      "text": "ТОР",
+      "bbox": [
+        989,
+        1478,
+        1105,
+        1540
+      ],
+      "poly": [
+        [
+          989,
+          1497
+        ],
+        [
+          1097,
+          1478
+        ],
+        [
+          1105,
+          1521
+        ],
+        [
+          997,
+          1540
+        ]
+      ],
+      "score": 0.8288872241973877,
+      "raw_text": "TOP",
+      "review_decision": "main_scan_adjudication"
+    },
+    {
+      "id": "18",
+      "text": "",
+      "bbox": [
+        948,
+        1500,
+        1144,
+        1655
+      ],
+      "poly": [
+        [
+          973,
+          1500
+        ],
+        [
+          1144,
+          1534
+        ],
+        [
+          1119,
+          1655
+        ],
+        [
+          948,
+          1622
+        ]
+      ],
+      "score": 0.23904062807559967,
+      "raw_text": "O",
+      "review_decision": "two_rounds_agree"
+    },
+    {
+      "id": "20",
+      "text": "АЛМАТЫКІТАП",
+      "bbox": [
+        471,
+        1586,
+        721,
+        1615
+      ],
+      "poly": [
+        [
+          471,
+          1586
+        ],
+        [
+          721,
+          1586
+        ],
+        [
+          721,
+          1615
+        ],
+        [
+          471,
+          1615
+        ]
+      ],
+      "score": 0.9524700045585632,
+      "raw_text": "АЛМАТЫКИТАП",
+      "review_decision": "main_scan_adjudication"
+    },
+    {
+      "id": "math_1",
+      "text": "0\n7 8 9 ÷\n4 8 6 ×\n1 2 9 +\n0 · + −",
+      "bbox": [
+        747,
+        1143,
+        884,
+        1241
+      ],
+      "source_graphic": true,
+      "source_line_ids": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "poly": [
+        [
+          747,
+          1143
+        ],
+        [
+          884,
+          1143
+        ],
+        [
+          884,
+          1241
+        ],
+        [
+          747,
+          1241
+        ]
+      ],
+      "origin": "main_reviewed_math_region"
+    },
+    {
+      "id": "add_1",
+      "text": "4",
+      "bbox": [
+        549,
+        137,
+        639,
+        261
+      ],
+      "poly": [
+        [
+          549,
+          137
+        ],
+        [
+          639,
+          137
+        ],
+        [
+          639,
+          261
+        ],
+        [
+          549,
+          261
+        ]
+      ],
+      "source_graphic": true,
+      "origin": "proofreading_addition",
+      "adjudication": {
+        "text": "4",
+        "bbox": [
+          549,
+          137,
+          639,
+          261
+        ],
+        "agreement": "two_rounds"
+      }
+    },
+    {
+      "id": "add_2",
+      "text": "7 см",
+      "bbox": [
+        905,
+        1228,
+        957,
+        1255
+      ],
+      "poly": [
+        [
+          905,
+          1228
+        ],
+        [
+          957,
+          1228
+        ],
+        [
+          957,
+          1255
+        ],
+        [
+          905,
+          1255
+        ]
+      ],
+      "source_graphic": true,
+      "origin": "proofreading_addition",
+      "adjudication": {
+        "text": "7 см",
+        "bbox": [
+          905,
+          1228,
+          957,
+          1255
+        ],
+        "agreement": "two_rounds"
+      }
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        747,
+        1143,
+        884,
+        1241
+      ],
+      "transcription": "0\n7 8 9 ÷\n4 8 6 ×\n1 2 9 +\n0 · + −",
+      "reason": "Мұқабадағы төңкерілген калькулятордың таңбалары толық аймақпен берілді; кескін 180° бұрылып тексерілді.",
+      "adjudication_key": "M001:0:0",
+      "reviewer_transcription": "0\n7 8 9 ÷\n4 8 6 ×\n1 2 9 +\n0 · + −"
+    }
+  ],
+  "uncertainties": [
+    "Мұқабадағы калькулятордың ұсақ цифрлары көмескі: екінші қатардың ортаңғы цифры 8-ге, үшінші қатардың оң жақ цифры 9-ға ұқсайды; суреттегі пішіндері сақталды."
+  ],
+  "review": {
+    "rounds": 2,
+    "independent_image_proofreading": true,
+    "main_adjudication": "source_crop_comparison",
+    "source_preserved": true
+  }
+}

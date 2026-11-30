@@ -1,0 +1,10 @@
+{
+  "whole_logical_line_fitting": "Avoid incorrect word-to-ink matching after OCR repair.",
+  "source_crop_detection": "PP-DocLayout-S plus saturated dense illustration components and reviewed formula regions. Entropy-based crops disabled after they misidentified prose as artwork.",
+  "toc_numbers": "Localized original page-number glyphs on PDF167–169 prevent width distortion.",
+  "body": "Visible embedded Unicode text and vector panels/rules/empty squares; complex math and illustrations localized image crops.",
+  "limits": "Font approximations remain; two-dimensional math copying is linearized; microtext uncertainties retained.",
+  "colophon": "PDF170 original two-column layout preserved; mixed roman/italic word fitting and original localized QR crop retained.",
+  "currency_font_fallback": "DejaVu Sans fallback for glyphs absent from matching body font, including currency symbols.",
+  "blank_answer_areas": "27 localized formula rows on PDF40/63/64/87/106/116/137 preserve exact empty-box and operator positions; two empty rounded fields on PDF158 are vector outlines."
+}

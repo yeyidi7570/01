@@ -1,0 +1,223 @@
+{
+  "book": "数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП",
+  "source_drive_file_id": "1xEf3ztB6LV-rBNoaWNTPoYSU97TDIi78",
+  "source_pdf_sha256": "3fa35838314afdad9cbdeeb1a2b8075011f2b7d3e9d030d1605114a83823d9af",
+  "page_count": 172,
+  "page_geometry": {
+    "image": [
+      1190,
+      1684
+    ],
+    "pdf_points": [
+      594.96,
+      841.92
+    ],
+    "orientation": "portrait",
+    "spread": "single-page; no split required"
+  },
+  "models": {
+    "det": "PP-OCRv5_mobile_det",
+    "rec": "cyrillic_PP-OCRv5_mobile_rec",
+    "layout": "PP-DocLayout-S",
+    "cached_official_models_reused": true
+  },
+  "proofreading": {
+    "rounds": 2,
+    "reviewers_per_round": 6,
+    "second_round_new_agents": true,
+    "second_round_inputs": [
+      "original scan images",
+      "raw OCR"
+    ],
+    "first_round_results_withheld_from_second_round": true,
+    "all_pages_direct_scan_review": true,
+    "main_adjudication": "Original source crops compared for every non-spatial disagreement; spatial fragments replaced only within complete source-reviewed math regions. Two uncovered prose fragments retained after source comparison.",
+    "source_crop_decisions": 654,
+    "source_uncertainties": 16,
+    "source_wording_errors_preserved": true,
+    "agent_assignments": [
+      {
+        "round": 1,
+        "agent": "/root/math26p1_a1",
+        "pdf_pages": [
+          1,
+          29
+        ]
+      },
+      {
+        "round": 1,
+        "agent": "/root/math26p1_a2",
+        "pdf_pages": [
+          30,
+          58
+        ]
+      },
+      {
+        "round": 1,
+        "agent": "/root/math26p1_a3",
+        "pdf_pages": [
+          59,
+          87
+        ]
+      },
+      {
+        "round": 1,
+        "agent": "/root/math26p1_a4",
+        "pdf_pages": [
+          88,
+          116
+        ]
+      },
+      {
+        "round": 1,
+        "agent": "/root/math26p1_a5",
+        "pdf_pages": [
+          117,
+          145
+        ]
+      },
+      {
+        "round": 1,
+        "agent": "/root/math26p1_a6",
+        "pdf_pages": [
+          146,
+          172
+        ]
+      },
+      {
+        "round": 2,
+        "agent": "/root/math26p1_b1",
+        "pdf_pages": [
+          1,
+          29
+        ]
+      },
+      {
+        "round": 2,
+        "agent": "/root/math26p1_b2",
+        "pdf_pages": [
+          30,
+          58
+        ]
+      },
+      {
+        "round": 2,
+        "agent": "/root/math26p1_b3",
+        "pdf_pages": [
+          59,
+          87
+        ]
+      },
+      {
+        "round": 2,
+        "agent": "/root/math26p1_b4",
+        "pdf_pages": [
+          88,
+          116
+        ]
+      },
+      {
+        "round": 2,
+        "agent": "/root/math26p1_b5",
+        "pdf_pages": [
+          117,
+          145
+        ]
+      },
+      {
+        "round": 2,
+        "agent": "/root/math26p1_b6",
+        "pdf_pages": [
+          146,
+          172
+        ]
+      }
+    ]
+  },
+  "scope": "whole-book OCR delivery; no formal lesson/module semantic segmentation; no answers added",
+  "conversion_started_at_utc": "2026-11-30T04:33:56.951056+00:00",
+  "process_recorded_at_utc": "2026-11-30T04:56:35.406409+00:00",
+  "repository_base_commit": "13ff3fa5d1cb5b9da6fc25883450b085ff9ea404",
+  "original_file_unchanged": true,
+  "font_unicode_check": {
+    "tested_characters": "ӘҒҚҢӨҰҮҺІ әғқңөұүһі",
+    "embedded_and_extracted_exactly": true,
+    "fonts": [
+      "Liberation Serif",
+      "Open Sans",
+      "DejaVu Sans"
+    ]
+  },
+  "character_checks": {
+    "latin_prose_subitem_prefixes_normalized_to_cyrillic": 15,
+    "known_kazakh_words_and_metric_units_checked": true,
+    "formula_variables_and_explicit_latin_names_preserved": true,
+    "mixed_script_prose_words_unresolved": [],
+    "formula_exceptions_retained": [
+      [
+        "152.json",
+        "math_2",
+        "vқашықтау"
+      ],
+      [
+        "152.json",
+        "math_3",
+        "vқашықтау"
+      ],
+      [
+        "152.json",
+        "math_4",
+        "vқашықтау"
+      ],
+      [
+        "146.json",
+        "math_3",
+        "vжақ"
+      ],
+      [
+        "146.json",
+        "math_4",
+        "vжақ"
+      ],
+      [
+        "146.json",
+        "math_5",
+        "vжақ"
+      ],
+      [
+        "149.json",
+        "math_2",
+        "t_кезд"
+      ],
+      [
+        "133.json",
+        "math_1",
+        "vбірл"
+      ],
+      [
+        "133.json",
+        "math_2",
+        "vбірл"
+      ],
+      [
+        "133.json",
+        "math_3",
+        "vбірл"
+      ],
+      [
+        "074.json",
+        "math_4",
+        "V_текше"
+      ]
+    ],
+    "formula_exception_reason": "Latin mathematical variable followed by a Kazakh subscript; explicitly permitted, not prose homoglyph contamination."
+  },
+  "completed_at_utc": "2026-11-30T05:11:20.495068+00:00",
+  "validation": {
+    "pages": 172,
+    "all_fonts_embedded": true,
+    "final_copy_line_mismatches": 0,
+    "visible_pdf_text_on_all_168_noncover_nonblank_pages": true,
+    "paired_visual_overviews_all_pages_reviewed": true
+  }
+}
