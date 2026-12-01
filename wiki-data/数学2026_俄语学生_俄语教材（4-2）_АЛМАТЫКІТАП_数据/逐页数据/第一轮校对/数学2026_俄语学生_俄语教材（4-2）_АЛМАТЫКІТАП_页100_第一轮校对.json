@@ -1,0 +1,47 @@
+{
+  "page": 100,
+  "corrections": {
+    "3": "Не",
+    "4": "выполняя",
+    "9": "го",
+    "14": "свои",
+    "17": "РАССУЖДАЙ!",
+    "20": "для",
+    "28": "Придумай",
+    "33": "РАССУЖДАЙ!",
+    "38": "и",
+    "41": "с",
+    "50": ""
+  },
+  "additions": [
+    {
+      "bbox": [
+        183,
+        713,
+        218,
+        758
+      ],
+      "text": "6",
+      "reason": "Видимый печатный текст без строки OCR"
+    },
+    {
+      "bbox": [
+        183,
+        1139,
+        218,
+        1183
+      ],
+      "text": "7",
+      "reason": "Видимый печатный текст без строки OCR"
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "source_images_directly_viewed": true,
+    "reviewer": "Codex /root/ru42_a2",
+    "reviewer_type": "AI",
+    "printed_page_label": 98
+  }
+}

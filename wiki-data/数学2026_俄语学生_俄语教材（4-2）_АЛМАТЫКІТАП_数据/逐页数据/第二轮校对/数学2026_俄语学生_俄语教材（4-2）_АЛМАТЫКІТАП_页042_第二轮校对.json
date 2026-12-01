@@ -1,0 +1,54 @@
+{
+  "page": 42,
+  "corrections": {
+    "0": "УРОК",
+    "7": "",
+    "11": "",
+    "12": "",
+    "16": "а) Сколько треугольников изображено",
+    "29": "256 500 : 27",
+    "42": "но на",
+    "45": "палочки так, чтобы получилось пять"
+  },
+  "additions": [
+    {
+      "bbox": [
+        183,
+        944,
+        216,
+        989
+      ],
+      "text": "2",
+      "reason": "Пропущено OCR."
+    },
+    {
+      "bbox": [
+        184,
+        1263,
+        216,
+        1308
+      ],
+      "text": "3",
+      "reason": "Пропущено OCR."
+    },
+    {
+      "bbox": [
+        180,
+        1594,
+        216,
+        1638
+      ],
+      "text": "4",
+      "reason": "Пропущено OCR."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "source_images_directly_viewed": true,
+    "reviewer": "Codex /root/ru42_b1",
+    "reviewer_type": "AI",
+    "printed_page_label": "40"
+  }
+}

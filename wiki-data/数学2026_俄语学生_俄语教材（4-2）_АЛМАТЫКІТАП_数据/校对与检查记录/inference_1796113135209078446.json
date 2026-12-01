@@ -1,0 +1,4774 @@
+{
+  "stage": "inference",
+  "processed_pdf_pages": [
+    1,
+    61,
+    121,
+    2,
+    62,
+    122,
+    3,
+    63,
+    123,
+    4,
+    64,
+    124,
+    5,
+    65,
+    125,
+    6,
+    66,
+    126,
+    7,
+    67,
+    127,
+    8,
+    68,
+    128,
+    9,
+    69,
+    129,
+    10,
+    70,
+    130,
+    11,
+    71,
+    131,
+    12,
+    72,
+    132,
+    13,
+    73,
+    133,
+    14,
+    74,
+    134,
+    15,
+    75,
+    135,
+    16,
+    76,
+    136,
+    17,
+    77,
+    137,
+    18,
+    78,
+    138,
+    19,
+    79,
+    139,
+    20,
+    80,
+    140,
+    21,
+    81,
+    141,
+    22,
+    82,
+    142,
+    23,
+    83,
+    143,
+    24,
+    84,
+    144,
+    25,
+    85,
+    145,
+    26,
+    86,
+    146,
+    27,
+    87,
+    147,
+    28,
+    88,
+    148,
+    29,
+    89,
+    149,
+    30,
+    90,
+    150,
+    31,
+    91,
+    151,
+    32,
+    92,
+    152,
+    33,
+    93,
+    153,
+    34,
+    94,
+    154,
+    35,
+    95,
+    155,
+    36,
+    96,
+    156,
+    37,
+    97,
+    157,
+    38,
+    98,
+    158,
+    39,
+    99,
+    159,
+    40,
+    100,
+    160,
+    41,
+    101,
+    161,
+    42,
+    102,
+    162,
+    43,
+    103,
+    163,
+    44,
+    104,
+    164,
+    45,
+    105,
+    165,
+    46,
+    106,
+    166,
+    47,
+    107,
+    167,
+    48,
+    108,
+    168,
+    49,
+    109,
+    169,
+    50,
+    110,
+    170,
+    51,
+    111,
+    171,
+    52,
+    112,
+    172,
+    53,
+    113,
+    173,
+    54,
+    114,
+    174,
+    55,
+    115,
+    175,
+    56,
+    116,
+    176,
+    57,
+    117,
+    177,
+    58,
+    118,
+    178,
+    59,
+    119,
+    179,
+    60,
+    120,
+    180
+  ],
+  "det_limit": 1800,
+  "worker_python": "/workspace/textbook-ocr/paddle-venv/bin/python",
+  "cache": "/workspace/textbook-ocr/paddle-cache",
+  "timeout_seconds": 180,
+  "retries": 1,
+  "page_results": [
+    {
+      "page": 1,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 1,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 61,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.676,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/061_raw_attempt0_1796112334729718812.log"
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.427,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/061_layout_attempt0_1796112334778515470.log"
+        }
+      ]
+    },
+    {
+      "page": 121,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.519,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/121_raw_attempt0_1796112338206222331.log"
+        }
+      ]
+    },
+    {
+      "page": 121,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.942,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/121_layout_attempt0_1796112342406666342.log"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 2,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 62,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.03,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/062_raw_attempt0_1796112344728188496.log"
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.092,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/062_layout_attempt0_1796112345350747061.log"
+        }
+      ]
+    },
+    {
+      "page": 122,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.924,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/122_raw_attempt0_1796112348444148664.log"
+        }
+      ]
+    },
+    {
+      "page": 122,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.641,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/122_layout_attempt0_1796112350759390125.log"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.614,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/003_raw_attempt0_1796112354401118259.log"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.393,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/003_layout_attempt0_1796112356369280825.log"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.268,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/063_raw_attempt0_1796112359762798339.log"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.396,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/063_layout_attempt0_1796112361015380943.log"
+        }
+      ]
+    },
+    {
+      "page": 123,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.22,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/123_raw_attempt0_1796112364413876134.log"
+        }
+      ]
+    },
+    {
+      "page": 123,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.491,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/123_layout_attempt0_1796112367032615600.log"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.109,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/004_raw_attempt0_1796112370524626871.log"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.838,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/004_layout_attempt0_1796112371635273108.log"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.228,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/064_raw_attempt0_1796112374474760587.log"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.981,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/064_layout_attempt0_1796112376634694918.log"
+        }
+      ]
+    },
+    {
+      "page": 124,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.759,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/124_raw_attempt0_1796112379616345331.log"
+        }
+      ]
+    },
+    {
+      "page": 124,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.636,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/124_layout_attempt0_1796112381703652532.log"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.981,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/005_raw_attempt0_1796112384340858611.log"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.844,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/005_layout_attempt0_1796112385376366709.log"
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.361,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/065_raw_attempt0_1796112388221468395.log"
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.783,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/065_layout_attempt0_1796112393322792993.log"
+        }
+      ]
+    },
+    {
+      "page": 125,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.39,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/125_raw_attempt0_1796112394583351445.log"
+        }
+      ]
+    },
+    {
+      "page": 125,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.732,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/125_layout_attempt0_1796112396107144351.log"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 6,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 66,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.829,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/066_raw_attempt0_1796112398844739627.log"
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.196,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/066_layout_attempt0_1796112401974647537.log"
+        }
+      ]
+    },
+    {
+      "page": 126,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.893,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/126_raw_attempt0_1796112405178556664.log"
+        }
+      ]
+    },
+    {
+      "page": 126,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.887,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/126_layout_attempt0_1796112405674756524.log"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.899,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/007_raw_attempt0_1796112408562410040.log"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.624,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/007_layout_attempt0_1796112410072571798.log"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.058,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/067_raw_attempt0_1796112412697743056.log"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.927,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/067_layout_attempt0_1796112414466403529.log"
+        }
+      ]
+    },
+    {
+      "page": 127,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.003,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/127_raw_attempt0_1796112417394452931.log"
+        }
+      ]
+    },
+    {
+      "page": 127,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.635,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/127_layout_attempt0_1796112418757040639.log"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.443,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/008_raw_attempt0_1796112421392852654.log"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.937,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/008_layout_attempt0_1796112423398587585.log"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.898,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/068_raw_attempt0_1796112426336546338.log"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.69,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/068_layout_attempt0_1796112426836925543.log"
+        }
+      ]
+    },
+    {
+      "page": 128,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.848,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/128_raw_attempt0_1796112429527933851.log"
+        }
+      ]
+    },
+    {
+      "page": 128,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.448,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/128_layout_attempt0_1796112434236097756.log"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.922,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/009_raw_attempt0_1796112436378365161.log"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.891,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/009_layout_attempt0_1796112437685278790.log"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.157,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/069_raw_attempt0_1796112440577519780.log"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.731,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/069_layout_attempt0_1796112443301658266.log"
+        }
+      ]
+    },
+    {
+      "page": 129,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.956,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/129_raw_attempt0_1796112446034435865.log"
+        }
+      ]
+    },
+    {
+      "page": 129,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.096,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/129_layout_attempt0_1796112446735147034.log"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.112,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/010_raw_attempt0_1796112449832269158.log"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.139,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/010_layout_attempt0_1796112451991349666.log"
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.415,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/070_raw_attempt0_1796112455131027457.log"
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.624,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/070_layout_attempt0_1796112455945282660.log"
+        }
+      ]
+    },
+    {
+      "page": 130,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.962,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/130_raw_attempt0_1796112458570182815.log"
+        }
+      ]
+    },
+    {
+      "page": 130,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.882,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/130_layout_attempt0_1796112461546741008.log"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.053,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/011_raw_attempt0_1796112464429793602.log"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.372,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/011_layout_attempt0_1796112464533605242.log"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.47,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/071_raw_attempt0_1796112466906449085.log"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.73,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/071_layout_attempt0_1796112470484202605.log"
+        }
+      ]
+    },
+    {
+      "page": 131,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.15,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/131_raw_attempt0_1796112473215349372.log"
+        }
+      ]
+    },
+    {
+      "page": 131,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.536,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/131_layout_attempt0_1796112474377461775.log"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.998,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/012_raw_attempt0_1796112476914571151.log"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.923,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/012_layout_attempt0_1796112479366614801.log"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.813,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/072_raw_attempt0_1796112482290445140.log"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.105,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/072_layout_attempt0_1796112482914570997.log"
+        }
+      ]
+    },
+    {
+      "page": 132,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.451,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/132_raw_attempt0_1796112486021147886.log"
+        }
+      ]
+    },
+    {
+      "page": 132,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.085,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/132_layout_attempt0_1796112488104390710.log"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.758,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/013_raw_attempt0_1796112491190569891.log"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.477,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/013_layout_attempt0_1796112491473083280.log"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.716,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/073_raw_attempt0_1796112493951073961.log"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.579,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/073_layout_attempt0_1796112497949673981.log"
+        }
+      ]
+    },
+    {
+      "page": 133,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.516,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/133_raw_attempt0_1796112500528947632.log"
+        }
+      ]
+    },
+    {
+      "page": 133,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.382,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/133_layout_attempt0_1796112500667518759.log"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.36,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/014_raw_attempt0_1796112503050687462.log"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.625,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/014_layout_attempt0_1796112506045470447.log"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.791,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/074_raw_attempt0_1796112508671724708.log"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.382,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/074_layout_attempt0_1796112510411548027.log"
+        }
+      ]
+    },
+    {
+      "page": 134,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.678,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/134_raw_attempt0_1796112513794847641.log"
+        }
+      ]
+    },
+    {
+      "page": 134,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.988,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/134_layout_attempt0_1796112515463338991.log"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.069,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/015_raw_attempt0_1796112518452958478.log"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.025,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/015_layout_attempt0_1796112519473836469.log"
+        }
+      ]
+    },
+    {
+      "page": 75,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.274,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/075_raw_attempt0_1796112522499653414.log"
+        }
+      ]
+    },
+    {
+      "page": 75,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.287,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/075_layout_attempt0_1796112526523041249.log"
+        }
+      ]
+    },
+    {
+      "page": 135,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.022,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/135_raw_attempt0_1796112529811457754.log"
+        }
+      ]
+    },
+    {
+      "page": 135,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.477,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/135_layout_attempt0_1796112530774524268.log"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.242,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/016_raw_attempt0_1796112534255594215.log"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.55,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/016_layout_attempt0_1796112536834186401.log"
+        }
+      ]
+    },
+    {
+      "page": 76,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.608,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/076_raw_attempt0_1796112540385970099.log"
+        }
+      ]
+    },
+    {
+      "page": 76,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.127,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/076_layout_attempt0_1796112542498504297.log"
+        }
+      ]
+    },
+    {
+      "page": 136,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.321,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/136_raw_attempt0_1796112545626007057.log"
+        }
+      ]
+    },
+    {
+      "page": 136,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.279,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/136_layout_attempt0_1796112547994707930.log"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.646,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/017_raw_attempt0_1796112551275727804.log"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.499,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/017_layout_attempt0_1796112552947650500.log"
+        }
+      ]
+    },
+    {
+      "page": 77,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.355,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/077_raw_attempt0_1796112556447397874.log"
+        }
+      ]
+    },
+    {
+      "page": 77,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.543,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/077_layout_attempt0_1796112558923082433.log"
+        }
+      ]
+    },
+    {
+      "page": 137,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.215,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/137_raw_attempt0_1796112562467343320.log"
+        }
+      ]
+    },
+    {
+      "page": 137,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.146,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/137_layout_attempt0_1796112563802831900.log"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 18,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 78,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.993,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/078_raw_attempt0_1796112566961345775.log"
+        }
+      ]
+    },
+    {
+      "page": 78,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.875,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/078_layout_attempt0_1796112568682644736.log"
+        }
+      ]
+    },
+    {
+      "page": 138,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.414,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/138_raw_attempt0_1796112571558169864.log"
+        }
+      ]
+    },
+    {
+      "page": 138,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.932,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/138_layout_attempt0_1796112572955651491.log"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.988,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/019_raw_attempt0_1796112575891966012.log"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.079,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/019_layout_attempt0_1796112578973420360.log"
+        }
+      ]
+    },
+    {
+      "page": 79,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.76,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/079_raw_attempt0_1796112582054031887.log"
+        }
+      ]
+    },
+    {
+      "page": 79,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.078,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/079_layout_attempt0_1796112583880945201.log"
+        }
+      ]
+    },
+    {
+      "page": 139,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.852,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/139_raw_attempt0_1796112586959703229.log"
+        }
+      ]
+    },
+    {
+      "page": 139,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.68,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/139_layout_attempt0_1796112587814626942.log"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.657,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/020_raw_attempt0_1796112590499869989.log"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.982,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/020_layout_attempt0_1796112592812461798.log"
+        }
+      ]
+    },
+    {
+      "page": 80,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.079,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/080_raw_attempt0_1796112595795806063.log"
+        }
+      ]
+    },
+    {
+      "page": 80,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.525,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/080_layout_attempt0_1796112596157428080.log"
+        }
+      ]
+    },
+    {
+      "page": 140,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.676,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/140_raw_attempt0_1796112598684026530.log"
+        }
+      ]
+    },
+    {
+      "page": 140,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.637,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/140_layout_attempt0_1796112602876397890.log"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.431,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/021_raw_attempt0_1796112604362213774.log"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.079,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/021_layout_attempt0_1796112605514009308.log"
+        }
+      ]
+    },
+    {
+      "page": 81,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.736,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/081_raw_attempt0_1796112608593840506.log"
+        }
+      ]
+    },
+    {
+      "page": 81,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.81,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/081_layout_attempt0_1796112611794355019.log"
+        }
+      ]
+    },
+    {
+      "page": 141,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.156,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/141_raw_attempt0_1796112615606401326.log"
+        }
+      ]
+    },
+    {
+      "page": 141,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.35,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/141_layout_attempt0_1796112616330616171.log"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.005,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/022_raw_attempt0_1796112619682467490.log"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.311,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/022_layout_attempt0_1796112623763612853.log"
+        }
+      ]
+    },
+    {
+      "page": 82,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.889,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/082_raw_attempt0_1796112626688334145.log"
+        }
+      ]
+    },
+    {
+      "page": 82,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.295,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/082_layout_attempt0_1796112627079784855.log"
+        }
+      ]
+    },
+    {
+      "page": 142,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.448,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/142_raw_attempt0_1796112630375990593.log"
+        }
+      ]
+    },
+    {
+      "page": 142,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.992,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/142_layout_attempt0_1796112632579363807.log"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.501,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/023_raw_attempt0_1796112635573069680.log"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.156,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/023_layout_attempt0_1796112637825848748.log"
+        }
+      ]
+    },
+    {
+      "page": 83,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.909,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/083_raw_attempt0_1796112641983352637.log"
+        }
+      ]
+    },
+    {
+      "page": 83,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.661,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/083_layout_attempt0_1796112644074914022.log"
+        }
+      ]
+    },
+    {
+      "page": 143,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.615,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/143_raw_attempt0_1796112647737376301.log"
+        }
+      ]
+    },
+    {
+      "page": 143,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.194,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/143_layout_attempt0_1796112650894310116.log"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.064,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/024_raw_attempt0_1796112654089485286.log"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.798,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/024_layout_attempt0_1796112654352879028.log"
+        }
+      ]
+    },
+    {
+      "page": 84,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.461,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/084_raw_attempt0_1796112657151584897.log"
+        }
+      ]
+    },
+    {
+      "page": 84,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.156,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/084_layout_attempt0_1796112660155064951.log"
+        }
+      ]
+    },
+    {
+      "page": 144,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.116,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/144_raw_attempt0_1796112663312689316.log"
+        }
+      ]
+    },
+    {
+      "page": 144,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.726,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/144_layout_attempt0_1796112663613110677.log"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.671,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/025_raw_attempt0_1796112666339577172.log"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.194,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/025_layout_attempt0_1796112668429732995.log"
+        }
+      ]
+    },
+    {
+      "page": 85,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.224,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/085_raw_attempt0_1796112671624272753.log"
+        }
+      ]
+    },
+    {
+      "page": 85,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.926,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/085_layout_attempt0_1796112674011016265.log"
+        }
+      ]
+    },
+    {
+      "page": 145,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.033,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/145_raw_attempt0_1796112676937457515.log"
+        }
+      ]
+    },
+    {
+      "page": 145,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.254,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/145_layout_attempt0_1796112677849268514.log"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.196,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/026_raw_attempt0_1796112681104350379.log"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.778,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/026_layout_attempt0_1796112682971923855.log"
+        }
+      ]
+    },
+    {
+      "page": 86,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.313,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/086_raw_attempt0_1796112686750544694.log"
+        }
+      ]
+    },
+    {
+      "page": 86,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.359,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/086_layout_attempt0_1796112689301123712.log"
+        }
+      ]
+    },
+    {
+      "page": 146,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.649,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/146_raw_attempt0_1796112692661396176.log"
+        }
+      ]
+    },
+    {
+      "page": 146,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.583,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/146_layout_attempt0_1796112693064206939.log"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.171,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/027_raw_attempt0_1796112695648691743.log"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.779,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/027_layout_attempt0_1796112697310861992.log"
+        }
+      ]
+    },
+    {
+      "page": 87,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.406,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/087_raw_attempt0_1796112700090539603.log"
+        }
+      ]
+    },
+    {
+      "page": 87,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.082,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/087_layout_attempt0_1796112701820559878.log"
+        }
+      ]
+    },
+    {
+      "page": 147,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.291,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/147_raw_attempt0_1796112704903556392.log"
+        }
+      ]
+    },
+    {
+      "page": 147,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.884,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/147_layout_attempt0_1796112705497782917.log"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.169,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/028_raw_attempt0_1796112708383295465.log"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.783,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/028_layout_attempt0_1796112710195764084.log"
+        }
+      ]
+    },
+    {
+      "page": 88,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.346,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/088_raw_attempt0_1796112712979629730.log"
+        }
+      ]
+    },
+    {
+      "page": 88,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.983,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/088_layout_attempt0_1796112714552850582.log"
+        }
+      ]
+    },
+    {
+      "page": 148,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.509,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/148_raw_attempt0_1796112717536493622.log"
+        }
+      ]
+    },
+    {
+      "page": 148,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.778,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/148_layout_attempt0_1796112718326678820.log"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.656,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/029_raw_attempt0_1796112721107300130.log"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.835,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/029_layout_attempt0_1796112724047000966.log"
+        }
+      ]
+    },
+    {
+      "page": 89,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.1,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/089_raw_attempt0_1796112726882929319.log"
+        }
+      ]
+    },
+    {
+      "page": 89,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.682,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/089_layout_attempt0_1796112727764059839.log"
+        }
+      ]
+    },
+    {
+      "page": 149,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.462,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/149_raw_attempt0_1796112730447422588.log"
+        }
+      ]
+    },
+    {
+      "page": 149,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.58,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/149_layout_attempt0_1796112732983567187.log"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.748,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/030_raw_attempt0_1796112735564051623.log"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.427,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/030_layout_attempt0_1796112735914814708.log"
+        }
+      ]
+    },
+    {
+      "page": 90,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 90,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 150,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.003,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/150_raw_attempt0_1796112738352006696.log"
+        }
+      ]
+    },
+    {
+      "page": 150,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.247,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/150_layout_attempt0_1796112742312611922.log"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.693,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/031_raw_attempt0_1796112745356150197.log"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.642,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/031_layout_attempt0_1796112745560285105.log"
+        }
+      ]
+    },
+    {
+      "page": 91,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.441,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/091_raw_attempt0_1796112748203058100.log"
+        }
+      ]
+    },
+    {
+      "page": 91,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.154,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/091_layout_attempt0_1796112753050868854.log"
+        }
+      ]
+    },
+    {
+      "page": 151,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.514,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/151_raw_attempt0_1796112755645458308.log"
+        }
+      ]
+    },
+    {
+      "page": 151,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.729,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/151_layout_attempt0_1796112756205848467.log"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.067,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/032_raw_attempt0_1796112758936083472.log"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.839,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/032_layout_attempt0_1796112762160688519.log"
+        }
+      ]
+    },
+    {
+      "page": 92,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.204,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/092_raw_attempt0_1796112765000092720.log"
+        }
+      ]
+    },
+    {
+      "page": 92,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.423,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/092_layout_attempt0_1796112765004091750.log"
+        }
+      ]
+    },
+    {
+      "page": 152,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.645,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/152_raw_attempt0_1796112767427846170.log"
+        }
+      ]
+    },
+    {
+      "page": 152,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.93,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/152_layout_attempt0_1796112769204903505.log"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.859,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/033_raw_attempt0_1796112772135816236.log"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.632,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/033_layout_attempt0_1796112773074180241.log"
+        }
+      ]
+    },
+    {
+      "page": 93,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.372,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/093_raw_attempt0_1796112775707246024.log"
+        }
+      ]
+    },
+    {
+      "page": 93,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.078,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/093_layout_attempt0_1796112778996127302.log"
+        }
+      ]
+    },
+    {
+      "page": 153,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.421,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/153_raw_attempt0_1796112782079080319.log"
+        }
+      ]
+    },
+    {
+      "page": 153,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.579,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/153_layout_attempt0_1796112782080303910.log"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.97,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/034_raw_attempt0_1796112784663013465.log"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.887,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/034_layout_attempt0_1796112789501299635.log"
+        }
+      ]
+    },
+    {
+      "page": 94,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.135,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/094_raw_attempt0_1796112790633648066.log"
+        }
+      ]
+    },
+    {
+      "page": 94,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.001,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/094_layout_attempt0_1796112792394774029.log"
+        }
+      ]
+    },
+    {
+      "page": 154,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.317,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/154_raw_attempt0_1796112795396331396.log"
+        }
+      ]
+    },
+    {
+      "page": 154,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.925,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/154_layout_attempt0_1796112796769508692.log"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.648,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/035_raw_attempt0_1796112799695541843.log"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.552,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/035_layout_attempt0_1796112801714895726.log"
+        }
+      ]
+    },
+    {
+      "page": 95,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.108,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/095_raw_attempt0_1796112805267656208.log"
+        }
+      ]
+    },
+    {
+      "page": 95,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.466,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/095_layout_attempt0_1796112806344324112.log"
+        }
+      ]
+    },
+    {
+      "page": 155,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.163,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/155_raw_attempt0_1796112809811859049.log"
+        }
+      ]
+    },
+    {
+      "page": 155,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.183,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/155_layout_attempt0_1796112811376023959.log"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.106,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/036_raw_attempt0_1796112814559785920.log"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.125,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/036_layout_attempt0_1796112815975200582.log"
+        }
+      ]
+    },
+    {
+      "page": 96,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.327,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/096_raw_attempt0_1796112819101466281.log"
+        }
+      ]
+    },
+    {
+      "page": 96,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.143,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/096_layout_attempt0_1796112820666809976.log"
+        }
+      ]
+    },
+    {
+      "page": 156,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.265,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/156_raw_attempt0_1796112823810821003.log"
+        }
+      ]
+    },
+    {
+      "page": 156,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.284,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/156_layout_attempt0_1796112825429395543.log"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.201,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/037_raw_attempt0_1796112828714752756.log"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.873,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/037_layout_attempt0_1796112829076523218.log"
+        }
+      ]
+    },
+    {
+      "page": 97,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.699,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/097_raw_attempt0_1796112831950127612.log"
+        }
+      ]
+    },
+    {
+      "page": 97,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.884,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/097_layout_attempt0_1796112834916290027.log"
+        }
+      ]
+    },
+    {
+      "page": 157,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.059,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/157_raw_attempt0_1796112837650438757.log"
+        }
+      ]
+    },
+    {
+      "page": 157,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.7,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/157_layout_attempt0_1796112837801035969.log"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.401,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/038_raw_attempt0_1796112840501887075.log"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.687,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/038_layout_attempt0_1796112842710197170.log"
+        }
+      ]
+    },
+    {
+      "page": 98,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.043,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/098_raw_attempt0_1796112845397688751.log"
+        }
+      ]
+    },
+    {
+      "page": 98,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.774,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/098_layout_attempt0_1796112845903994105.log"
+        }
+      ]
+    },
+    {
+      "page": 158,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.428,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/158_raw_attempt0_1796112848679406778.log"
+        }
+      ]
+    },
+    {
+      "page": 158,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.309,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/158_layout_attempt0_1796112850441889724.log"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.278,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/039_raw_attempt0_1796112853751954077.log"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.252,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/039_layout_attempt0_1796112855108696396.log"
+        }
+      ]
+    },
+    {
+      "page": 99,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.641,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/099_raw_attempt0_1796112858361713932.log"
+        }
+      ]
+    },
+    {
+      "page": 99,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.684,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/099_layout_attempt0_1796112860030570303.log"
+        }
+      ]
+    },
+    {
+      "page": 159,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.599,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/159_raw_attempt0_1796112862715347649.log"
+        }
+      ]
+    },
+    {
+      "page": 159,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.522,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/159_layout_attempt0_1796112863003807748.log"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.308,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/040_raw_attempt0_1796112865527162678.log"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.632,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/040_layout_attempt0_1796112868315689267.log"
+        }
+      ]
+    },
+    {
+      "page": 100,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.895,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/100_raw_attempt0_1796112870835957468.log"
+        }
+      ]
+    },
+    {
+      "page": 100,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.53,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/100_layout_attempt0_1796112870948902972.log"
+        }
+      ]
+    },
+    {
+      "page": 160,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.143,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/160_raw_attempt0_1796112873479932948.log"
+        }
+      ]
+    },
+    {
+      "page": 160,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.683,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/160_layout_attempt0_1796112874731817911.log"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.766,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/041_raw_attempt0_1796112877416783032.log"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.525,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/041_layout_attempt0_1796112877624106652.log"
+        }
+      ]
+    },
+    {
+      "page": 101,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.402,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/101_raw_attempt0_1796112880149630544.log"
+        }
+      ]
+    },
+    {
+      "page": 101,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.977,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/101_layout_attempt0_1796112883183823024.log"
+        }
+      ]
+    },
+    {
+      "page": 161,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.599,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/161_raw_attempt0_1796112886162121509.log"
+        }
+      ]
+    },
+    {
+      "page": 161,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.641,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/161_layout_attempt0_1796112886552761883.log"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.25,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/042_raw_attempt0_1796112889194476634.log"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.725,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/042_layout_attempt0_1796112891762027479.log"
+        }
+      ]
+    },
+    {
+      "page": 102,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.042,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/102_raw_attempt0_1796112894445812555.log"
+        }
+      ]
+    },
+    {
+      "page": 102,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.576,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/102_layout_attempt0_1796112894487665115.log"
+        }
+      ]
+    },
+    {
+      "page": 162,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.792,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/162_raw_attempt0_1796112897064893411.log"
+        }
+      ]
+    },
+    {
+      "page": 162,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.528,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/162_layout_attempt0_1796112900488893778.log"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.001,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/043_raw_attempt0_1796112901858426631.log"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.524,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/043_layout_attempt0_1796112903017483647.log"
+        }
+      ]
+    },
+    {
+      "page": 103,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.602,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/103_raw_attempt0_1796112905542036354.log"
+        }
+      ]
+    },
+    {
+      "page": 103,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.88,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/103_layout_attempt0_1796112906860677833.log"
+        }
+      ]
+    },
+    {
+      "page": 163,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.744,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/163_raw_attempt0_1796112909741958206.log"
+        }
+      ]
+    },
+    {
+      "page": 163,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.534,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/163_layout_attempt0_1796112911144345197.log"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.039,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/044_raw_attempt0_1796112913680045905.log"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.721,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/044_layout_attempt0_1796112914486612018.log"
+        }
+      ]
+    },
+    {
+      "page": 104,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.486,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/104_raw_attempt0_1796112917209075189.log"
+        }
+      ]
+    },
+    {
+      "page": 104,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.676,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/104_layout_attempt0_1796112918720099837.log"
+        }
+      ]
+    },
+    {
+      "page": 164,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.051,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/164_raw_attempt0_1796112921397080001.log"
+        }
+      ]
+    },
+    {
+      "page": 164,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.578,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/164_layout_attempt0_1796112922696204391.log"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.597,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/045_raw_attempt0_1796112925275582855.log"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.929,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/045_layout_attempt0_1796112927448542383.log"
+        }
+      ]
+    },
+    {
+      "page": 105,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.816,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/105_raw_attempt0_1796112930378125380.log"
+        }
+      ]
+    },
+    {
+      "page": 105,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.537,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/105_layout_attempt0_1796112930873531366.log"
+        }
+      ]
+    },
+    {
+      "page": 165,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.699,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/165_raw_attempt0_1796112933411133584.log"
+        }
+      ]
+    },
+    {
+      "page": 165,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.133,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/165_layout_attempt0_1796112937194843602.log"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.168,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/046_raw_attempt0_1796112939111711631.log"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.135,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/046_layout_attempt0_1796112940329129015.log"
+        }
+      ]
+    },
+    {
+      "page": 106,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.499,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/106_raw_attempt0_1796112943464941489.log"
+        }
+      ]
+    },
+    {
+      "page": 106,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.078,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/106_layout_attempt0_1796112945280755852.log"
+        }
+      ]
+    },
+    {
+      "page": 166,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.309,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/166_raw_attempt0_1796112948359847384.log"
+        }
+      ]
+    },
+    {
+      "page": 166,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.092,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/166_layout_attempt0_1796112949964654938.log"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.079,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/047_raw_attempt0_1796112953057655798.log"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.042,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/047_layout_attempt0_1796112954670175662.log"
+        }
+      ]
+    },
+    {
+      "page": 107,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.149,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/107_raw_attempt0_1796112957714853536.log"
+        }
+      ]
+    },
+    {
+      "page": 107,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.025,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/107_layout_attempt0_1796112959137806460.log"
+        }
+      ]
+    },
+    {
+      "page": 167,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.853,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/167_raw_attempt0_1796112962163159656.log"
+        }
+      ]
+    },
+    {
+      "page": 167,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.479,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/167_layout_attempt0_1796112962864916845.log"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.717,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/048_raw_attempt0_1796112965344749803.log"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.736,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/048_layout_attempt0_1796112968018838650.log"
+        }
+      ]
+    },
+    {
+      "page": 108,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.691,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/108_raw_attempt0_1796112970755176454.log"
+        }
+      ]
+    },
+    {
+      "page": 108,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.48,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/108_layout_attempt0_1796112971062307448.log"
+        }
+      ]
+    },
+    {
+      "page": 168,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.649,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/168_raw_attempt0_1796112973543398025.log"
+        }
+      ]
+    },
+    {
+      "page": 168,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.528,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/168_layout_attempt0_1796112975447818288.log"
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.076,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/049_raw_attempt0_1796112977976398924.log"
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.093,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/049_layout_attempt0_1796112979192928160.log"
+        }
+      ]
+    },
+    {
+      "page": 109,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.961,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/109_raw_attempt0_1796112982286852562.log"
+        }
+      ]
+    },
+    {
+      "page": 109,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.727,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/109_layout_attempt0_1796112984053818756.log"
+        }
+      ]
+    },
+    {
+      "page": 169,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.095,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/169_raw_attempt0_1796112986781982017.log"
+        }
+      ]
+    },
+    {
+      "page": 169,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.574,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/169_layout_attempt0_1796112988249297621.log"
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.399,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/050_raw_attempt0_1796112990825707357.log"
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.527,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/050_layout_attempt0_1796112991881310569.log"
+        }
+      ]
+    },
+    {
+      "page": 110,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.259,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/110_raw_attempt0_1796112994408689159.log"
+        }
+      ]
+    },
+    {
+      "page": 110,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.577,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/110_layout_attempt0_1796112996225551262.log"
+        }
+      ]
+    },
+    {
+      "page": 170,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.354,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/170_raw_attempt0_1796112998803265435.log"
+        }
+      ]
+    },
+    {
+      "page": 170,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.678,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/170_layout_attempt0_1796113000668427994.log"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.451,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/051_raw_attempt0_1796113003347261263.log"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.78,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/051_layout_attempt0_1796113005158323211.log"
+        }
+      ]
+    },
+    {
+      "page": 111,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.383,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/111_raw_attempt0_1796113007939518343.log"
+        }
+      ]
+    },
+    {
+      "page": 111,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.991,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/111_layout_attempt0_1796113008798893601.log"
+        }
+      ]
+    },
+    {
+      "page": 171,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.62,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/171_raw_attempt0_1796113011791058033.log"
+        }
+      ]
+    },
+    {
+      "page": 171,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.98,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/171_layout_attempt0_1796113014322997566.log"
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.112,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/052_raw_attempt0_1796113017303630770.log"
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.996,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/052_layout_attempt0_1796113018411811659.log"
+        }
+      ]
+    },
+    {
+      "page": 112,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.965,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/112_raw_attempt0_1796113021408590054.log"
+        }
+      ]
+    },
+    {
+      "page": 112,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.89,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/112_layout_attempt0_1796113023416579440.log"
+        }
+      ]
+    },
+    {
+      "page": 172,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.151,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/172_raw_attempt0_1796113026307224122.log"
+        }
+      ]
+    },
+    {
+      "page": 172,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.83,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/172_layout_attempt0_1796113028374453437.log"
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.659,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/053_raw_attempt0_1796113031205518749.log"
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.626,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/053_layout_attempt0_1796113031459306567.log"
+        }
+      ]
+    },
+    {
+      "page": 113,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.305,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/113_raw_attempt0_1796113034085818291.log"
+        }
+      ]
+    },
+    {
+      "page": 113,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.386,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/113_layout_attempt0_1796113036867718865.log"
+        }
+      ]
+    },
+    {
+      "page": 173,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.615,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/173_raw_attempt0_1796113040254943648.log"
+        }
+      ]
+    },
+    {
+      "page": 173,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.286,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/173_layout_attempt0_1796113040391475767.log"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.865,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/054_raw_attempt0_1796113043677967358.log"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.19,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/054_layout_attempt0_1796113045874949277.log"
+        }
+      ]
+    },
+    {
+      "page": 114,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.005,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/114_raw_attempt0_1796113049065783216.log"
+        }
+      ]
+    },
+    {
+      "page": 114,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.695,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/114_layout_attempt0_1796113049545688560.log"
+        }
+      ]
+    },
+    {
+      "page": 174,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.229,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/174_raw_attempt0_1796113052241183425.log"
+        }
+      ]
+    },
+    {
+      "page": 174,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.593,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/174_layout_attempt0_1796113055071328433.log"
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.396,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/055_raw_attempt0_1796113057665078617.log"
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.743,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/055_layout_attempt0_1796113058470881144.log"
+        }
+      ]
+    },
+    {
+      "page": 115,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.261,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/115_raw_attempt0_1796113061215321931.log"
+        }
+      ]
+    },
+    {
+      "page": 115,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.881,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/115_layout_attempt0_1796113063062439777.log"
+        }
+      ]
+    },
+    {
+      "page": 175,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 12.614,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/175_raw_attempt0_1796113065944672704.log"
+        }
+      ]
+    },
+    {
+      "page": 175,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.783,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/175_layout_attempt0_1796113067476888158.log"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.259,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/056_raw_attempt0_1796113070261372288.log"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.794,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/056_layout_attempt0_1796113077520954344.log"
+        }
+      ]
+    },
+    {
+      "page": 116,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.226,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/116_raw_attempt0_1796113078559538518.log"
+        }
+      ]
+    },
+    {
+      "page": 116,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.784,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/116_layout_attempt0_1796113080315343584.log"
+        }
+      ]
+    },
+    {
+      "page": 176,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.572,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/176_raw_attempt0_1796113083100191424.log"
+        }
+      ]
+    },
+    {
+      "page": 176,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.882,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/176_layout_attempt0_1796113084786690925.log"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.565,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/057_raw_attempt0_1796113087671762975.log"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.032,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/057_layout_attempt0_1796113090672861775.log"
+        }
+      ]
+    },
+    {
+      "page": 117,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.265,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/117_raw_attempt0_1796113093706373416.log"
+        }
+      ]
+    },
+    {
+      "page": 117,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.679,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/117_layout_attempt0_1796113094237270810.log"
+        }
+      ]
+    },
+    {
+      "page": 177,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.089,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/177_raw_attempt0_1796113096917478832.log"
+        }
+      ]
+    },
+    {
+      "page": 177,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.982,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/177_layout_attempt0_1796113100972991653.log"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.893,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/058_raw_attempt0_1796113103956042369.log"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.789,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/058_layout_attempt0_1796113105007689077.log"
+        }
+      ]
+    },
+    {
+      "page": 118,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.06,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/118_raw_attempt0_1796113107797709730.log"
+        }
+      ]
+    },
+    {
+      "page": 118,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.832,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/118_layout_attempt0_1796113109849991587.log"
+        }
+      ]
+    },
+    {
+      "page": 178,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 9.175,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/178_raw_attempt0_1796113112682679059.log"
+        }
+      ]
+    },
+    {
+      "page": 178,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.529,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/178_layout_attempt0_1796113113858651705.log"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.619,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/059_raw_attempt0_1796113116388337283.log"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.426,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/059_layout_attempt0_1796113121858910258.log"
+        }
+      ]
+    },
+    {
+      "page": 119,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 119,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 179,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.829,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/179_raw_attempt0_1796113122011893462.log"
+        }
+      ]
+    },
+    {
+      "page": 179,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.477,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/179_layout_attempt0_1796113124285595333.log"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.11,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/060_raw_attempt0_1796113124842586861.log"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.579,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/060_layout_attempt0_1796113126763976256.log"
+        }
+      ]
+    },
+    {
+      "page": 120,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.865,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/120_raw_attempt0_1796113129343960242.log"
+        }
+      ]
+    },
+    {
+      "page": 120,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.732,
+          "status": "ok",
+          "log": "/workspace/textbook-ocr/full-work/review/120_layout_attempt0_1796113130952996143.log"
+        }
+      ]
+    },
+    {
+      "page": 180,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 180,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    }
+  ]
+}

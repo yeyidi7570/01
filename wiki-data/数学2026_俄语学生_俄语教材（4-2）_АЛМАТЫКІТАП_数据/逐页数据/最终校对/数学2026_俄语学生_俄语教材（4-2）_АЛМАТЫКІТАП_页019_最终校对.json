@@ -1,0 +1,4058 @@
+{
+  "page": 19,
+  "pdf_page_number": 19,
+  "width": 1444,
+  "height": 2040,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Природные катаклизмы. Наводнения",
+      "bbox": [
+        579,
+        83,
+        1315,
+        122
+      ],
+      "poly": [
+        [
+          579,
+          83
+        ],
+        [
+          1315,
+          83
+        ],
+        [
+          1315,
+          122
+        ],
+        [
+          579,
+          122
+        ]
+      ],
+      "score": 0.9951930046081543,
+      "raw_text": "Природные катаклизмы. Наводнения",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "б) Арман и Серик одновременно вышли из своих домов",
+      "bbox": [
+        152,
+        237,
+        1288,
+        282
+      ],
+      "poly": [
+        [
+          152,
+          237
+        ],
+        [
+          1288,
+          237
+        ],
+        [
+          1288,
+          282
+        ],
+        [
+          152,
+          282
+        ]
+      ],
+      "score": 0.9780220985412598,
+      "raw_text": "б) Арман и Серик одновременно вышли из своих домов",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "и направились на стадион. Арман живёт дальше, ско-",
+      "bbox": [
+        203,
+        289,
+        1283,
+        327
+      ],
+      "poly": [
+        [
+          203,
+          289
+        ],
+        [
+          1283,
+          289
+        ],
+        [
+          1283,
+          327
+        ],
+        [
+          203,
+          327
+        ]
+      ],
+      "score": 0.9644604325294495,
+      "raw_text": "и направились на стадион. Арман живёт дальше, ско-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "рость его движения – 175 м/мин.",
+      "bbox": [
+        200,
+        331,
+        882,
+        381
+      ],
+      "poly": [
+        [
+          200,
+          335
+        ],
+        [
+          882,
+          331
+        ],
+        [
+          882,
+          378
+        ],
+        [
+          200,
+          381
+        ]
+      ],
+      "score": 0.9700830578804016,
+      "raw_text": "рость его движения - 175 м/мин.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "Серик шёл со скоростью",
+      "bbox": [
+        202,
+        380,
+        701,
+        427
+      ],
+      "poly": [
+        [
+          202,
+          380
+        ],
+        [
+          701,
+          380
+        ],
+        [
+          701,
+          427
+        ],
+        [
+          202,
+          427
+        ]
+      ],
+      "score": 0.9777570962905884,
+      "raw_text": "Серик шёл со скоростью",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        740,
+        392,
+        908,
+        436
+      ],
+      "poly": [
+        [
+          740,
+          396
+        ],
+        [
+          907,
+          392
+        ],
+        [
+          908,
+          432
+        ],
+        [
+          741,
+          436
+        ]
+      ],
+      "score": 0.6690772175788879,
+      "raw_text": "$v1 =175 м/мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "v₁ = 175 м/мин"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        945,
+        391,
+        1104,
+        439
+      ],
+      "poly": [
+        [
+          945,
+          399
+        ],
+        [
+          1102,
+          391
+        ],
+        [
+          1104,
+          431
+        ],
+        [
+          947,
+          439
+        ]
+      ],
+      "score": 0.6355304718017578,
+      "raw_text": "$V2 =75 m/миH",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "v₂ = 75 м/мин"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        1171,
+        409,
+        1265,
+        441
+      ],
+      "poly": [
+        [
+          1171,
+          409
+        ],
+        [
+          1265,
+          409
+        ],
+        [
+          1265,
+          441
+        ],
+        [
+          1171,
+          441
+        ]
+      ],
+      "score": 0.8908399343490601,
+      "raw_text": "= 2 мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "= 2 мин"
+    },
+    {
+      "id": "9",
+      "text": "",
+      "bbox": [
+        1134,
+        420,
+        1143,
+        433
+      ],
+      "poly": [
+        [
+          1134,
+          420
+        ],
+        [
+          1143,
+          420
+        ],
+        [
+          1143,
+          433
+        ],
+        [
+          1134,
+          433
+        ]
+      ],
+      "score": 0.3837569057941437,
+      "raw_text": "t",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "t"
+    },
+    {
+      "id": "8",
+      "text": "75 м/мин. Арман догнал",
+      "bbox": [
+        203,
+        424,
+        711,
+        479
+      ],
+      "poly": [
+        [
+          204,
+          424
+        ],
+        [
+          711,
+          433
+        ],
+        [
+          710,
+          479
+        ],
+        [
+          203,
+          471
+        ]
+      ],
+      "score": 0.9696031808853149,
+      "raw_text": "75 м/мин. Арман догнал",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "10",
+      "text": "",
+      "bbox": [
+        1136,
+        428,
+        1174,
+        448
+      ],
+      "poly": [
+        [
+          1137,
+          428
+        ],
+        [
+          1174,
+          431
+        ],
+        [
+          1172,
+          448
+        ],
+        [
+          1136,
+          445
+        ]
+      ],
+      "score": 0.7515882253646851,
+      "raw_text": "встр.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "встр."
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        1199,
+        461,
+        1302,
+        495
+      ],
+      "poly": [
+        [
+          1200,
+          461
+        ],
+        [
+          1302,
+          464
+        ],
+        [
+          1301,
+          495
+        ],
+        [
+          1199,
+          493
+        ]
+      ],
+      "score": 0.9884442090988159,
+      "raw_text": "Стадион",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Стадион"
+    },
+    {
+      "id": "12",
+      "text": "его через",
+      "bbox": [
+        201,
+        478,
+        397,
+        523
+      ],
+      "poly": [
+        [
+          201,
+          478
+        ],
+        [
+          397,
+          478
+        ],
+        [
+          397,
+          523
+        ],
+        [
+          201,
+          523
+        ]
+      ],
+      "score": 0.9459376931190491,
+      "raw_text": "его через",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "13",
+      "text": "2 минуты.",
+      "bbox": [
+        386,
+        477,
+        606,
+        524
+      ],
+      "poly": [
+        [
+          386,
+          477
+        ],
+        [
+          606,
+          481
+        ],
+        [
+          605,
+          524
+        ],
+        [
+          386,
+          520
+        ]
+      ],
+      "score": 0.9351603984832764,
+      "raw_text": "2 минуты.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "14",
+      "text": "",
+      "bbox": [
+        743,
+        478,
+        824,
+        511
+      ],
+      "poly": [
+        [
+          743,
+          478
+        ],
+        [
+          824,
+          478
+        ],
+        [
+          824,
+          511
+        ],
+        [
+          743,
+          511
+        ]
+      ],
+      "score": 0.8691873550415039,
+      "raw_text": "Дом А.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Дом А."
+    },
+    {
+      "id": "15",
+      "text": "",
+      "bbox": [
+        957,
+        473,
+        1046,
+        514
+      ],
+      "poly": [
+        [
+          957,
+          476
+        ],
+        [
+          1045,
+          473
+        ],
+        [
+          1046,
+          511
+        ],
+        [
+          959,
+          514
+        ]
+      ],
+      "score": 0.8579847812652588,
+      "raw_text": "Дом С.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Дом С."
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        853,
+        487,
+        933,
+        521
+      ],
+      "poly": [
+        [
+          853,
+          487
+        ],
+        [
+          933,
+          487
+        ],
+        [
+          933,
+          521
+        ],
+        [
+          853,
+          521
+        ]
+      ],
+      "score": 0.7361818552017212,
+      "raw_text": "s=?M",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "S = ? м"
+    },
+    {
+      "id": "17",
+      "text": "Каково",
+      "bbox": [
+        200,
+        522,
+        366,
+        570
+      ],
+      "poly": [
+        [
+          202,
+          522
+        ],
+        [
+          366,
+          526
+        ],
+        [
+          365,
+          570
+        ],
+        [
+          200,
+          565
+        ]
+      ],
+      "score": 0.8134676814079285,
+      "raw_text": "Каково",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "19",
+      "text": "домами мальчиков?",
+      "bbox": [
+        733,
+        526,
+        1147,
+        571
+      ],
+      "poly": [
+        [
+          733,
+          532
+        ],
+        [
+          1147,
+          526
+        ],
+        [
+          1147,
+          565
+        ],
+        [
+          734,
+          571
+        ]
+      ],
+      "score": 0.9838966131210327,
+      "raw_text": "домами мальчиков?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "18",
+      "text": "расстояние между",
+      "bbox": [
+        354,
+        530,
+        739,
+        568
+      ],
+      "poly": [
+        [
+          354,
+          530
+        ],
+        [
+          739,
+          533
+        ],
+        [
+          739,
+          568
+        ],
+        [
+          354,
+          566
+        ]
+      ],
+      "score": 0.972184419631958,
+      "raw_text": "расстояние между",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "20",
+      "text": "Можно ли ещё составить обратные задачи?",
+      "bbox": [
+        202,
+        569,
+        1079,
+        617
+      ],
+      "poly": [
+        [
+          202,
+          569
+        ],
+        [
+          1079,
+          570
+        ],
+        [
+          1078,
+          617
+        ],
+        [
+          202,
+          616
+        ]
+      ],
+      "score": 0.9837027192115784,
+      "raw_text": "Можно ли ещё составить обратные задачи?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "21",
+      "text": "РАБОТА В ГРУППЕ",
+      "bbox": [
+        600,
+        677,
+        843,
+        708
+      ],
+      "poly": [
+        [
+          600,
+          677
+        ],
+        [
+          843,
+          677
+        ],
+        [
+          843,
+          708
+        ],
+        [
+          600,
+          708
+        ]
+      ],
+      "score": 0.9738869071006775,
+      "raw_text": "РАБОТА В ГРУППЕ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "22",
+      "text": "Рассмотри",
+      "bbox": [
+        252,
+        716,
+        476,
+        761
+      ],
+      "poly": [
+        [
+          253,
+          716
+        ],
+        [
+          476,
+          721
+        ],
+        [
+          475,
+          761
+        ],
+        [
+          252,
+          756
+        ]
+      ],
+      "score": 0.585395097732544,
+      "raw_text": "Рассмотrи",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "23",
+      "text": "таблицу",
+      "bbox": [
+        504,
+        717,
+        679,
+        759
+      ],
+      "poly": [
+        [
+          505,
+          717
+        ],
+        [
+          679,
+          720
+        ],
+        [
+          679,
+          759
+        ],
+        [
+          504,
+          757
+        ]
+      ],
+      "score": 0.9962048530578613,
+      "raw_text": "таблицу",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "26",
+      "text": "Ответь",
+      "bbox": [
+        1053,
+        716,
+        1203,
+        758
+      ],
+      "poly": [
+        [
+          1054,
+          716
+        ],
+        [
+          1203,
+          719
+        ],
+        [
+          1202,
+          758
+        ],
+        [
+          1053,
+          756
+        ]
+      ],
+      "score": 0.985095739364624,
+      "raw_text": "Ответь",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "24",
+      "text": "и",
+      "bbox": [
+        712,
+        723,
+        749,
+        757
+      ],
+      "poly": [
+        [
+          712,
+          723
+        ],
+        [
+          749,
+          723
+        ],
+        [
+          749,
+          757
+        ],
+        [
+          712,
+          757
+        ]
+      ],
+      "score": 0.4068029820919037,
+      "raw_text": "И",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "25",
+      "text": "диаграмму.",
+      "bbox": [
+        781,
+        722,
+        1020,
+        759
+      ],
+      "poly": [
+        [
+          781,
+          723
+        ],
+        [
+          1020,
+          722
+        ],
+        [
+          1020,
+          758
+        ],
+        [
+          781,
+          759
+        ]
+      ],
+      "score": 0.9848306775093079,
+      "raw_text": "диаграмму.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "27",
+      "text": "на",
+      "bbox": [
+        1231,
+        722,
+        1292,
+        757
+      ],
+      "poly": [
+        [
+          1231,
+          722
+        ],
+        [
+          1292,
+          722
+        ],
+        [
+          1292,
+          757
+        ],
+        [
+          1231,
+          757
+        ]
+      ],
+      "score": 0.6889021396636963,
+      "raw_text": "na",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "28",
+      "text": "вопросы.",
+      "bbox": [
+        251,
+        764,
+        445,
+        806
+      ],
+      "poly": [
+        [
+          252,
+          764
+        ],
+        [
+          445,
+          766
+        ],
+        [
+          444,
+          806
+        ],
+        [
+          251,
+          804
+        ]
+      ],
+      "score": 0.9749612212181091,
+      "raw_text": "вопросы.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "29",
+      "text": "",
+      "bbox": [
+        347,
+        819,
+        481,
+        868
+      ],
+      "poly": [
+        [
+          348,
+          819
+        ],
+        [
+          481,
+          823
+        ],
+        [
+          480,
+          868
+        ],
+        [
+          347,
+          864
+        ]
+      ],
+      "score": 0.9933091998100281,
+      "raw_text": "Общая",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Общая"
+    },
+    {
+      "id": "30",
+      "text": "",
+      "bbox": [
+        555,
+        821,
+        694,
+        869
+      ],
+      "poly": [
+        [
+          558,
+          821
+        ],
+        [
+          694,
+          829
+        ],
+        [
+          692,
+          869
+        ],
+        [
+          555,
+          861
+        ]
+      ],
+      "score": 0.9407411217689514,
+      "raw_text": "По тер-",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "По тер-"
+    },
+    {
+      "id": "31",
+      "text": "",
+      "bbox": [
+        784,
+        829,
+        821,
+        856
+      ],
+      "poly": [
+        [
+          784,
+          829
+        ],
+        [
+          821,
+          829
+        ],
+        [
+          821,
+          856
+        ],
+        [
+          784,
+          856
+        ]
+      ],
+      "score": 0.6053324937820435,
+      "raw_text": "км",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "км"
+    },
+    {
+      "id": "32",
+      "text": "",
+      "bbox": [
+        818,
+        838,
+        836,
+        859
+      ],
+      "poly": [
+        [
+          822,
+          838
+        ],
+        [
+          836,
+          841
+        ],
+        [
+          832,
+          859
+        ],
+        [
+          818,
+          856
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "34",
+      "text": "",
+      "bbox": [
+        771,
+        848,
+        832,
+        880
+      ],
+      "poly": [
+        [
+          771,
+          851
+        ],
+        [
+          830,
+          848
+        ],
+        [
+          832,
+          877
+        ],
+        [
+          773,
+          880
+        ]
+      ],
+      "score": 0.9985408186912537,
+      "raw_text": "4500",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "4 500"
+    },
+    {
+      "id": "33",
+      "text": "",
+      "bbox": [
+        172,
+        860,
+        271,
+        906
+      ],
+      "poly": [
+        [
+          174,
+          860
+        ],
+        [
+          271,
+          865
+        ],
+        [
+          269,
+          906
+        ],
+        [
+          172,
+          901
+        ]
+      ],
+      "score": 0.6896817684173584,
+      "raw_text": "Река",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Река"
+    },
+    {
+      "id": "35",
+      "text": "",
+      "bbox": [
+        348,
+        867,
+        476,
+        906
+      ],
+      "poly": [
+        [
+          348,
+          870
+        ],
+        [
+          476,
+          867
+        ],
+        [
+          476,
+          904
+        ],
+        [
+          349,
+          906
+        ]
+      ],
+      "score": 0.9907224774360657,
+      "raw_text": "протя-",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "протя-"
+    },
+    {
+      "id": "36",
+      "text": "",
+      "bbox": [
+        546,
+        867,
+        704,
+        906
+      ],
+      "poly": [
+        [
+          546,
+          870
+        ],
+        [
+          704,
+          867
+        ],
+        [
+          704,
+          904
+        ],
+        [
+          546,
+          906
+        ]
+      ],
+      "score": 0.9809563755989075,
+      "raw_text": "ритории",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "ритории"
+    },
+    {
+      "id": "37",
+      "text": "",
+      "bbox": [
+        738,
+        886,
+        746,
+        919
+      ],
+      "poly": [
+        [
+          738,
+          886
+        ],
+        [
+          746,
+          886
+        ],
+        [
+          746,
+          919
+        ],
+        [
+          738,
+          919
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "38",
+      "text": "",
+      "bbox": [
+        772,
+        888,
+        829,
+        914
+      ],
+      "poly": [
+        [
+          772,
+          888
+        ],
+        [
+          829,
+          888
+        ],
+        [
+          829,
+          914
+        ],
+        [
+          772,
+          914
+        ]
+      ],
+      "score": 0.9920520782470703,
+      "raw_text": "4000",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "4 000"
+    },
+    {
+      "id": "39",
+      "text": "",
+      "bbox": [
+        325,
+        906,
+        502,
+        941
+      ],
+      "poly": [
+        [
+          325,
+          906
+        ],
+        [
+          502,
+          906
+        ],
+        [
+          502,
+          941
+        ],
+        [
+          325,
+          941
+        ]
+      ],
+      "score": 0.9589089155197144,
+      "raw_text": "жённость",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "жённость"
+    },
+    {
+      "id": "40",
+      "text": "",
+      "bbox": [
+        517,
+        904,
+        733,
+        942
+      ],
+      "poly": [
+        [
+          517,
+          904
+        ],
+        [
+          733,
+          906
+        ],
+        [
+          733,
+          942
+        ],
+        [
+          517,
+          939
+        ]
+      ],
+      "score": 0.9646170735359192,
+      "raw_text": "Казахстана",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Казахстана"
+    },
+    {
+      "id": "41",
+      "text": "",
+      "bbox": [
+        773,
+        922,
+        829,
+        952
+      ],
+      "poly": [
+        [
+          773,
+          922
+        ],
+        [
+          829,
+          922
+        ],
+        [
+          829,
+          952
+        ],
+        [
+          773,
+          952
+        ]
+      ],
+      "score": 0.998788595199585,
+      "raw_text": "3500",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3 500"
+    },
+    {
+      "id": "42",
+      "text": "",
+      "bbox": [
+        123,
+        938,
+        207,
+        999
+      ],
+      "poly": [
+        [
+          130,
+          938
+        ],
+        [
+          207,
+          950
+        ],
+        [
+          200,
+          999
+        ],
+        [
+          123,
+          987
+        ]
+      ],
+      "score": 0.6492472887039185,
+      "raw_text": "Шy",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Шу"
+    },
+    {
+      "id": "43",
+      "text": "",
+      "bbox": [
+        319,
+        947,
+        485,
+        990
+      ],
+      "poly": [
+        [
+          319,
+          947
+        ],
+        [
+          485,
+          947
+        ],
+        [
+          485,
+          990
+        ],
+        [
+          319,
+          990
+        ]
+      ],
+      "score": 0.9625975489616394,
+      "raw_text": "1186KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 186 км"
+    },
+    {
+      "id": "44",
+      "text": "",
+      "bbox": [
+        510,
+        947,
+        646,
+        991
+      ],
+      "poly": [
+        [
+          510,
+          947
+        ],
+        [
+          646,
+          950
+        ],
+        [
+          645,
+          991
+        ],
+        [
+          510,
+          988
+        ]
+      ],
+      "score": 0.9041234850883484,
+      "raw_text": "800 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "800 км"
+    },
+    {
+      "id": "45",
+      "text": "",
+      "bbox": [
+        772,
+        957,
+        830,
+        987
+      ],
+      "poly": [
+        [
+          772,
+          957
+        ],
+        [
+          830,
+          957
+        ],
+        [
+          830,
+          987
+        ],
+        [
+          772,
+          987
+        ]
+      ],
+      "score": 0.890729546546936,
+      "raw_text": "3 000",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3 000"
+    },
+    {
+      "id": "46",
+      "text": "",
+      "bbox": [
+        127,
+        991,
+        233,
+        1044
+      ],
+      "poly": [
+        [
+          129,
+          991
+        ],
+        [
+          233,
+          994
+        ],
+        [
+          231,
+          1044
+        ],
+        [
+          127,
+          1041
+        ]
+      ],
+      "score": 0.5841559767723083,
+      "raw_text": "Урал",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Урал"
+    },
+    {
+      "id": "47",
+      "text": "",
+      "bbox": [
+        319,
+        994,
+        484,
+        1040
+      ],
+      "poly": [
+        [
+          320,
+          994
+        ],
+        [
+          484,
+          996
+        ],
+        [
+          483,
+          1040
+        ],
+        [
+          319,
+          1037
+        ]
+      ],
+      "score": 0.8777049779891968,
+      "raw_text": "2 428 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2 428 км"
+    },
+    {
+      "id": "48",
+      "text": "",
+      "bbox": [
+        512,
+        994,
+        674,
+        1040
+      ],
+      "poly": [
+        [
+          513,
+          994
+        ],
+        [
+          674,
+          996
+        ],
+        [
+          673,
+          1040
+        ],
+        [
+          512,
+          1037
+        ]
+      ],
+      "score": 0.8954048752784729,
+      "raw_text": "1082 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 082 км"
+    },
+    {
+      "id": "49",
+      "text": "",
+      "bbox": [
+        772,
+        995,
+        831,
+        1025
+      ],
+      "poly": [
+        [
+          772,
+          995
+        ],
+        [
+          831,
+          995
+        ],
+        [
+          831,
+          1025
+        ],
+        [
+          772,
+          1025
+        ]
+      ],
+      "score": 0.9990659952163696,
+      "raw_text": "2500",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2 500"
+    },
+    {
+      "id": "50",
+      "text": "",
+      "bbox": [
+        772,
+        1029,
+        831,
+        1060
+      ],
+      "poly": [
+        [
+          772,
+          1029
+        ],
+        [
+          831,
+          1029
+        ],
+        [
+          831,
+          1060
+        ],
+        [
+          772,
+          1060
+        ]
+      ],
+      "score": 0.988398551940918,
+      "raw_text": "2000",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2 000"
+    },
+    {
+      "id": "51",
+      "text": "",
+      "bbox": [
+        129,
+        1044,
+        254,
+        1089
+      ],
+      "poly": [
+        [
+          131,
+          1044
+        ],
+        [
+          254,
+          1048
+        ],
+        [
+          253,
+          1089
+        ],
+        [
+          129,
+          1084
+        ]
+      ],
+      "score": 0.9918733835220337,
+      "raw_text": "Тобыл",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Тобыл"
+    },
+    {
+      "id": "52",
+      "text": "",
+      "bbox": [
+        319,
+        1042,
+        485,
+        1090
+      ],
+      "poly": [
+        [
+          320,
+          1042
+        ],
+        [
+          485,
+          1046
+        ],
+        [
+          484,
+          1090
+        ],
+        [
+          319,
+          1086
+        ]
+      ],
+      "score": 0.9153251647949219,
+      "raw_text": "1591KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 591 км"
+    },
+    {
+      "id": "53",
+      "text": "",
+      "bbox": [
+        510,
+        1044,
+        646,
+        1089
+      ],
+      "poly": [
+        [
+          511,
+          1044
+        ],
+        [
+          646,
+          1048
+        ],
+        [
+          644,
+          1089
+        ],
+        [
+          510,
+          1085
+        ]
+      ],
+      "score": 0.8994767069816589,
+      "raw_text": "800 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "800 км"
+    },
+    {
+      "id": "54",
+      "text": "",
+      "bbox": [
+        774,
+        1066,
+        829,
+        1095
+      ],
+      "poly": [
+        [
+          774,
+          1066
+        ],
+        [
+          829,
+          1066
+        ],
+        [
+          829,
+          1095
+        ],
+        [
+          774,
+          1095
+        ]
+      ],
+      "score": 0.9995094537734985,
+      "raw_text": "1500",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 500"
+    },
+    {
+      "id": "55",
+      "text": "",
+      "bbox": [
+        131,
+        1094,
+        316,
+        1142
+      ],
+      "poly": [
+        [
+          132,
+          1094
+        ],
+        [
+          316,
+          1098
+        ],
+        [
+          315,
+          1142
+        ],
+        [
+          131,
+          1138
+        ]
+      ],
+      "score": 0.9905784130096436,
+      "raw_text": "Сырдария",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Сырдария"
+    },
+    {
+      "id": "56",
+      "text": "",
+      "bbox": [
+        320,
+        1094,
+        429,
+        1135
+      ],
+      "poly": [
+        [
+          320,
+          1094
+        ],
+        [
+          429,
+          1094
+        ],
+        [
+          429,
+          1135
+        ],
+        [
+          320,
+          1135
+        ]
+      ],
+      "score": 0.9994069337844849,
+      "raw_text": "2219",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2 219"
+    },
+    {
+      "id": "58",
+      "text": "",
+      "bbox": [
+        510,
+        1093,
+        675,
+        1136
+      ],
+      "poly": [
+        [
+          510,
+          1093
+        ],
+        [
+          675,
+          1095
+        ],
+        [
+          674,
+          1136
+        ],
+        [
+          510,
+          1134
+        ]
+      ],
+      "score": 0.8788945078849792,
+      "raw_text": "1400 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 400 км"
+    },
+    {
+      "id": "57",
+      "text": "",
+      "bbox": [
+        410,
+        1097,
+        483,
+        1135
+      ],
+      "poly": [
+        [
+          410,
+          1097
+        ],
+        [
+          483,
+          1097
+        ],
+        [
+          483,
+          1135
+        ],
+        [
+          410,
+          1135
+        ]
+      ],
+      "score": 0.8953619599342346,
+      "raw_text": "KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "км"
+    },
+    {
+      "id": "59",
+      "text": "",
+      "bbox": [
+        774,
+        1104,
+        828,
+        1130
+      ],
+      "poly": [
+        [
+          774,
+          1104
+        ],
+        [
+          828,
+          1104
+        ],
+        [
+          828,
+          1130
+        ],
+        [
+          774,
+          1130
+        ]
+      ],
+      "score": 0.9983409643173218,
+      "raw_text": "1000",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 000"
+    },
+    {
+      "id": "60",
+      "text": "",
+      "bbox": [
+        130,
+        1143,
+        249,
+        1188
+      ],
+      "poly": [
+        [
+          132,
+          1143
+        ],
+        [
+          249,
+          1147
+        ],
+        [
+          247,
+          1188
+        ],
+        [
+          130,
+          1184
+        ]
+      ],
+      "score": 0.98912513256073,
+      "raw_text": "Есиль",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Есиль"
+    },
+    {
+      "id": "61",
+      "text": "",
+      "bbox": [
+        318,
+        1140,
+        485,
+        1187
+      ],
+      "poly": [
+        [
+          318,
+          1140
+        ],
+        [
+          485,
+          1140
+        ],
+        [
+          485,
+          1187
+        ],
+        [
+          318,
+          1187
+        ]
+      ],
+      "score": 0.8167991638183594,
+      "raw_text": "2 450 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2 450 км"
+    },
+    {
+      "id": "62",
+      "text": "",
+      "bbox": [
+        509,
+        1140,
+        676,
+        1186
+      ],
+      "poly": [
+        [
+          509,
+          1140
+        ],
+        [
+          676,
+          1143
+        ],
+        [
+          675,
+          1186
+        ],
+        [
+          509,
+          1184
+        ]
+      ],
+      "score": 0.8071403503417969,
+      "raw_text": "1400KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 400 км"
+    },
+    {
+      "id": "63",
+      "text": "",
+      "bbox": [
+        789,
+        1140,
+        829,
+        1167
+      ],
+      "poly": [
+        [
+          789,
+          1140
+        ],
+        [
+          829,
+          1140
+        ],
+        [
+          829,
+          1167
+        ],
+        [
+          789,
+          1167
+        ]
+      ],
+      "score": 0.9996673464775085,
+      "raw_text": "500",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "500"
+    },
+    {
+      "id": "65",
+      "text": "",
+      "bbox": [
+        810,
+        1179,
+        824,
+        1195
+      ],
+      "poly": [
+        [
+          810,
+          1179
+        ],
+        [
+          824,
+          1179
+        ],
+        [
+          824,
+          1195
+        ],
+        [
+          810,
+          1195
+        ]
+      ],
+      "score": 0.8439844846725464,
+      "raw_text": "о",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "0"
+    },
+    {
+      "id": "66",
+      "text": "",
+      "bbox": [
+        131,
+        1192,
+        247,
+        1236
+      ],
+      "poly": [
+        [
+          131,
+          1192
+        ],
+        [
+          247,
+          1192
+        ],
+        [
+          247,
+          1236
+        ],
+        [
+          131,
+          1236
+        ]
+      ],
+      "score": 0.9394999742507935,
+      "raw_text": "Ертис",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Ертис"
+    },
+    {
+      "id": "64",
+      "text": "",
+      "bbox": [
+        319,
+        1188,
+        485,
+        1235
+      ],
+      "poly": [
+        [
+          320,
+          1188
+        ],
+        [
+          485,
+          1191
+        ],
+        [
+          485,
+          1235
+        ],
+        [
+          319,
+          1233
+        ]
+      ],
+      "score": 0.8708785772323608,
+      "raw_text": "4 248 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "4 248 км"
+    },
+    {
+      "id": "67",
+      "text": "",
+      "bbox": [
+        512,
+        1189,
+        675,
+        1233
+      ],
+      "poly": [
+        [
+          513,
+          1189
+        ],
+        [
+          675,
+          1192
+        ],
+        [
+          674,
+          1233
+        ],
+        [
+          512,
+          1230
+        ]
+      ],
+      "score": 0.8714984655380249,
+      "raw_text": "1698 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 698 км"
+    },
+    {
+      "id": "68",
+      "text": "",
+      "bbox": [
+        836,
+        1192,
+        881,
+        1231
+      ],
+      "poly": [
+        [
+          840,
+          1192
+        ],
+        [
+          881,
+          1198
+        ],
+        [
+          877,
+          1231
+        ],
+        [
+          836,
+          1225
+        ]
+      ],
+      "score": 0.6373984217643738,
+      "raw_text": "Шy",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Шу"
+    },
+    {
+      "id": "69",
+      "text": "",
+      "bbox": [
+        952,
+        1193,
+        1027,
+        1225
+      ],
+      "poly": [
+        [
+          953,
+          1193
+        ],
+        [
+          1027,
+          1196
+        ],
+        [
+          1026,
+          1225
+        ],
+        [
+          952,
+          1222
+        ]
+      ],
+      "score": 0.9438831210136414,
+      "raw_text": "Тобыл",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Тобыл"
+    },
+    {
+      "id": "70",
+      "text": "",
+      "bbox": [
+        1081,
+        1193,
+        1151,
+        1227
+      ],
+      "poly": [
+        [
+          1083,
+          1193
+        ],
+        [
+          1151,
+          1197
+        ],
+        [
+          1149,
+          1227
+        ],
+        [
+          1081,
+          1222
+        ]
+      ],
+      "score": 0.9595978856086731,
+      "raw_text": "Есиль",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Есиль"
+    },
+    {
+      "id": "71",
+      "text": "",
+      "bbox": [
+        1220,
+        1195,
+        1270,
+        1225
+      ],
+      "poly": [
+        [
+          1222,
+          1195
+        ],
+        [
+          1270,
+          1198
+        ],
+        [
+          1268,
+          1225
+        ],
+        [
+          1220,
+          1222
+        ]
+      ],
+      "score": 0.9889352321624756,
+      "raw_text": "Иле",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Иле"
+    },
+    {
+      "id": "74",
+      "text": "",
+      "bbox": [
+        1149,
+        1214,
+        1214,
+        1248
+      ],
+      "poly": [
+        [
+          1151,
+          1214
+        ],
+        [
+          1214,
+          1219
+        ],
+        [
+          1212,
+          1248
+        ],
+        [
+          1149,
+          1244
+        ]
+      ],
+      "score": 0.9523326754570007,
+      "raw_text": "Ертис",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Ертис"
+    },
+    {
+      "id": "72",
+      "text": "",
+      "bbox": [
+        897,
+        1215,
+        952,
+        1245
+      ],
+      "poly": [
+        [
+          897,
+          1215
+        ],
+        [
+          952,
+          1215
+        ],
+        [
+          952,
+          1245
+        ],
+        [
+          897,
+          1245
+        ]
+      ],
+      "score": 0.8882908225059509,
+      "raw_text": "Урал",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Урал"
+    },
+    {
+      "id": "73",
+      "text": "",
+      "bbox": [
+        1002,
+        1216,
+        1104,
+        1246
+      ],
+      "poly": [
+        [
+          1002,
+          1216
+        ],
+        [
+          1104,
+          1218
+        ],
+        [
+          1103,
+          1246
+        ],
+        [
+          1002,
+          1243
+        ]
+      ],
+      "score": 0.985110878944397,
+      "raw_text": "Сырдария",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Сырдария"
+    },
+    {
+      "id": "75",
+      "text": "",
+      "bbox": [
+        128,
+        1238,
+        214,
+        1285
+      ],
+      "poly": [
+        [
+          130,
+          1238
+        ],
+        [
+          214,
+          1241
+        ],
+        [
+          212,
+          1285
+        ],
+        [
+          128,
+          1281
+        ]
+      ],
+      "score": 0.9504109025001526,
+      "raw_text": "Иле",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Иле"
+    },
+    {
+      "id": "76",
+      "text": "",
+      "bbox": [
+        317,
+        1236,
+        485,
+        1284
+      ],
+      "poly": [
+        [
+          318,
+          1236
+        ],
+        [
+          485,
+          1239
+        ],
+        [
+          485,
+          1284
+        ],
+        [
+          317,
+          1282
+        ]
+      ],
+      "score": 0.86229008436203,
+      "raw_text": "1439 KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 439 км"
+    },
+    {
+      "id": "77",
+      "text": "",
+      "bbox": [
+        510,
+        1238,
+        647,
+        1283
+      ],
+      "poly": [
+        [
+          511,
+          1238
+        ],
+        [
+          647,
+          1242
+        ],
+        [
+          646,
+          1283
+        ],
+        [
+          510,
+          1279
+        ]
+      ],
+      "score": 0.9272599220275879,
+      "raw_text": "815KM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "815 км"
+    },
+    {
+      "id": "78",
+      "text": "",
+      "bbox": [
+        805,
+        1257,
+        1013,
+        1281
+      ],
+      "poly": [
+        [
+          805,
+          1257
+        ],
+        [
+          1013,
+          1257
+        ],
+        [
+          1013,
+          1281
+        ],
+        [
+          805,
+          1281
+        ]
+      ],
+      "score": 0.9948101043701172,
+      "raw_text": "Общая протяжённость",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Общая протяжённость"
+    },
+    {
+      "id": "79",
+      "text": "",
+      "bbox": [
+        1032,
+        1262,
+        1049,
+        1276
+      ],
+      "poly": [
+        [
+          1032,
+          1262
+        ],
+        [
+          1049,
+          1262
+        ],
+        [
+          1049,
+          1276
+        ],
+        [
+          1032,
+          1276
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": ""
+    },
+    {
+      "id": "80",
+      "text": "",
+      "bbox": [
+        1048,
+        1257,
+        1297,
+        1284
+      ],
+      "poly": [
+        [
+          1048,
+          1257
+        ],
+        [
+          1297,
+          1257
+        ],
+        [
+          1297,
+          1284
+        ],
+        [
+          1048,
+          1284
+        ]
+      ],
+      "score": 0.9920690655708313,
+      "raw_text": "По территории Казахстана",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "По территории Казахстана"
+    },
+    {
+      "id": "81",
+      "text": "Какая из указанных рек имеет наибольшую общую протя-",
+      "bbox": [
+        150,
+        1303,
+        1286,
+        1354
+      ],
+      "poly": [
+        [
+          150,
+          1303
+        ],
+        [
+          1286,
+          1307
+        ],
+        [
+          1286,
+          1354
+        ],
+        [
+          150,
+          1350
+        ]
+      ],
+      "score": 0.9760941863059998,
+      "raw_text": "Какая из указанных рек имеет наибольшую общую протя-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "82",
+      "text": "жённость? Какая река имеет наибольшую протяжённость",
+      "bbox": [
+        149,
+        1354,
+        1285,
+        1399
+      ],
+      "poly": [
+        [
+          149,
+          1354
+        ],
+        [
+          1285,
+          1356
+        ],
+        [
+          1285,
+          1399
+        ],
+        [
+          149,
+          1397
+        ]
+      ],
+      "score": 0.9767159223556519,
+      "raw_text": "жённость? Какая река имеет наибольшую протяжённость",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "83",
+      "text": "в пределах",
+      "bbox": [
+        149,
+        1405,
+        381,
+        1447
+      ],
+      "poly": [
+        [
+          149,
+          1407
+        ],
+        [
+          381,
+          1405
+        ],
+        [
+          381,
+          1445
+        ],
+        [
+          149,
+          1447
+        ]
+      ],
+      "score": 0.9689182043075562,
+      "raw_text": "в пределах",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "84",
+      "text": "Казахстана? Округли",
+      "bbox": [
+        379,
+        1404,
+        827,
+        1446
+      ],
+      "poly": [
+        [
+          379,
+          1404
+        ],
+        [
+          827,
+          1404
+        ],
+        [
+          827,
+          1446
+        ],
+        [
+          379,
+          1446
+        ]
+      ],
+      "score": 0.9858942627906799,
+      "raw_text": "Казахстана? Округли",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "85",
+      "text": "общую",
+      "bbox": [
+        820,
+        1406,
+        975,
+        1446
+      ],
+      "poly": [
+        [
+          820,
+          1406
+        ],
+        [
+          975,
+          1406
+        ],
+        [
+          975,
+          1446
+        ],
+        [
+          820,
+          1446
+        ]
+      ],
+      "score": 0.9813209772109985,
+      "raw_text": "общую",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "86",
+      "text": "протяжённость",
+      "bbox": [
+        973,
+        1407,
+        1283,
+        1445
+      ],
+      "poly": [
+        [
+          973,
+          1409
+        ],
+        [
+          1282,
+          1407
+        ],
+        [
+          1283,
+          1442
+        ],
+        [
+          974,
+          1445
+        ]
+      ],
+      "score": 0.9905222654342651,
+      "raw_text": "протяжённость",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "87",
+      "text": "каждой реки до сотен километров и запиши результаты.",
+      "bbox": [
+        151,
+        1456,
+        1258,
+        1494
+      ],
+      "poly": [
+        [
+          151,
+          1456
+        ],
+        [
+          1258,
+          1456
+        ],
+        [
+          1258,
+          1494
+        ],
+        [
+          151,
+          1494
+        ]
+      ],
+      "score": 0.9773672819137573,
+      "raw_text": "каждой реки до сотен километров и запиши результаты.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "88",
+      "text": "ДОМАШНЕЕ ЗАДАНИЕ",
+      "bbox": [
+        530,
+        1521,
+        829,
+        1556
+      ],
+      "poly": [
+        [
+          530,
+          1521
+        ],
+        [
+          829,
+          1521
+        ],
+        [
+          829,
+          1556
+        ],
+        [
+          530,
+          1556
+        ]
+      ],
+      "score": 0.9983634352684021,
+      "raw_text": "ДОМАШНЕЕ ЗАДАНИЕ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "90",
+      "text": "Реши задачу с помощью уравнения.",
+      "bbox": [
+        246,
+        1579,
+        985,
+        1636
+      ],
+      "poly": [
+        [
+          246,
+          1579
+        ],
+        [
+          985,
+          1586
+        ],
+        [
+          985,
+          1636
+        ],
+        [
+          246,
+          1629
+        ]
+      ],
+      "score": 0.9810582399368286,
+      "raw_text": "Реши задачу с помощью уравнения.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "89",
+      "text": "5",
+      "bbox": [
+        177,
+        1586,
+        220,
+        1638
+      ],
+      "poly": [
+        [
+          177,
+          1586
+        ],
+        [
+          220,
+          1586
+        ],
+        [
+          220,
+          1638
+        ],
+        [
+          177,
+          1638
+        ]
+      ],
+      "score": 0.9997946619987488,
+      "raw_text": "5",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "93",
+      "text": "посёлками А и Б – 40 км. Из",
+      "bbox": [
+        531,
+        1669,
+        1143,
+        1713
+      ],
+      "poly": [
+        [
+          531,
+          1670
+        ],
+        [
+          1143,
+          1669
+        ],
+        [
+          1143,
+          1712
+        ],
+        [
+          531,
+          1713
+        ]
+      ],
+      "score": 0.9030004143714905,
+      "raw_text": "посёлками А и Б - 40 км. Из",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "91",
+      "text": "Расстояние",
+      "bbox": [
+        152,
+        1672,
+        396,
+        1712
+      ],
+      "poly": [
+        [
+          153,
+          1672
+        ],
+        [
+          396,
+          1677
+        ],
+        [
+          395,
+          1712
+        ],
+        [
+          152,
+          1707
+        ]
+      ],
+      "score": 0.9753742218017578,
+      "raw_text": "Расстояние",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "94",
+      "text": "по-",
+      "bbox": [
+        1124,
+        1676,
+        1205,
+        1709
+      ],
+      "poly": [
+        [
+          1124,
+          1676
+        ],
+        [
+          1205,
+          1676
+        ],
+        [
+          1205,
+          1709
+        ],
+        [
+          1124,
+          1709
+        ]
+      ],
+      "score": 0.5578721761703491,
+      "raw_text": "в ПО-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "92",
+      "text": "между",
+      "bbox": [
+        389,
+        1678,
+        543,
+        1713
+      ],
+      "poly": [
+        [
+          389,
+          1678
+        ],
+        [
+          543,
+          1678
+        ],
+        [
+          543,
+          1713
+        ],
+        [
+          389,
+          1713
+        ]
+      ],
+      "score": 0.9719313383102417,
+      "raw_text": "между",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "97",
+      "text": "ПОЧЕМУ",
+      "bbox": [
+        1262,
+        1699,
+        1348,
+        1741
+      ],
+      "poly": [
+        [
+          1262,
+          1712
+        ],
+        [
+          1343,
+          1699
+        ],
+        [
+          1348,
+          1728
+        ],
+        [
+          1267,
+          1741
+        ]
+      ],
+      "score": 0.96966952085495,
+      "raw_text": "ПОЧЕМУ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "102",
+      "text": "НАЗОВИ",
+      "bbox": [
+        1269,
+        1717,
+        1353,
+        1762
+      ],
+      "poly": [
+        [
+          1269,
+          1734
+        ],
+        [
+          1347,
+          1717
+        ],
+        [
+          1353,
+          1744
+        ],
+        [
+          1274,
+          1762
+        ]
+      ],
+      "score": 0.9575099349021912,
+      "raw_text": "НАЗОВИ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "95",
+      "text": "сёлка",
+      "bbox": [
+        152,
+        1720,
+        279,
+        1760
+      ],
+      "poly": [
+        [
+          152,
+          1720
+        ],
+        [
+          279,
+          1720
+        ],
+        [
+          279,
+          1760
+        ],
+        [
+          152,
+          1760
+        ]
+      ],
+      "score": 0.8673656582832336,
+      "raw_text": "сёлка",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "99",
+      "text": "выехал легковой",
+      "bbox": [
+        323,
+        1722,
+        683,
+        1758
+      ],
+      "poly": [
+        [
+          323,
+          1722
+        ],
+        [
+          683,
+          1722
+        ],
+        [
+          683,
+          1758
+        ],
+        [
+          323,
+          1758
+        ]
+      ],
+      "score": 0.97343510389328,
+      "raw_text": "выехал легковой",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "100",
+      "text": "автомобиль",
+      "bbox": [
+        684,
+        1722,
+        932,
+        1758
+      ],
+      "poly": [
+        [
+          684,
+          1722
+        ],
+        [
+          932,
+          1722
+        ],
+        [
+          932,
+          1758
+        ],
+        [
+          684,
+          1758
+        ]
+      ],
+      "score": 0.9932344555854797,
+      "raw_text": "автомобиль",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "96",
+      "text": "скоростью",
+      "bbox": [
+        988,
+        1721,
+        1208,
+        1761
+      ],
+      "poly": [
+        [
+          988,
+          1721
+        ],
+        [
+          1208,
+          1721
+        ],
+        [
+          1208,
+          1761
+        ],
+        [
+          988,
+          1761
+        ]
+      ],
+      "score": 0.8933756947517395,
+      "raw_text": "скоростью",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "98",
+      "text": "А",
+      "bbox": [
+        280,
+        1726,
+        322,
+        1754
+      ],
+      "poly": [
+        [
+          280,
+          1726
+        ],
+        [
+          322,
+          1726
+        ],
+        [
+          322,
+          1754
+        ],
+        [
+          280,
+          1754
+        ]
+      ],
+      "score": 0.9656279683113098,
+      "raw_text": "A",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "101",
+      "text": "со",
+      "bbox": [
+        932,
+        1726,
+        984,
+        1758
+      ],
+      "poly": [
+        [
+          932,
+          1726
+        ],
+        [
+          984,
+          1726
+        ],
+        [
+          984,
+          1758
+        ],
+        [
+          932,
+          1758
+        ]
+      ],
+      "score": 0.8033193349838257,
+      "raw_text": "CO",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "104",
+      "text": "ОБЪЯСНИ",
+      "bbox": [
+        1270,
+        1738,
+        1363,
+        1782
+      ],
+      "poly": [
+        [
+          1270,
+          1757
+        ],
+        [
+          1358,
+          1738
+        ],
+        [
+          1363,
+          1763
+        ],
+        [
+          1275,
+          1782
+        ]
+      ],
+      "score": 0.9523056745529175,
+      "raw_text": "ОБЪЯСНИ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "103",
+      "text": "80 км/ч,",
+      "bbox": [
+        149,
+        1762,
+        357,
+        1814
+      ],
+      "poly": [
+        [
+          150,
+          1762
+        ],
+        [
+          357,
+          1767
+        ],
+        [
+          356,
+          1814
+        ],
+        [
+          149,
+          1809
+        ]
+      ],
+      "score": 0.7465223073959351,
+      "raw_text": "80 KM/ч",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "105",
+      "text": "а",
+      "bbox": [
+        343,
+        1774,
+        390,
+        1807
+      ],
+      "poly": [
+        [
+          343,
+          1774
+        ],
+        [
+          390,
+          1774
+        ],
+        [
+          390,
+          1807
+        ],
+        [
+          343,
+          1807
+        ]
+      ],
+      "score": 0.9593650102615356,
+      "raw_text": "a",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "107",
+      "text": "посёлка",
+      "bbox": [
+        433,
+        1768,
+        629,
+        1807
+      ],
+      "poly": [
+        [
+          433,
+          1768
+        ],
+        [
+          629,
+          1768
+        ],
+        [
+          629,
+          1807
+        ],
+        [
+          433,
+          1807
+        ]
+      ],
+      "score": 0.8933959007263184,
+      "raw_text": "посёлка",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "108",
+      "text": "Б",
+      "bbox": [
+        613,
+        1772,
+        661,
+        1803
+      ],
+      "poly": [
+        [
+          613,
+          1772
+        ],
+        [
+          661,
+          1772
+        ],
+        [
+          661,
+          1803
+        ],
+        [
+          613,
+          1803
+        ]
+      ],
+      "score": 0.8149192333221436,
+      "raw_text": "B",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "109",
+      "text": "в",
+      "bbox": [
+        663,
+        1774,
+        701,
+        1802
+      ],
+      "poly": [
+        [
+          663,
+          1774
+        ],
+        [
+          701,
+          1774
+        ],
+        [
+          701,
+          1802
+        ],
+        [
+          663,
+          1802
+        ]
+      ],
+      "score": 0.9945935606956482,
+      "raw_text": "B",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "110",
+      "text": "том же направлении",
+      "bbox": [
+        695,
+        1770,
+        1138,
+        1809
+      ],
+      "poly": [
+        [
+          695,
+          1770
+        ],
+        [
+          1138,
+          1774
+        ],
+        [
+          1138,
+          1809
+        ],
+        [
+          695,
+          1805
+        ]
+      ],
+      "score": 0.9669622778892517,
+      "raw_text": "том же направлении",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "106",
+      "text": "из",
+      "bbox": [
+        381,
+        1775,
+        446,
+        1804
+      ],
+      "poly": [
+        [
+          381,
+          1775
+        ],
+        [
+          446,
+          1775
+        ],
+        [
+          446,
+          1804
+        ],
+        [
+          381,
+          1804
+        ]
+      ],
+      "score": 0.6292256712913513,
+      "raw_text": "И3",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "111",
+      "text": "од-",
+      "bbox": [
+        1138,
+        1775,
+        1206,
+        1810
+      ],
+      "poly": [
+        [
+          1138,
+          1775
+        ],
+        [
+          1206,
+          1775
+        ],
+        [
+          1206,
+          1810
+        ],
+        [
+          1138,
+          1810
+        ]
+      ],
+      "score": 0.798177182674408,
+      "raw_text": "од-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "115",
+      "text": "км/ч. Через",
+      "bbox": [
+        940,
+        1813,
+        1210,
+        1860
+      ],
+      "poly": [
+        [
+          940,
+          1813
+        ],
+        [
+          1210,
+          1813
+        ],
+        [
+          1210,
+          1860
+        ],
+        [
+          940,
+          1860
+        ]
+      ],
+      "score": 0.7950202822685242,
+      "raw_text": "КМ/ч. Через",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "112",
+      "text": "новременно",
+      "bbox": [
+        152,
+        1821,
+        404,
+        1856
+      ],
+      "poly": [
+        [
+          152,
+          1821
+        ],
+        [
+          404,
+          1821
+        ],
+        [
+          404,
+          1856
+        ],
+        [
+          152,
+          1856
+        ]
+      ],
+      "score": 0.9820407032966614,
+      "raw_text": "новременно",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "116",
+      "text": "грузовик",
+      "bbox": [
+        401,
+        1820,
+        606,
+        1858
+      ],
+      "poly": [
+        [
+          401,
+          1823
+        ],
+        [
+          606,
+          1820
+        ],
+        [
+          606,
+          1855
+        ],
+        [
+          402,
+          1858
+        ]
+      ],
+      "score": 0.9219546318054199,
+      "raw_text": "грузовик",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "113",
+      "text": "скоростью",
+      "bbox": [
+        655,
+        1818,
+        887,
+        1857
+      ],
+      "poly": [
+        [
+          655,
+          1818
+        ],
+        [
+          887,
+          1818
+        ],
+        [
+          887,
+          1857
+        ],
+        [
+          655,
+          1857
+        ]
+      ],
+      "score": 0.8911769390106201,
+      "raw_text": "скоростью",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "114",
+      "text": "60",
+      "bbox": [
+        884,
+        1817,
+        953,
+        1856
+      ],
+      "poly": [
+        [
+          884,
+          1817
+        ],
+        [
+          953,
+          1817
+        ],
+        [
+          953,
+          1856
+        ],
+        [
+          884,
+          1856
+        ]
+      ],
+      "score": 0.9998003244400024,
+      "raw_text": "60",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "117",
+      "text": "со",
+      "bbox": [
+        596,
+        1824,
+        658,
+        1853
+      ],
+      "poly": [
+        [
+          596,
+          1824
+        ],
+        [
+          658,
+          1824
+        ],
+        [
+          658,
+          1853
+        ],
+        [
+          596,
+          1853
+        ]
+      ],
+      "score": 0.7408316731452942,
+      "raw_text": "со",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "118",
+      "text": "сколько часов легковая машина догонит грузовик?",
+      "bbox": [
+        148,
+        1860,
+        1194,
+        1910
+      ],
+      "poly": [
+        [
+          148,
+          1864
+        ],
+        [
+          1193,
+          1860
+        ],
+        [
+          1194,
+          1907
+        ],
+        [
+          148,
+          1910
+        ]
+      ],
+      "score": 0.9804505705833435,
+      "raw_text": "сколько часов легковая машина догонит грузовик?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "119",
+      "text": "",
+      "bbox": [
+        810,
+        1926,
+        847,
+        1976
+      ],
+      "poly": [
+        [
+          810,
+          1926
+        ],
+        [
+          847,
+          1926
+        ],
+        [
+          847,
+          1976
+        ],
+        [
+          810,
+          1976
+        ]
+      ],
+      "score": 0.44676876068115234,
+      "raw_text": "i",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "120",
+      "text": "17",
+      "bbox": [
+        1341,
+        1957,
+        1393,
+        2001
+      ],
+      "poly": [
+        [
+          1341,
+          1957
+        ],
+        [
+          1393,
+          1957
+        ],
+        [
+          1393,
+          2001
+        ],
+        [
+          1341,
+          2001
+        ]
+      ],
+      "score": 0.9999022483825684,
+      "raw_text": "17",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "v₁ = 175 м/мин     v₂ = 75 м/мин     tвстр. = 2 мин\nДом А.    S = ? м    Дом С.        Стадион",
+      "bbox": [
+        741,
+        402,
+        1299,
+        518
+      ],
+      "source_line_ids": [
+        "5",
+        "6",
+        "7",
+        "9",
+        "10",
+        "11",
+        "14",
+        "15",
+        "16"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          741,
+          402
+        ],
+        [
+          1299,
+          402
+        ],
+        [
+          1299,
+          518
+        ],
+        [
+          741,
+          518
+        ]
+      ]
+    },
+    {
+      "id": "math_2",
+      "text": "Река | Общая протяжённость | По территории Казахстана\nШу | 1 186 км | 800 км\nУрал | 2 428 км | 1 082 км\nТобыл | 1 591 км | 800 км\nСырдария | 2 219 км | 1 400 км\nЕсиль | 2 450 км | 1 400 км\nЕртис | 4 248 км | 1 698 км\nИле | 1 439 км | 815 км",
+      "bbox": [
+        129,
+        820,
+        744,
+        1288
+      ],
+      "source_line_ids": [
+        "29",
+        "30",
+        "33",
+        "35",
+        "36",
+        "37",
+        "39",
+        "40",
+        "42",
+        "43",
+        "44",
+        "46",
+        "47",
+        "48",
+        "51",
+        "52",
+        "53",
+        "55",
+        "56",
+        "58",
+        "57",
+        "60",
+        "61",
+        "62",
+        "66",
+        "64",
+        "67",
+        "75",
+        "76",
+        "77"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          129,
+          820
+        ],
+        [
+          744,
+          820
+        ],
+        [
+          744,
+          1288
+        ],
+        [
+          129,
+          1288
+        ]
+      ]
+    },
+    {
+      "id": "math_3",
+      "text": "км\n4 500  4 000  3 500  3 000  2 500  2 000  1 500  1 000  500  0\nШу  Урал  Тобыл  Сырдария  Есиль  Ертис  Иле\nОбщая протяжённость     По территории Казахстана",
+      "bbox": [
+        777,
+        833,
+        1306,
+        1289
+      ],
+      "source_line_ids": [
+        "31",
+        "32",
+        "34",
+        "38",
+        "41",
+        "45",
+        "49",
+        "50",
+        "54",
+        "59",
+        "63",
+        "65",
+        "68",
+        "69",
+        "70",
+        "71",
+        "74",
+        "72",
+        "73",
+        "78",
+        "79",
+        "80"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          777,
+          833
+        ],
+        [
+          1306,
+          833
+        ],
+        [
+          1306,
+          1289
+        ],
+        [
+          777,
+          1289
+        ]
+      ]
+    },
+    {
+      "id": "add_1",
+      "text": "4",
+      "bbox": [
+        183,
+        739,
+        215,
+        782
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          183,
+          739
+        ],
+        [
+          215,
+          739
+        ],
+        [
+          215,
+          782
+        ],
+        [
+          183,
+          782
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        741,
+        402,
+        1299,
+        518
+      ],
+      "transcription": "v₁ = 175 м/мин     v₂ = 75 м/мин     tвстр. = 2 мин\nДом А.    S = ? м    Дом С.        Стадион",
+      "reason": "Подписи чертежа, «встр.» напечатано нижним индексом."
+    },
+    {
+      "bbox": [
+        129,
+        820,
+        744,
+        1288
+      ],
+      "transcription": "Река | Общая протяжённость | По территории Казахстана\nШу | 1 186 км | 800 км\nУрал | 2 428 км | 1 082 км\nТобыл | 1 591 км | 800 км\nСырдария | 2 219 км | 1 400 км\nЕсиль | 2 450 км | 1 400 км\nЕртис | 4 248 км | 1 698 км\nИле | 1 439 км | 815 км",
+      "reason": "Строки таблицы."
+    },
+    {
+      "bbox": [
+        777,
+        833,
+        1306,
+        1289
+      ],
+      "transcription": "км\n4 500  4 000  3 500  3 000  2 500  2 000  1 500  1 000  500  0\nШу  Урал  Тобыл  Сырдария  Есиль  Ертис  Иле\nОбщая протяжённость     По территории Казахстана",
+      "reason": "Печатные деления и подписи диаграммы."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex principal review",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "23a13707e2bf383c11ca408432a3b1e48db9b6eb09a26780b2c0e860ee3cd297"
+  }
+}

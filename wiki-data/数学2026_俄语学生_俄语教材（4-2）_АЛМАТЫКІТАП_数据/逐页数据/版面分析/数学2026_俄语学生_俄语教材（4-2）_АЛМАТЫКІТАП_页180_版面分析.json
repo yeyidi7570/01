@@ -1,0 +1,30 @@
+{
+  "res": {
+    "input_path": "/workspace/textbook-ocr/full-work/original/180.png",
+    "page_index": null,
+    "boxes": [
+      {
+        "cls_id": 1,
+        "label": "image",
+        "score": 0.6794038414955139,
+        "coordinate": [
+          229.2280731201172,
+          546.984130859375,
+          345.6826171875,
+          664.8306274414062
+        ]
+      },
+      {
+        "cls_id": 20,
+        "label": "header_image",
+        "score": 0.5454357862472534,
+        "coordinate": [
+          623.7386474609375,
+          150.59820556640625,
+          832.1238403320312,
+          343.4727783203125
+        ]
+      }
+    ]
+  }
+}

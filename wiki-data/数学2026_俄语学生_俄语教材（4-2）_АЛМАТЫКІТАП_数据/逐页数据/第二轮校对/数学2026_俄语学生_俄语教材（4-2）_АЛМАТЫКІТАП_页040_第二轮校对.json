@@ -1,0 +1,68 @@
+{
+  "page": 40,
+  "corrections": {
+    "8": "",
+    "12": "",
+    "26": "12 см",
+    "27": "M",
+    "28": "2",
+    "30": "S△ - ? см²",
+    "32": "5 см",
+    "34": "K",
+    "41": "РАССУЖДАЙ!",
+    "44": "на",
+    "60": ""
+  },
+  "additions": [
+    {
+      "bbox": [
+        827,
+        1012,
+        850,
+        1041
+      ],
+      "text": "L",
+      "reason": "Пропущено OCR."
+    },
+    {
+      "bbox": [
+        184,
+        1321,
+        216,
+        1367
+      ],
+      "text": "3",
+      "reason": "Пропущено OCR."
+    },
+    {
+      "bbox": [
+        182,
+        1618,
+        216,
+        1664
+      ],
+      "text": "4",
+      "reason": "Пропущено OCR."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        807,
+        996,
+        1290,
+        1202
+      ],
+      "transcription": "L         12 см          M\n                S△ - ? см²   5 см\nK                        N",
+      "reason": "Подписи чертежа, △ напечатан нижним индексом."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "source_images_directly_viewed": true,
+    "reviewer": "Codex /root/ru42_b1",
+    "reviewer_type": "AI",
+    "printed_page_label": "38"
+  }
+}

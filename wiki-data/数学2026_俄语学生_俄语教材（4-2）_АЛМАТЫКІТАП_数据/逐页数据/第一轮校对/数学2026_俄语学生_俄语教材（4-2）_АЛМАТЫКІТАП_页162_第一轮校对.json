@@ -1,0 +1,38 @@
+{
+  "page": 162,
+  "corrections": {
+    "11": "(пирамида, цилиндр, конус),",
+    "31": ""
+  },
+  "additions": [
+    {
+      "bbox": [
+        182,
+        623,
+        216,
+        668
+      ],
+      "text": "1",
+      "reason": "Текст виден на скане и отсутствует в строках OCR."
+    },
+    {
+      "bbox": [
+        182,
+        1383,
+        217,
+        1428
+      ],
+      "text": "2",
+      "reason": "Текст виден на скане и отсутствует в строках OCR."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "source_images_directly_viewed": true,
+    "reviewer": "Codex /root/ru42_a3",
+    "reviewer_type": "AI",
+    "printed_page_label": "160"
+  }
+}
