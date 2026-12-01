@@ -1,0 +1,43 @@
+{
+  "page": 1,
+  "corrections": {
+    "2": "РУССКИЙ ЯЗЫК",
+    "3": "",
+    "4": "",
+    "5": "",
+    "6": "",
+    "7": "И-",
+    "11": "iQ"
+  },
+  "additions": [
+    {
+      "bbox": [
+        922,
+        1515,
+        971,
+        1562
+      ],
+      "text": "Э-",
+      "reason": "Крупная буква с дефисом на иллюстрации."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [
+    {
+      "bbox": [
+        151,
+        1355,
+        1121,
+        1601
+      ],
+      "reason": "Мелкие стилизованные надписи внутри иллюстрации читаются фрагментарно."
+    }
+  ],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "reviewer": "Codex /root/russian26_a1",
+    "source_images_directly_viewed": true,
+    "printed_page_label": null
+  }
+}

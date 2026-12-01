@@ -1,0 +1,32 @@
+{
+  "page": 1,
+  "corrections": {
+    "2": "РУССКИЙ ЯЗЫК",
+    "3": "",
+    "4": "",
+    "5": "",
+    "6": "",
+    "7": "",
+    "11": "iQ"
+  },
+  "additions": [],
+  "math_regions": [],
+  "uncertainties": [
+    {
+      "bbox": [
+        437,
+        1371,
+        1119,
+        1609
+      ],
+      "reason": "Надписи на предметах обложки отрисованы неразборчиво."
+    }
+  ],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "reviewer": "Codex /root/russian26_b1",
+    "source_images_directly_viewed": true,
+    "printed_page_label": null
+  }
+}

@@ -1,0 +1,785 @@
+{
+  "page": 120,
+  "pdf_page_number": 120,
+  "width": 1444,
+  "height": 2044,
+  "lines": [
+    {
+      "id": "0",
+      "text": "7. Определи падеж выделенных имён существительных.",
+      "bbox": [
+        213,
+        121,
+        1180,
+        163
+      ],
+      "poly": [
+        [
+          213,
+          121
+        ],
+        [
+          1180,
+          126
+        ],
+        [
+          1180,
+          163
+        ],
+        [
+          213,
+          158
+        ]
+      ],
+      "score": 0.989485502243042,
+      "raw_text": "7.Определи падеж выделенных имён существительных.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "",
+      "bbox": [
+        256,
+        188,
+        917,
+        235
+      ],
+      "poly": [
+        [
+          256,
+          188
+        ],
+        [
+          917,
+          193
+        ],
+        [
+          917,
+          235
+        ],
+        [
+          256,
+          230
+        ]
+      ],
+      "score": 0.9441801905632019,
+      "raw_text": "Внуки приехали к бабушке в аул.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Внуки приехали к бабушке в аул."
+    },
+    {
+      "id": "2",
+      "text": "а) В. п. и Д. п.;",
+      "bbox": [
+        255,
+        266,
+        550,
+        315
+      ],
+      "poly": [
+        [
+          255,
+          266
+        ],
+        [
+          550,
+          268
+        ],
+        [
+          549,
+          315
+        ],
+        [
+          255,
+          312
+        ]
+      ],
+      "score": 0.8471027612686157,
+      "raw_text": "a) B.п.и Д.п.;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "б) П. п. и И. п.;",
+      "bbox": [
+        254,
+        313,
+        556,
+        363
+      ],
+      "poly": [
+        [
+          254,
+          313
+        ],
+        [
+          556,
+          313
+        ],
+        [
+          556,
+          363
+        ],
+        [
+          254,
+          363
+        ]
+      ],
+      "score": 0.9263834357261658,
+      "raw_text": "б) П. п. и И. п.;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "в) Д. п. и В. п.;",
+      "bbox": [
+        253,
+        362,
+        551,
+        413
+      ],
+      "poly": [
+        [
+          253,
+          362
+        ],
+        [
+          551,
+          362
+        ],
+        [
+          551,
+          413
+        ],
+        [
+          253,
+          413
+        ]
+      ],
+      "score": 0.843579888343811,
+      "raw_text": "в) Д.п.и В.п.;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "г) Д. п. и И. п.",
+      "bbox": [
+        256,
+        412,
+        537,
+        455
+      ],
+      "poly": [
+        [
+          256,
+          412
+        ],
+        [
+          537,
+          412
+        ],
+        [
+          537,
+          455
+        ],
+        [
+          256,
+          455
+        ]
+      ],
+      "score": 0.8950586318969727,
+      "raw_text": "г) Д. п. и И. п.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "8. Что не является словосочетанием в предложении?",
+      "bbox": [
+        211,
+        504,
+        1110,
+        542
+      ],
+      "poly": [
+        [
+          211,
+          504
+        ],
+        [
+          1110,
+          504
+        ],
+        [
+          1110,
+          542
+        ],
+        [
+          211,
+          542
+        ]
+      ],
+      "score": 0.9853518009185791,
+      "raw_text": "8. Что не является словосочетанием в предложении?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "На стене висела красивая картина.",
+      "bbox": [
+        256,
+        560,
+        974,
+        605
+      ],
+      "poly": [
+        [
+          256,
+          560
+        ],
+        [
+          974,
+          566
+        ],
+        [
+          973,
+          605
+        ],
+        [
+          256,
+          599
+        ]
+      ],
+      "score": 0.9202182292938232,
+      "raw_text": "На стене висела красивая картина.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "8",
+      "text": "а) на стене висела;",
+      "bbox": [
+        254,
+        641,
+        616,
+        680
+      ],
+      "poly": [
+        [
+          254,
+          641
+        ],
+        [
+          616,
+          641
+        ],
+        [
+          616,
+          680
+        ],
+        [
+          254,
+          680
+        ]
+      ],
+      "score": 0.897243082523346,
+      "raw_text": "a) на стене висела;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "9",
+      "text": "б) висела картина;",
+      "bbox": [
+        254,
+        687,
+        617,
+        729
+      ],
+      "poly": [
+        [
+          254,
+          687
+        ],
+        [
+          617,
+          690
+        ],
+        [
+          617,
+          729
+        ],
+        [
+          254,
+          725
+        ]
+      ],
+      "score": 0.9562913179397583,
+      "raw_text": "б) висела картина;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "10",
+      "text": "в) красивая картина.",
+      "bbox": [
+        254,
+        736,
+        668,
+        778
+      ],
+      "poly": [
+        [
+          254,
+          736
+        ],
+        [
+          668,
+          736
+        ],
+        [
+          668,
+          778
+        ],
+        [
+          254,
+          778
+        ]
+      ],
+      "score": 0.9575319290161133,
+      "raw_text": "в) красивая картина.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "11",
+      "text": "9. Укажи слово, которое в предложении является подлежащим.",
+      "bbox": [
+        209,
+        830,
+        1304,
+        874
+      ],
+      "poly": [
+        [
+          209,
+          830
+        ],
+        [
+          1304,
+          835
+        ],
+        [
+          1304,
+          874
+        ],
+        [
+          209,
+          869
+        ]
+      ],
+      "score": 0.9783684015274048,
+      "raw_text": "9. Укажи слово, которое в предложении является подлежащим.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "12",
+      "text": "Мама сварила повидло из яблок.",
+      "bbox": [
+        248,
+        887,
+        890,
+        931
+      ],
+      "poly": [
+        [
+          248,
+          887
+        ],
+        [
+          890,
+          889
+        ],
+        [
+          890,
+          931
+        ],
+        [
+          248,
+          930
+        ]
+      ],
+      "score": 0.9565421938896179,
+      "raw_text": "Мама сварила повидло из яблок.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "13",
+      "text": "а) яблок;",
+      "bbox": [
+        251,
+        954,
+        436,
+        1005
+      ],
+      "poly": [
+        [
+          252,
+          954
+        ],
+        [
+          436,
+          957
+        ],
+        [
+          435,
+          1005
+        ],
+        [
+          251,
+          1002
+        ]
+      ],
+      "score": 0.9232304096221924,
+      "raw_text": "a) яблок;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "14",
+      "text": "б) мама;",
+      "bbox": [
+        250,
+        1002,
+        422,
+        1057
+      ],
+      "poly": [
+        [
+          252,
+          1002
+        ],
+        [
+          422,
+          1009
+        ],
+        [
+          421,
+          1057
+        ],
+        [
+          250,
+          1050
+        ]
+      ],
+      "score": 0.8217043876647949,
+      "raw_text": "б) мама;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "15",
+      "text": "в) повидло.",
+      "bbox": [
+        251,
+        1054,
+        480,
+        1100
+      ],
+      "poly": [
+        [
+          252,
+          1054
+        ],
+        [
+          480,
+          1056
+        ],
+        [
+          479,
+          1100
+        ],
+        [
+          251,
+          1097
+        ]
+      ],
+      "score": 0.9338762164115906,
+      "raw_text": "в) повидло.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "16",
+      "text": "10. Определи имя существительное 3-го склонения.",
+      "bbox": [
+        193,
+        1149,
+        1077,
+        1192
+      ],
+      "poly": [
+        [
+          193,
+          1149
+        ],
+        [
+          1077,
+          1153
+        ],
+        [
+          1077,
+          1192
+        ],
+        [
+          193,
+          1187
+        ]
+      ],
+      "score": 0.9869242310523987,
+      "raw_text": "10. Определи имя существительное 3-го склонения.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "17",
+      "text": "а) янтарь;",
+      "bbox": [
+        256,
+        1218,
+        457,
+        1265
+      ],
+      "poly": [
+        [
+          257,
+          1218
+        ],
+        [
+          457,
+          1222
+        ],
+        [
+          456,
+          1265
+        ],
+        [
+          256,
+          1261
+        ]
+      ],
+      "score": 0.9122758507728577,
+      "raw_text": "a)янтарь;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "18",
+      "text": "б) музей;",
+      "bbox": [
+        252,
+        1261,
+        439,
+        1318
+      ],
+      "poly": [
+        [
+          253,
+          1261
+        ],
+        [
+          439,
+          1265
+        ],
+        [
+          438,
+          1318
+        ],
+        [
+          252,
+          1314
+        ]
+      ],
+      "score": 0.8853142857551575,
+      "raw_text": "б) музей;",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "19",
+      "text": "в) осень.",
+      "bbox": [
+        256,
+        1316,
+        429,
+        1360
+      ],
+      "poly": [
+        [
+          256,
+          1316
+        ],
+        [
+          429,
+          1316
+        ],
+        [
+          429,
+          1360
+        ],
+        [
+          256,
+          1360
+        ]
+      ],
+      "score": 0.8958922624588013,
+      "raw_text": "в)осень.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "20",
+      "text": "",
+      "bbox": [
+        831,
+        1810,
+        849,
+        1826
+      ],
+      "poly": [
+        [
+          831,
+          1810
+        ],
+        [
+          849,
+          1810
+        ],
+        [
+          849,
+          1826
+        ],
+        [
+          831,
+          1826
+        ]
+      ],
+      "score": 0.23070552945137024,
+      "raw_text": "G",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "21",
+      "text": "",
+      "bbox": [
+        801,
+        1823,
+        829,
+        1865
+      ],
+      "poly": [
+        [
+          801,
+          1823
+        ],
+        [
+          829,
+          1823
+        ],
+        [
+          829,
+          1865
+        ],
+        [
+          801,
+          1865
+        ]
+      ],
+      "score": 0.3787846863269806,
+      "raw_text": "E",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "22",
+      "text": "118",
+      "bbox": [
+        144,
+        1930,
+        210,
+        1969
+      ],
+      "poly": [
+        [
+          144,
+          1930
+        ],
+        [
+          210,
+          1930
+        ],
+        [
+          210,
+          1969
+        ],
+        [
+          144,
+          1969
+        ]
+      ],
+      "score": 0.9998364448547363,
+      "raw_text": "118",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "Внуки приехали к **бабушке** в **аул**.",
+      "bbox": [
+        256,
+        190,
+        922,
+        235
+      ],
+      "source_line_ids": [
+        "1"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          256,
+          190
+        ],
+        [
+          922,
+          190
+        ],
+        [
+          922,
+          235
+        ],
+        [
+          256,
+          235
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        256,
+        190,
+        922,
+        235
+      ],
+      "transcription": "Внуки приехали к **бабушке** в **аул**.",
+      "reason": "Печатные выделения существительных для задания."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex principal review",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "37109b553d1eaa7a3af4f91cbad073d845f01de3bb22a7e0d4c6832abaff3f15"
+  }
+}

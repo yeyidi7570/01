@@ -1,0 +1,255 @@
+{
+  "stage": "inference",
+  "processed_pdf_pages": [
+    1,
+    2,
+    6,
+    18,
+    61,
+    121,
+    178,
+    179,
+    180
+  ],
+  "det_limit": 1800,
+  "worker_python": "/workspace/textbook-ocr/paddle-venv/bin/python",
+  "cache": "/workspace/textbook-ocr/paddle-cache",
+  "timeout_seconds": 180,
+  "retries": 1,
+  "page_results": [
+    {
+      "page": 1,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.976,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/001_raw_attempt0_1796119726064435001.log"
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.177,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/001_layout_attempt0_1796119726064506929.log"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.646,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/002_raw_attempt0_1796119730241474457.log"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.981,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/002_layout_attempt0_1796119731040797486.log"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.275,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/006_raw_attempt0_1796119733890263091.log"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.477,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/006_layout_attempt0_1796119734023795882.log"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.728,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/018_raw_attempt0_1796119736508930849.log"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.743,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/018_layout_attempt0_1796119740167938337.log"
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.913,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/061_raw_attempt0_1796119742913678409.log"
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.783,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/061_layout_attempt0_1796119744238497854.log"
+        }
+      ]
+    },
+    {
+      "page": 121,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.66,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/121_raw_attempt0_1796119747026861876.log"
+        }
+      ]
+    },
+    {
+      "page": 121,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.841,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/121_layout_attempt0_1796119749829080568.log"
+        }
+      ]
+    },
+    {
+      "page": 178,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 9.278,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/178_raw_attempt0_1796119752673542766.log"
+        }
+      ]
+    },
+    {
+      "page": 178,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.93,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/178_layout_attempt0_1796119754688916494.log"
+        }
+      ]
+    },
+    {
+      "page": 179,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.394,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/179_raw_attempt0_1796119757621643984.log"
+        }
+      ]
+    },
+    {
+      "page": 179,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.635,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/179_layout_attempt0_1796119761017490530.log"
+        }
+      ]
+    },
+    {
+      "page": 180,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.317,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/180_raw_attempt0_1796119761954673965.log"
+        }
+      ]
+    },
+    {
+      "page": 180,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.631,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part1/work/review/180_layout_attempt0_1796119763658063084.log"
+        }
+      ]
+    }
+  ]
+}
