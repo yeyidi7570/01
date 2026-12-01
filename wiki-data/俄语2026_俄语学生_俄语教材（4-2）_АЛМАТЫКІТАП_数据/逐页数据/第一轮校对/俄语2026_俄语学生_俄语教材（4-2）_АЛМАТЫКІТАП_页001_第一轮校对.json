@@ -1,0 +1,32 @@
+{
+  "page": 1,
+  "corrections": {
+    "5": "РУССКИЙ ЯЗЫК",
+    "6": "",
+    "7": "",
+    "8": "",
+    "9": "",
+    "12": "iQ",
+    "14": "АЛМАТЫКІТАП"
+  },
+  "additions": [],
+  "math_regions": [],
+  "uncertainties": [
+    {
+      "bbox": [
+        132,
+        1354,
+        1126,
+        1618
+      ],
+      "reason": "Мелкие условные надписи в иллюстрации на обложке местами неразборчивы."
+    }
+  ],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "reviewer": "Codex /root/ru26p2_a1",
+    "source_images_directly_viewed": true,
+    "printed_page_label": null
+  }
+}

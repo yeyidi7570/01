@@ -1,0 +1,42 @@
+{
+  "page": 1,
+  "corrections": {
+    "5": "РУССКИЙ ЯЗЫК",
+    "6": "",
+    "7": "",
+    "8": "",
+    "9": "И-",
+    "10": "Ә-",
+    "12": "IQ",
+    "14": "АЛМАТЫКІТАП"
+  },
+  "additions": [],
+  "math_regions": [],
+  "uncertainties": [
+    {
+      "bbox": [
+        740,
+        1472,
+        1113,
+        1597
+      ],
+      "reason": "Мелкие подписи на карточке в иллюстрации неразличимы."
+    },
+    {
+      "bbox": [
+        451,
+        1435,
+        741,
+        1517
+      ],
+      "reason": "Рукописный текст на тетрадной странице в иллюстрации неразличим."
+    }
+  ],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "reviewer": "Codex /root/ru26p2_b1",
+    "source_images_directly_viewed": true,
+    "printed_page_label": null
+  }
+}

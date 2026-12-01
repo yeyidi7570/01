@@ -1,0 +1,3814 @@
+{
+  "stage": "inference",
+  "processed_pdf_pages": [
+    1,
+    61,
+    121,
+    2,
+    62,
+    122,
+    3,
+    63,
+    123,
+    4,
+    64,
+    124,
+    5,
+    65,
+    125,
+    6,
+    66,
+    126,
+    7,
+    67,
+    127,
+    8,
+    68,
+    128,
+    9,
+    69,
+    129,
+    10,
+    70,
+    130,
+    11,
+    71,
+    131,
+    12,
+    72,
+    132,
+    13,
+    73,
+    133,
+    14,
+    74,
+    134,
+    15,
+    75,
+    135,
+    16,
+    76,
+    136,
+    17,
+    77,
+    137,
+    18,
+    78,
+    138,
+    19,
+    79,
+    139,
+    20,
+    80,
+    140,
+    21,
+    81,
+    141,
+    22,
+    82,
+    142,
+    23,
+    83,
+    143,
+    24,
+    84,
+    144,
+    25,
+    85,
+    145,
+    26,
+    86,
+    146,
+    27,
+    87,
+    147,
+    28,
+    88,
+    148,
+    29,
+    89,
+    149,
+    30,
+    90,
+    150,
+    31,
+    91,
+    151,
+    32,
+    92,
+    152,
+    33,
+    93,
+    153,
+    34,
+    94,
+    154,
+    35,
+    95,
+    155,
+    36,
+    96,
+    156,
+    37,
+    97,
+    157,
+    38,
+    98,
+    158,
+    39,
+    99,
+    159,
+    40,
+    100,
+    160,
+    41,
+    101,
+    161,
+    42,
+    102,
+    162,
+    43,
+    103,
+    163,
+    44,
+    104,
+    164,
+    45,
+    105,
+    165,
+    46,
+    106,
+    166,
+    47,
+    107,
+    167,
+    48,
+    108,
+    168,
+    49,
+    109,
+    169,
+    50,
+    110,
+    170,
+    51,
+    111,
+    171,
+    52,
+    112,
+    172,
+    53,
+    113,
+    173,
+    54,
+    114,
+    174,
+    55,
+    115,
+    175,
+    56,
+    116,
+    176,
+    57,
+    117,
+    177,
+    58,
+    118,
+    178,
+    59,
+    119,
+    179,
+    60,
+    120,
+    180
+  ],
+  "det_limit": 1800,
+  "worker_python": "/workspace/textbook-ocr/paddle-venv/bin/python",
+  "cache": "/workspace/textbook-ocr/paddle-cache",
+  "timeout_seconds": 180,
+  "retries": 1,
+  "page_results": [
+    {
+      "page": 1,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 1,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 61,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 61,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 121,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 121,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 2,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 2,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 62,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.523,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/062_raw_attempt0_1796121700658262516.log"
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.744,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/062_layout_attempt0_1796121700658139280.log"
+        }
+      ]
+    },
+    {
+      "page": 122,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.734,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/122_raw_attempt0_1796121703403730600.log"
+        }
+      ]
+    },
+    {
+      "page": 122,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.0,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/122_layout_attempt0_1796121707184083634.log"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.005,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/003_raw_attempt0_1796121710186377538.log"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.692,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/003_layout_attempt0_1796121711142540691.log"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.974,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/063_raw_attempt0_1796121713836103885.log"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.526,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/063_layout_attempt0_1796121714192855850.log"
+        }
+      ]
+    },
+    {
+      "page": 123,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.418,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/123_raw_attempt0_1796121716721264148.log"
+        }
+      ]
+    },
+    {
+      "page": 123,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.728,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/123_layout_attempt0_1796121721814181631.log"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.574,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/004_raw_attempt0_1796121724141854282.log"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.883,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/004_layout_attempt0_1796121724543568345.log"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.154,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/064_raw_attempt0_1796121727429212267.log"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.576,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/064_layout_attempt0_1796121731719795341.log"
+        }
+      ]
+    },
+    {
+      "page": 124,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.701,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/124_raw_attempt0_1796121734296737005.log"
+        }
+      ]
+    },
+    {
+      "page": 124,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.756,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/124_layout_attempt0_1796121734584339066.log"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.056,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/005_raw_attempt0_1796121737347597816.log"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.591,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/005_layout_attempt0_1796121743001262769.log"
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.762,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/065_raw_attempt0_1796121744407496253.log"
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.689,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/065_layout_attempt0_1796121745596780396.log"
+        }
+      ]
+    },
+    {
+      "page": 125,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.318,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/125_raw_attempt0_1796121748289332894.log"
+        }
+      ]
+    },
+    {
+      "page": 125,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.682,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/125_layout_attempt0_1796121752171004516.log"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 6,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 66,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.052,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/066_raw_attempt0_1796121754863026556.log"
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.291,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/066_layout_attempt0_1796121755608063107.log"
+        }
+      ]
+    },
+    {
+      "page": 126,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.107,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/126_raw_attempt0_1796121758901542249.log"
+        }
+      ]
+    },
+    {
+      "page": 126,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.876,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/126_layout_attempt0_1796121760917510614.log"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.166,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/007_raw_attempt0_1796121763794801589.log"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.727,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/007_layout_attempt0_1796121765010772948.log"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.775,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/067_raw_attempt0_1796121767741218319.log"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.73,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/067_layout_attempt0_1796121770963252527.log"
+        }
+      ]
+    },
+    {
+      "page": 127,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.516,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/127_raw_attempt0_1796121773696055124.log"
+        }
+      ]
+    },
+    {
+      "page": 127,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.73,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/127_layout_attempt0_1796121775518164131.log"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.413,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/008_raw_attempt0_1796121778251836756.log"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.841,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/008_layout_attempt0_1796121780214893155.log"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.771,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/068_raw_attempt0_1796121783086101264.log"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.426,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/068_layout_attempt0_1796121783666959560.log"
+        }
+      ]
+    },
+    {
+      "page": 128,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.386,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/128_raw_attempt0_1796121786095059989.log"
+        }
+      ]
+    },
+    {
+      "page": 128,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.934,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/128_layout_attempt0_1796121788861029123.log"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.579,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/009_raw_attempt0_1796121791800054975.log"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.73,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/009_layout_attempt0_1796121794482867741.log"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.101,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/069_raw_attempt0_1796121797215290414.log"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.782,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/069_layout_attempt0_1796121799381381616.log"
+        }
+      ]
+    },
+    {
+      "page": 129,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.777,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/129_raw_attempt0_1796121802166185983.log"
+        }
+      ]
+    },
+    {
+      "page": 129,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.776,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/129_layout_attempt0_1796121802317283026.log"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.051,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/010_raw_attempt0_1796121805096593537.log"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.737,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/010_layout_attempt0_1796121808945834877.log"
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.546,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/070_raw_attempt0_1796121811686102393.log"
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.672,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/070_layout_attempt0_1796121813149872026.log"
+        }
+      ]
+    },
+    {
+      "page": 130,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.116,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/130_raw_attempt0_1796121815823273380.log"
+        }
+      ]
+    },
+    {
+      "page": 130,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.729,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/130_layout_attempt0_1796121817233103063.log"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.505,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/011_raw_attempt0_1796121819970074699.log"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.625,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/011_layout_attempt0_1796121822943314273.log"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.339,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/071_raw_attempt0_1796121825571263492.log"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.288,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/071_layout_attempt0_1796121826476655348.log"
+        }
+      ]
+    },
+    {
+      "page": 131,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.623,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/131_raw_attempt0_1796121829766025524.log"
+        }
+      ]
+    },
+    {
+      "page": 131,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.58,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/131_layout_attempt0_1796121833914291349.log"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.826,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/012_raw_attempt0_1796121836390666340.log"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.475,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/012_layout_attempt0_1796121836495814486.log"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.94,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/072_raw_attempt0_1796121838972536653.log"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.689,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/072_layout_attempt0_1796121844218351899.log"
+        }
+      ]
+    },
+    {
+      "page": 132,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.43,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/132_raw_attempt0_1796121846913014598.log"
+        }
+      ]
+    },
+    {
+      "page": 132,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.527,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/132_layout_attempt0_1796121846914087047.log"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.682,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/013_raw_attempt0_1796121849443978659.log"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.527,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/013_layout_attempt0_1796121855347761930.log"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.048,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/073_raw_attempt0_1796121856127223619.log"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.637,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/073_layout_attempt0_1796121857878743774.log"
+        }
+      ]
+    },
+    {
+      "page": 133,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.539,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/133_raw_attempt0_1796121860520291176.log"
+        }
+      ]
+    },
+    {
+      "page": 133,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.032,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/133_layout_attempt0_1796121862176676456.log"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.074,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/014_raw_attempt0_1796121865212191328.log"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.581,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/014_layout_attempt0_1796121866060850041.log"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.06,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/074_raw_attempt0_1796121868645015493.log"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.323,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/074_layout_attempt0_1796121872290332016.log"
+        }
+      ]
+    },
+    {
+      "page": 134,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.067,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/134_raw_attempt0_1796121873706417246.log"
+        }
+      ]
+    },
+    {
+      "page": 134,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.574,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/134_layout_attempt0_1796121874614212160.log"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.746,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/015_raw_attempt0_1796121877204739973.log"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.894,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/015_layout_attempt0_1796121881775986458.log"
+        }
+      ]
+    },
+    {
+      "page": 75,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.15,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/075_raw_attempt0_1796121884671844751.log"
+        }
+      ]
+    },
+    {
+      "page": 75,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.784,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/075_layout_attempt0_1796121884952388969.log"
+        }
+      ]
+    },
+    {
+      "page": 135,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.09,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/135_raw_attempt0_1796121887738899068.log"
+        }
+      ]
+    },
+    {
+      "page": 135,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.793,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/135_layout_attempt0_1796121892824740593.log"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.856,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/016_raw_attempt0_1796121895620715774.log"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.776,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/016_layout_attempt0_1796121895829910985.log"
+        }
+      ]
+    },
+    {
+      "page": 76,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.886,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/076_raw_attempt0_1796121898608551058.log"
+        }
+      ]
+    },
+    {
+      "page": 76,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.693,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/076_layout_attempt0_1796121901478632317.log"
+        }
+      ]
+    },
+    {
+      "page": 136,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.026,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/136_raw_attempt0_1796121904174704438.log"
+        }
+      ]
+    },
+    {
+      "page": 136,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.733,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/136_layout_attempt0_1796121905495735532.log"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.826,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/017_raw_attempt0_1796121908236923944.log"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.783,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/017_layout_attempt0_1796121910201984156.log"
+        }
+      ]
+    },
+    {
+      "page": 77,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.212,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/077_raw_attempt0_1796121912987128678.log"
+        }
+      ]
+    },
+    {
+      "page": 77,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.846,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/077_layout_attempt0_1796121915064684915.log"
+        }
+      ]
+    },
+    {
+      "page": 137,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.831,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/137_raw_attempt0_1796121917916307008.log"
+        }
+      ]
+    },
+    {
+      "page": 137,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.579,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/137_layout_attempt0_1796121920200777994.log"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 18,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 78,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.409,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/078_raw_attempt0_1796121922786886340.log"
+        }
+      ]
+    },
+    {
+      "page": 78,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.786,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/078_layout_attempt0_1796121925750208233.log"
+        }
+      ]
+    },
+    {
+      "page": 138,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.434,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/138_raw_attempt0_1796121928542560322.log"
+        }
+      ]
+    },
+    {
+      "page": 138,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.781,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/138_layout_attempt0_1796121930197378535.log"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.552,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/019_raw_attempt0_1796121932981303793.log"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.629,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/019_layout_attempt0_1796121936978486341.log"
+        }
+      ]
+    },
+    {
+      "page": 79,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.362,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/079_raw_attempt0_1796121939535311308.log"
+        }
+      ]
+    },
+    {
+      "page": 79,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.529,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/079_layout_attempt0_1796121939608352187.log"
+        }
+      ]
+    },
+    {
+      "page": 139,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.723,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/139_raw_attempt0_1796121942139246538.log"
+        }
+      ]
+    },
+    {
+      "page": 139,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.576,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/139_layout_attempt0_1796121946898697268.log"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.431,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/020_raw_attempt0_1796121949477431521.log"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.578,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/020_layout_attempt0_1796121949863036178.log"
+        }
+      ]
+    },
+    {
+      "page": 80,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.614,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/080_raw_attempt0_1796121952444524146.log"
+        }
+      ]
+    },
+    {
+      "page": 80,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.622,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/080_layout_attempt0_1796121957910720802.log"
+        }
+      ]
+    },
+    {
+      "page": 140,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.48,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/140_raw_attempt0_1796121959060823471.log"
+        }
+      ]
+    },
+    {
+      "page": 140,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.726,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/140_layout_attempt0_1796121960534145131.log"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.965,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/021_raw_attempt0_1796121963263936327.log"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.83,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/021_layout_attempt0_1796121966544123861.log"
+        }
+      ]
+    },
+    {
+      "page": 81,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.285,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/081_raw_attempt0_1796121969376718527.log"
+        }
+      ]
+    },
+    {
+      "page": 81,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.889,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/081_layout_attempt0_1796121970232051504.log"
+        }
+      ]
+    },
+    {
+      "page": 141,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 9.546,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/141_raw_attempt0_1796121973124034048.log"
+        }
+      ]
+    },
+    {
+      "page": 141,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.882,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/141_layout_attempt0_1796121976664205476.log"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.133,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/022_raw_attempt0_1796121979548505391.log"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.788,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/022_layout_attempt0_1796121982671607515.log"
+        }
+      ]
+    },
+    {
+      "page": 82,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.151,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/082_raw_attempt0_1796121985462150078.log"
+        }
+      ]
+    },
+    {
+      "page": 82,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.483,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/082_layout_attempt0_1796121986684214813.log"
+        }
+      ]
+    },
+    {
+      "page": 142,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.135,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/142_raw_attempt0_1796121989168091088.log"
+        }
+      ]
+    },
+    {
+      "page": 142,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.832,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/142_layout_attempt0_1796121991613880184.log"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.578,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/023_raw_attempt0_1796121994449067924.log"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.048,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/023_layout_attempt0_1796121997306409289.log"
+        }
+      ]
+    },
+    {
+      "page": 83,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.496,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/083_raw_attempt0_1796122000357343471.log"
+        }
+      ]
+    },
+    {
+      "page": 83,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.245,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/083_layout_attempt0_1796122002029250736.log"
+        }
+      ]
+    },
+    {
+      "page": 143,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.196,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/143_raw_attempt0_1796122005278469269.log"
+        }
+      ]
+    },
+    {
+      "page": 143,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.684,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/143_layout_attempt0_1796122007856356630.log"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.801,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/024_raw_attempt0_1796122010543394511.log"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.834,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/024_layout_attempt0_1796122013476291485.log"
+        }
+      ]
+    },
+    {
+      "page": 84,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.311,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/084_raw_attempt0_1796122016312386560.log"
+        }
+      ]
+    },
+    {
+      "page": 84,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.588,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/084_layout_attempt0_1796122017345727251.log"
+        }
+      ]
+    },
+    {
+      "page": 144,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.119,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/144_raw_attempt0_1796122019936492018.log"
+        }
+      ]
+    },
+    {
+      "page": 144,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.879,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/144_layout_attempt0_1796122022625404377.log"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.516,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/025_raw_attempt0_1796122025506781581.log"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.592,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/025_layout_attempt0_1796122027056757167.log"
+        }
+      ]
+    },
+    {
+      "page": 85,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.821,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/085_raw_attempt0_1796122029650574452.log"
+        }
+      ]
+    },
+    {
+      "page": 85,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.44,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/085_layout_attempt0_1796122032024214798.log"
+        }
+      ]
+    },
+    {
+      "page": 145,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.334,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/145_raw_attempt0_1796122035467689651.log"
+        }
+      ]
+    },
+    {
+      "page": 145,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.093,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/145_layout_attempt0_1796122036472483184.log"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.126,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/026_raw_attempt0_1796122039569784993.log"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.983,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/026_layout_attempt0_1796122043805658285.log"
+        }
+      ]
+    },
+    {
+      "page": 86,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.173,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/086_raw_attempt0_1796122046697342169.log"
+        }
+      ]
+    },
+    {
+      "page": 86,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.628,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/086_layout_attempt0_1796122046789563892.log"
+        }
+      ]
+    },
+    {
+      "page": 146,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.752,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/146_raw_attempt0_1796122049420004528.log"
+        }
+      ]
+    },
+    {
+      "page": 146,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.902,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/146_layout_attempt0_1796122054872545897.log"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.6,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/027_raw_attempt0_1796122057173629708.log"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.624,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/027_layout_attempt0_1796122057775494038.log"
+        }
+      ]
+    },
+    {
+      "page": 87,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.72,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/087_raw_attempt0_1796122060400799687.log"
+        }
+      ]
+    },
+    {
+      "page": 87,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.131,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/087_layout_attempt0_1796122063775940025.log"
+        }
+      ]
+    },
+    {
+      "page": 147,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.163,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/147_raw_attempt0_1796122066908079171.log"
+        }
+      ]
+    },
+    {
+      "page": 147,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.722,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/147_layout_attempt0_1796122068121624893.log"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.576,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/028_raw_attempt0_1796122070844551758.log"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.734,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/028_layout_attempt0_1796122074073220998.log"
+        }
+      ]
+    },
+    {
+      "page": 88,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.508,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/088_raw_attempt0_1796122076809402719.log"
+        }
+      ]
+    },
+    {
+      "page": 88,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.881,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/088_layout_attempt0_1796122078425049245.log"
+        }
+      ]
+    },
+    {
+      "page": 148,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 10.338,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/148_raw_attempt0_1796122081309870252.log"
+        }
+      ]
+    },
+    {
+      "page": 148,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.941,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/148_layout_attempt0_1796122085319506507.log"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 11.104,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/029_raw_attempt0_1796122091267370073.log"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.103,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/029_layout_attempt0_1796122091649423486.log"
+        }
+      ]
+    },
+    {
+      "page": 89,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 12.405,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/089_raw_attempt0_1796122095755018377.log"
+        }
+      ]
+    },
+    {
+      "page": 89,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.185,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/089_layout_attempt0_1796122102373768509.log"
+        }
+      ]
+    },
+    {
+      "page": 149,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.831,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/149_raw_attempt0_1796122107560883945.log"
+        }
+      ]
+    },
+    {
+      "page": 149,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.307,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/149_layout_attempt0_1796122108166573039.log"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 10.41,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/030_raw_attempt0_1796122111478712738.log"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.742,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/030_layout_attempt0_1796122114393451304.log"
+        }
+      ]
+    },
+    {
+      "page": 90,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.816,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/090_raw_attempt0_1796122117137030894.log"
+        }
+      ]
+    },
+    {
+      "page": 90,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.052,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/090_layout_attempt0_1796122121890960529.log"
+        }
+      ]
+    },
+    {
+      "page": 150,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.006,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/150_raw_attempt0_1796122124944807960.log"
+        }
+      ]
+    },
+    {
+      "page": 150,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.583,
+          "status": "ok",
+          "log": "/workspace/russian-2026-part2/work/review/150_layout_attempt0_1796122125955041288.log"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/031.json",
+          "log": "/workspace/russian-2026-part2/work/review/031_raw_attempt0_1796122128540738223.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/031.json",
+          "log": "/workspace/russian-2026-part2/work/review/031_raw_attempt1_1796122144004930228.log"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "kind": "layout",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/layout/031.json",
+          "log": "/workspace/russian-2026-part2/work/review/031_layout_attempt0_1796122132955389752.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/layout/031.json",
+          "log": "/workspace/russian-2026-part2/work/review/031_layout_attempt1_1796122141013822541.log"
+        }
+      ]
+    },
+    {
+      "page": 91,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/091.json",
+          "log": "/workspace/russian-2026-part2/work/review/091_raw_attempt0_1796122147749700435.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/091.json",
+          "log": "/workspace/russian-2026-part2/work/review/091_raw_attempt1_1796122164561874527.log"
+        }
+      ]
+    },
+    {
+      "page": 91,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 151,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 151,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 32,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/032.json",
+          "log": "/workspace/russian-2026-part2/work/review/032_raw_attempt0_1796122156572135838.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/032.json",
+          "log": "/workspace/russian-2026-part2/work/review/032_raw_attempt1_1796122174771879425.log"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 92,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 92,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 152,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 152,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 33,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 33,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 93,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 93,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 153,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/153.json",
+          "log": "/workspace/russian-2026-part2/work/review/153_raw_attempt0_1796122179892785943.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/153.json",
+          "log": "/workspace/russian-2026-part2/work/review/153_raw_attempt1_1796122198939511808.log"
+        }
+      ]
+    },
+    {
+      "page": 153,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 34,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 34,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 94,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 94,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 154,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 154,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 35,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/035.json",
+          "log": "/workspace/russian-2026-part2/work/review/035_raw_attempt0_1796122197695669254.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/035.json",
+          "log": "/workspace/russian-2026-part2/work/review/035_raw_attempt1_1796122220952473906.log"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 95,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 95,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 155,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 155,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 36,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 36,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 96,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 96,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 156,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 156,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 37,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/037.json",
+          "log": "/workspace/russian-2026-part2/work/review/037_raw_attempt0_1796122217974285887.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/037.json",
+          "log": "/workspace/russian-2026-part2/work/review/037_raw_attempt1_1796122230248616364.log"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 97,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 97,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 157,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 157,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 38,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 38,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 98,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 98,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 158,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 158,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 39,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/039.json",
+          "log": "/workspace/russian-2026-part2/work/review/039_raw_attempt0_1796122241641700723.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/039.json",
+          "log": "/workspace/russian-2026-part2/work/review/039_raw_attempt1_1796122263438643814.log"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 99,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 99,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 159,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/159.json",
+          "log": "/workspace/russian-2026-part2/work/review/159_raw_attempt0_1796122246121878929.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/159.json",
+          "log": "/workspace/russian-2026-part2/work/review/159_raw_attempt1_1796122259566160356.log"
+        }
+      ]
+    },
+    {
+      "page": 159,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 40,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 40,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 100,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 100,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 160,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 160,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 41,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 41,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 101,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 101,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 161,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 161,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 42,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 42,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 102,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/102.json",
+          "log": "/workspace/russian-2026-part2/work/review/102_raw_attempt0_1796122273281332325.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/102.json",
+          "log": "/workspace/russian-2026-part2/work/review/102_raw_attempt1_1796122290060911661.log"
+        }
+      ]
+    },
+    {
+      "page": 102,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 162,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 162,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 43,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 43,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 103,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 103,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 163,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/163.json",
+          "log": "/workspace/russian-2026-part2/work/review/163_raw_attempt0_1796122288313739391.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/163.json",
+          "log": "/workspace/russian-2026-part2/work/review/163_raw_attempt1_1796122310765408269.log"
+        }
+      ]
+    },
+    {
+      "page": 163,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 44,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 44,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 104,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 104,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 164,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 164,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 45,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/045.json",
+          "log": "/workspace/russian-2026-part2/work/review/045_raw_attempt0_1796122307671538043.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/045.json",
+          "log": "/workspace/russian-2026-part2/work/review/045_raw_attempt1_1796122322567067690.log"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 105,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 105,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 165,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 165,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 46,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 46,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 106,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 106,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 166,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 166,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 47,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/047.json",
+          "log": "/workspace/russian-2026-part2/work/review/047_raw_attempt0_1796122333364020604.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/047.json",
+          "log": "/workspace/russian-2026-part2/work/review/047_raw_attempt1_1796122350954144495.log"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 107,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 107,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 167,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/167.json",
+          "log": "/workspace/russian-2026-part2/work/review/167_raw_attempt0_1796122339785366733.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/167.json",
+          "log": "/workspace/russian-2026-part2/work/review/167_raw_attempt1_1796122357653120550.log"
+        }
+      ]
+    },
+    {
+      "page": 167,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 48,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 48,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 108,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 108,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 168,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 168,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 49,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 49,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 109,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 109,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 169,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/169.json",
+          "log": "/workspace/russian-2026-part2/work/review/169_raw_attempt0_1796122368061746794.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/169.json",
+          "log": "/workspace/russian-2026-part2/work/review/169_raw_attempt1_1796122386895332132.log"
+        }
+      ]
+    },
+    {
+      "page": 169,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 50,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 50,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 110,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/110.json",
+          "log": "/workspace/russian-2026-part2/work/review/110_raw_attempt0_1796122370272166675.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/110.json",
+          "log": "/workspace/russian-2026-part2/work/review/110_raw_attempt1_1796122388152629275.log"
+        }
+      ]
+    },
+    {
+      "page": 110,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 170,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 170,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 51,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 51,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 111,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 111,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 171,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/171.json",
+          "log": "/workspace/russian-2026-part2/work/review/171_raw_attempt0_1796122402254880482.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/171.json",
+          "log": "/workspace/russian-2026-part2/work/review/171_raw_attempt1_1796122417855681174.log"
+        }
+      ]
+    },
+    {
+      "page": 171,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 52,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 52,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 112,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/112.json",
+          "log": "/workspace/russian-2026-part2/work/review/112_raw_attempt0_1796122404869559500.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/112.json",
+          "log": "/workspace/russian-2026-part2/work/review/112_raw_attempt1_1796122428469842680.log"
+        }
+      ]
+    },
+    {
+      "page": 112,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 172,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 172,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 53,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 53,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 113,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 113,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 173,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 173,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 54,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 54,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 114,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/114.json",
+          "log": "/workspace/russian-2026-part2/work/review/114_raw_attempt0_1796122436772319256.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/114.json",
+          "log": "/workspace/russian-2026-part2/work/review/114_raw_attempt1_1796122461064023728.log"
+        }
+      ]
+    },
+    {
+      "page": 114,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 174,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 174,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 55,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 55,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 115,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 115,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 175,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/175.json",
+          "log": "/workspace/russian-2026-part2/work/review/175_raw_attempt0_1796122453004805797.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/175.json",
+          "log": "/workspace/russian-2026-part2/work/review/175_raw_attempt1_1796122472160227095.log"
+        }
+      ]
+    },
+    {
+      "page": 175,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 56,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 56,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 116,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 116,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 176,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 176,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 57,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 57,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 117,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 117,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 177,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 177,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 58,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/058.json",
+          "log": "/workspace/russian-2026-part2/work/review/058_raw_attempt0_1796122483862467099.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/058.json",
+          "log": "/workspace/russian-2026-part2/work/review/058_raw_attempt1_1796122513052090386.log"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 118,
+      "kind": "raw",
+      "status": "failed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/118.json",
+          "log": "/workspace/russian-2026-part2/work/review/118_raw_attempt0_1796122492775015730.log"
+        },
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "Concurrent output collision: /workspace/russian-2026-part2/work/raw/118.json",
+          "log": "/workspace/russian-2026-part2/work/review/118_raw_attempt1_1796122511855735012.log"
+        }
+      ]
+    },
+    {
+      "page": 118,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 178,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 178,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 59,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 59,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 119,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 119,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 179,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 179,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 60,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 60,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 120,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 120,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 180,
+      "kind": "raw",
+      "status": "reused_valid",
+      "attempts": 0
+    },
+    {
+      "page": 180,
+      "kind": "layout",
+      "status": "reused_valid",
+      "attempts": 0
+    }
+  ]
+}

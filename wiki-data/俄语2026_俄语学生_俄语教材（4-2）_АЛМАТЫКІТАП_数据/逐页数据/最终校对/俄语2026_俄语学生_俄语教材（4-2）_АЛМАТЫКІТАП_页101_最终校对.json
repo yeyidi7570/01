@@ -1,0 +1,2193 @@
+{
+  "page": 101,
+  "pdf_page_number": 101,
+  "width": 1444,
+  "height": 2044,
+  "lines": [
+    {
+      "id": "0",
+      "text": "9.",
+      "bbox": [
+        176,
+        124,
+        229,
+        154
+      ],
+      "poly": [
+        [
+          176,
+          124
+        ],
+        [
+          229,
+          124
+        ],
+        [
+          229,
+          154
+        ],
+        [
+          176,
+          154
+        ]
+      ],
+      "score": 0.9996501207351685,
+      "raw_text": "9.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "Прочитай",
+      "bbox": [
+        222,
+        124,
+        410,
+        160
+      ],
+      "poly": [
+        [
+          222,
+          124
+        ],
+        [
+          410,
+          124
+        ],
+        [
+          410,
+          160
+        ],
+        [
+          222,
+          160
+        ]
+      ],
+      "score": 0.9932262301445007,
+      "raw_text": "Прочитай",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "диалог. Подумай,",
+      "bbox": [
+        411,
+        125,
+        739,
+        160
+      ],
+      "poly": [
+        [
+          411,
+          125
+        ],
+        [
+          739,
+          125
+        ],
+        [
+          739,
+          160
+        ],
+        [
+          411,
+          160
+        ]
+      ],
+      "score": 0.952046275138855,
+      "raw_text": "диалог. Подумай,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "почему",
+      "bbox": [
+        745,
+        129,
+        883,
+        157
+      ],
+      "poly": [
+        [
+          745,
+          129
+        ],
+        [
+          883,
+          129
+        ],
+        [
+          883,
+          157
+        ],
+        [
+          745,
+          157
+        ]
+      ],
+      "score": 0.9982466101646423,
+      "raw_text": "почему",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "мама не может",
+      "bbox": [
+        889,
+        130,
+        1173,
+        157
+      ],
+      "poly": [
+        [
+          889,
+          130
+        ],
+        [
+          1173,
+          130
+        ],
+        [
+          1173,
+          157
+        ],
+        [
+          889,
+          157
+        ]
+      ],
+      "score": 0.9448896646499634,
+      "raw_text": "мама не может",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "понять",
+      "bbox": [
+        1181,
+        131,
+        1309,
+        155
+      ],
+      "poly": [
+        [
+          1181,
+          131
+        ],
+        [
+          1309,
+          131
+        ],
+        [
+          1309,
+          155
+        ],
+        [
+          1181,
+          155
+        ]
+      ],
+      "score": 0.6416905522346497,
+      "raw_text": "понять",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "сына. Предположи, о чём мог говорить мальчик. Дополни его",
+      "bbox": [
+        226,
+        165,
+        1310,
+        203
+      ],
+      "poly": [
+        [
+          226,
+          165
+        ],
+        [
+          1310,
+          168
+        ],
+        [
+          1310,
+          203
+        ],
+        [
+          226,
+          201
+        ]
+      ],
+      "score": 0.9743244647979736,
+      "raw_text": "сына. Предположи, о чём мог говорить мальчик. Дополни его",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "высказывания.",
+      "bbox": [
+        227,
+        213,
+        494,
+        241
+      ],
+      "poly": [
+        [
+          227,
+          213
+        ],
+        [
+          494,
+          213
+        ],
+        [
+          494,
+          241
+        ],
+        [
+          227,
+          241
+        ]
+      ],
+      "score": 0.9774555563926697,
+      "raw_text": "высказывания.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "9",
+      "text": "",
+      "bbox": [
+        713,
+        283,
+        987,
+        325
+      ],
+      "poly": [
+        [
+          713,
+          283
+        ],
+        [
+          987,
+          283
+        ],
+        [
+          987,
+          325
+        ],
+        [
+          713,
+          325
+        ]
+      ],
+      "score": 0.9569551944732666,
+      "raw_text": "-Кого? Что?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "– Кого? Что?"
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        429,
+        284,
+        635,
+        332
+      ],
+      "poly": [
+        [
+          431,
+          284
+        ],
+        [
+          635,
+          289
+        ],
+        [
+          634,
+          332
+        ],
+        [
+          429,
+          327
+        ]
+      ],
+      "score": 0.9354363679885864,
+      "raw_text": "-Я видел.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "– Я видел."
+    },
+    {
+      "id": "10",
+      "text": "",
+      "bbox": [
+        430,
+        343,
+        583,
+        397
+      ],
+      "poly": [
+        [
+          430,
+          348
+        ],
+        [
+          581,
+          343
+        ],
+        [
+          583,
+          392
+        ],
+        [
+          432,
+          397
+        ]
+      ],
+      "score": 0.9112167358398438,
+      "raw_text": "—Дай!!!",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "– Дай!!!"
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        713,
+        346,
+        893,
+        394
+      ],
+      "poly": [
+        [
+          713,
+          346
+        ],
+        [
+          893,
+          346
+        ],
+        [
+          893,
+          394
+        ],
+        [
+          713,
+          394
+        ]
+      ],
+      "score": 0.8052820563316345,
+      "raw_text": "-Кому?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "– Кому?"
+    },
+    {
+      "id": "12",
+      "text": "",
+      "bbox": [
+        889,
+        348,
+        1000,
+        390
+      ],
+      "poly": [
+        [
+          889,
+          348
+        ],
+        [
+          1000,
+          348
+        ],
+        [
+          1000,
+          390
+        ],
+        [
+          889,
+          390
+        ]
+      ],
+      "score": 0.9189561009407043,
+      "raw_text": "Что?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Что?"
+    },
+    {
+      "id": "13",
+      "text": "",
+      "bbox": [
+        432,
+        407,
+        634,
+        453
+      ],
+      "poly": [
+        [
+          433,
+          407
+        ],
+        [
+          634,
+          413
+        ],
+        [
+          633,
+          453
+        ],
+        [
+          432,
+          447
+        ]
+      ],
+      "score": 0.931359589099884,
+      "raw_text": "—Там нет.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "– Там нет."
+    },
+    {
+      "id": "14",
+      "text": "",
+      "bbox": [
+        711,
+        404,
+        1008,
+        454
+      ],
+      "poly": [
+        [
+          711,
+          404
+        ],
+        [
+          1008,
+          407
+        ],
+        [
+          1007,
+          454
+        ],
+        [
+          711,
+          450
+        ]
+      ],
+      "score": 0.8919479250907898,
+      "raw_text": "-Кого? Чего?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "– Кого? Чего?"
+    },
+    {
+      "id": "15",
+      "text": "",
+      "bbox": [
+        429,
+        471,
+        642,
+        522
+      ],
+      "poly": [
+        [
+          431,
+          471
+        ],
+        [
+          642,
+          477
+        ],
+        [
+          641,
+          522
+        ],
+        [
+          429,
+          515
+        ]
+      ],
+      "score": 0.9641459584236145,
+      "raw_text": "-Ядумал.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "– Я думал."
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        712,
+        472,
+        1051,
+        514
+      ],
+      "poly": [
+        [
+          712,
+          472
+        ],
+        [
+          1051,
+          472
+        ],
+        [
+          1051,
+          514
+        ],
+        [
+          712,
+          514
+        ]
+      ],
+      "score": 0.8785034418106079,
+      "raw_text": "-О ком? О чём?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "– О ком? О чём?"
+    },
+    {
+      "id": "17",
+      "text": "• Какой член предложения помог внести дополнение в текст –",
+      "bbox": [
+        218,
+        559,
+        1283,
+        606
+      ],
+      "poly": [
+        [
+          218,
+          559
+        ],
+        [
+          1283,
+          564
+        ],
+        [
+          1283,
+          606
+        ],
+        [
+          218,
+          601
+        ]
+      ],
+      "score": 0.9830946922302246,
+      "raw_text": "Какой член предложения помог внести дополнение в текст",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "19",
+      "text": "или второстепенный? Что он обозначает? От какого",
+      "bbox": [
+        378,
+        605,
+        1310,
+        642
+      ],
+      "poly": [
+        [
+          378,
+          605
+        ],
+        [
+          1310,
+          605
+        ],
+        [
+          1310,
+          642
+        ],
+        [
+          378,
+          642
+        ]
+      ],
+      "score": 0.9857697486877441,
+      "raw_text": "или второстепенный? Что он обозначает? От какого",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "18",
+      "text": "главный",
+      "bbox": [
+        227,
+        608,
+        395,
+        639
+      ],
+      "poly": [
+        [
+          227,
+          610
+        ],
+        [
+          395,
+          608
+        ],
+        [
+          395,
+          636
+        ],
+        [
+          227,
+          639
+        ]
+      ],
+      "score": 0.9740656018257141,
+      "raw_text": "главный",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "20",
+      "text": "члена предложения зависит?",
+      "bbox": [
+        224,
+        645,
+        727,
+        687
+      ],
+      "poly": [
+        [
+          224,
+          651
+        ],
+        [
+          726,
+          645
+        ],
+        [
+          727,
+          681
+        ],
+        [
+          225,
+          687
+        ]
+      ],
+      "score": 0.9851257801055908,
+      "raw_text": "члена предложения зависит?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "22",
+      "text": "Дополнение –",
+      "bbox": [
+        237,
+        728,
+        491,
+        768
+      ],
+      "poly": [
+        [
+          237,
+          728
+        ],
+        [
+          491,
+          728
+        ],
+        [
+          491,
+          768
+        ],
+        [
+          237,
+          768
+        ]
+      ],
+      "score": 0.9857034683227539,
+      "raw_text": "Дополнение",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "21",
+      "text": "",
+      "bbox": [
+        105,
+        737,
+        133,
+        751
+      ],
+      "poly": [
+        [
+          105,
+          737
+        ],
+        [
+          133,
+          737
+        ],
+        [
+          133,
+          751
+        ],
+        [
+          105,
+          751
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "23",
+      "text": "второстепенный",
+      "bbox": [
+        539,
+        733,
+        878,
+        764
+      ],
+      "poly": [
+        [
+          539,
+          733
+        ],
+        [
+          878,
+          733
+        ],
+        [
+          878,
+          764
+        ],
+        [
+          539,
+          764
+        ]
+      ],
+      "score": 0.9973521828651428,
+      "raw_text": "второстепенный",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "24",
+      "text": "член",
+      "bbox": [
+        887,
+        732,
+        990,
+        764
+      ],
+      "poly": [
+        [
+          887,
+          732
+        ],
+        [
+          990,
+          732
+        ],
+        [
+          990,
+          764
+        ],
+        [
+          887,
+          764
+        ]
+      ],
+      "score": 0.9554503560066223,
+      "raw_text": "член",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "25",
+      "text": "предложения,",
+      "bbox": [
+        998,
+        732,
+        1288,
+        767
+      ],
+      "poly": [
+        [
+          998,
+          735
+        ],
+        [
+          1288,
+          732
+        ],
+        [
+          1288,
+          764
+        ],
+        [
+          999,
+          767
+        ]
+      ],
+      "score": 0.9853555560112,
+      "raw_text": "предложения,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "26",
+      "text": "который",
+      "bbox": [
+        191,
+        777,
+        376,
+        817
+      ],
+      "poly": [
+        [
+          191,
+          777
+        ],
+        [
+          376,
+          777
+        ],
+        [
+          376,
+          817
+        ],
+        [
+          191,
+          817
+        ]
+      ],
+      "score": 0.9836987257003784,
+      "raw_text": "который",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "27",
+      "text": "обозначает",
+      "bbox": [
+        384,
+        777,
+        614,
+        816
+      ],
+      "poly": [
+        [
+          384,
+          777
+        ],
+        [
+          614,
+          777
+        ],
+        [
+          614,
+          816
+        ],
+        [
+          384,
+          816
+        ]
+      ],
+      "score": 0.9976366758346558,
+      "raw_text": "обозначает",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "28",
+      "text": "предмет и",
+      "bbox": [
+        624,
+        779,
+        854,
+        817
+      ],
+      "poly": [
+        [
+          624,
+          781
+        ],
+        [
+          854,
+          779
+        ],
+        [
+          854,
+          814
+        ],
+        [
+          624,
+          817
+        ]
+      ],
+      "score": 0.9405069351196289,
+      "raw_text": "предмет и",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "29",
+      "text": " отвечает на вопросы",
+      "bbox": [
+        836,
+        780,
+        1292,
+        816
+      ],
+      "poly": [
+        [
+          836,
+          780
+        ],
+        [
+          1292,
+          780
+        ],
+        [
+          1292,
+          816
+        ],
+        [
+          836,
+          816
+        ]
+      ],
+      "score": 0.9609401822090149,
+      "raw_text": " отвечает на вопросы",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "30",
+      "text": "косвенных падежей:",
+      "bbox": [
+        189,
+        825,
+        600,
+        868
+      ],
+      "poly": [
+        [
+          189,
+          828
+        ],
+        [
+          600,
+          825
+        ],
+        [
+          600,
+          865
+        ],
+        [
+          190,
+          868
+        ]
+      ],
+      "score": 0.9829261302947998,
+      "raw_text": "косвенных падежей:",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "31",
+      "text": "(от, без, у) кого? чего?",
+      "bbox": [
+        441,
+        875,
+        911,
+        933
+      ],
+      "poly": [
+        [
+          441,
+          878
+        ],
+        [
+          910,
+          875
+        ],
+        [
+          911,
+          929
+        ],
+        [
+          441,
+          933
+        ]
+      ],
+      "score": 0.9730930328369141,
+      "raw_text": "(от, без, у) кого? чего?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "32",
+      "text": "(к, по) кому? чему?",
+      "bbox": [
+        442,
+        930,
+        857,
+        986
+      ],
+      "poly": [
+        [
+          442,
+          932
+        ],
+        [
+          857,
+          930
+        ],
+        [
+          857,
+          983
+        ],
+        [
+          442,
+          986
+        ]
+      ],
+      "score": 0.9738662838935852,
+      "raw_text": "(к, по) кому? чему?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "33",
+      "text": "(за, на, в) кого?",
+      "bbox": [
+        444,
+        984,
+        772,
+        1039
+      ],
+      "poly": [
+        [
+          444,
+          984
+        ],
+        [
+          772,
+          984
+        ],
+        [
+          772,
+          1039
+        ],
+        [
+          444,
+          1039
+        ]
+      ],
+      "score": 0.930994987487793,
+      "raw_text": "(за, на, в) кого?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "34",
+      "text": "что?",
+      "bbox": [
+        768,
+        988,
+        871,
+        1030
+      ],
+      "poly": [
+        [
+          768,
+          988
+        ],
+        [
+          871,
+          988
+        ],
+        [
+          871,
+          1030
+        ],
+        [
+          768,
+          1030
+        ]
+      ],
+      "score": 0.9709365367889404,
+      "raw_text": "что?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "35",
+      "text": "(за, с, над, под)",
+      "bbox": [
+        446,
+        1043,
+        751,
+        1089
+      ],
+      "poly": [
+        [
+          446,
+          1043
+        ],
+        [
+          751,
+          1043
+        ],
+        [
+          751,
+          1089
+        ],
+        [
+          446,
+          1089
+        ]
+      ],
+      "score": 0.9185259938240051,
+      "raw_text": "(за,с, над, под)",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "36",
+      "text": "кем? чем?",
+      "bbox": [
+        748,
+        1040,
+        976,
+        1086
+      ],
+      "poly": [
+        [
+          748,
+          1043
+        ],
+        [
+          976,
+          1040
+        ],
+        [
+          976,
+          1084
+        ],
+        [
+          748,
+          1086
+        ]
+      ],
+      "score": 0.971746563911438,
+      "raw_text": "кем? чем?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "37",
+      "text": "(о, на, в, при)",
+      "bbox": [
+        447,
+        1100,
+        730,
+        1143
+      ],
+      "poly": [
+        [
+          447,
+          1100
+        ],
+        [
+          730,
+          1100
+        ],
+        [
+          730,
+          1143
+        ],
+        [
+          447,
+          1143
+        ]
+      ],
+      "score": 0.853040874004364,
+      "raw_text": "(о,на, в, при)",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "38",
+      "text": "о ком?",
+      "bbox": [
+        712,
+        1096,
+        870,
+        1140
+      ],
+      "poly": [
+        [
+          712,
+          1099
+        ],
+        [
+          869,
+          1096
+        ],
+        [
+          870,
+          1137
+        ],
+        [
+          712,
+          1140
+        ]
+      ],
+      "score": 0.676720142364502,
+      "raw_text": "о ком?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "39",
+      "text": "о чём?",
+      "bbox": [
+        870,
+        1096,
+        1011,
+        1137
+      ],
+      "poly": [
+        [
+          870,
+          1096
+        ],
+        [
+          1011,
+          1096
+        ],
+        [
+          1011,
+          1137
+        ],
+        [
+          870,
+          1137
+        ]
+      ],
+      "score": 0.9232755303382874,
+      "raw_text": "о чём?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "40",
+      "text": "Чаще всего дополнение выражено в предложении име-",
+      "bbox": [
+        235,
+        1168,
+        1292,
+        1215
+      ],
+      "poly": [
+        [
+          235,
+          1168
+        ],
+        [
+          1292,
+          1171
+        ],
+        [
+          1292,
+          1215
+        ],
+        [
+          235,
+          1211
+        ]
+      ],
+      "score": 0.986897349357605,
+      "raw_text": "Чаще всего дополнение выражено в предложении име-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "41",
+      "text": "нем существительным.",
+      "bbox": [
+        192,
+        1226,
+        648,
+        1257
+      ],
+      "poly": [
+        [
+          192,
+          1226
+        ],
+        [
+          648,
+          1226
+        ],
+        [
+          648,
+          1257
+        ],
+        [
+          192,
+          1257
+        ]
+      ],
+      "score": 0.9881916046142578,
+      "raw_text": "нем существительным.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "42",
+      "text": "",
+      "bbox": [
+        236,
+        1267,
+        889,
+        1309
+      ],
+      "poly": [
+        [
+          236,
+          1267
+        ],
+        [
+          889,
+          1267
+        ],
+        [
+          889,
+          1309
+        ],
+        [
+          236,
+          1309
+        ]
+      ],
+      "score": 0.9832503795623779,
+      "raw_text": "Дополнение подчёркивается так:",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Дополнение подчёркивается так:"
+    },
+    {
+      "id": "43",
+      "text": "",
+      "bbox": [
+        620,
+        1328,
+        761,
+        1377
+      ],
+      "poly": [
+        [
+          620,
+          1328
+        ],
+        [
+          761,
+          1328
+        ],
+        [
+          761,
+          1377
+        ],
+        [
+          620,
+          1377
+        ]
+      ],
+      "score": 0.8809126615524292,
+      "raw_text": "кому?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "кому?"
+    },
+    {
+      "id": "44",
+      "text": "",
+      "bbox": [
+        760,
+        1337,
+        868,
+        1387
+      ],
+      "poly": [
+        [
+          760,
+          1337
+        ],
+        [
+          868,
+          1337
+        ],
+        [
+          868,
+          1387
+        ],
+        [
+          760,
+          1387
+        ]
+      ],
+      "score": 0.9728123545646667,
+      "raw_text": "что?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что?"
+    },
+    {
+      "id": "45",
+      "text": "",
+      "bbox": [
+        474,
+        1426,
+        1010,
+        1471
+      ],
+      "poly": [
+        [
+          474,
+          1426
+        ],
+        [
+          1010,
+          1429
+        ],
+        [
+          1009,
+          1471
+        ],
+        [
+          474,
+          1468
+        ]
+      ],
+      "score": 0.9354862570762634,
+      "raw_text": "Папа купил сыну ноутбук.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Папа купил сыну ноутбук."
+    },
+    {
+      "id": "46",
+      "text": "10. Спиши предложения, заменяя вопросы подходящими по смыс-",
+      "bbox": [
+        177,
+        1532,
+        1317,
+        1578
+      ],
+      "poly": [
+        [
+          177,
+          1532
+        ],
+        [
+          1317,
+          1535
+        ],
+        [
+          1316,
+          1578
+        ],
+        [
+          177,
+          1574
+        ]
+      ],
+      "score": 0.9840770363807678,
+      "raw_text": "10. Спиши предложения, заменяя вопросы подходящими по смыс-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "47",
+      "text": "",
+      "bbox": [
+        1210,
+        1552,
+        1220,
+        1563
+      ],
+      "poly": [
+        [
+          1210,
+          1552
+        ],
+        [
+          1220,
+          1552
+        ],
+        [
+          1220,
+          1563
+        ],
+        [
+          1210,
+          1563
+        ]
+      ],
+      "score": 0.8846316337585449,
+      "raw_text": "е",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "48",
+      "text": "",
+      "bbox": [
+        100,
+        1574,
+        140,
+        1596
+      ],
+      "poly": [
+        [
+          100,
+          1574
+        ],
+        [
+          140,
+          1574
+        ],
+        [
+          140,
+          1596
+        ],
+        [
+          100,
+          1596
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "50",
+      "text": "Каким членом предложения они являются? Под-",
+      "bbox": [
+        452,
+        1577,
+        1312,
+        1616
+      ],
+      "poly": [
+        [
+          452,
+          1577
+        ],
+        [
+          1312,
+          1577
+        ],
+        [
+          1312,
+          1616
+        ],
+        [
+          452,
+          1616
+        ]
+      ],
+      "score": 0.9797221422195435,
+      "raw_text": "Каким членом предложения они являются? Под-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "49",
+      "text": "лу словами.",
+      "bbox": [
+        241,
+        1582,
+        454,
+        1614
+      ],
+      "poly": [
+        [
+          241,
+          1582
+        ],
+        [
+          454,
+          1582
+        ],
+        [
+          454,
+          1614
+        ],
+        [
+          241,
+          1614
+        ]
+      ],
+      "score": 0.9731536507606506,
+      "raw_text": "лу словами.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "51",
+      "text": "черкни их и главные члены предложения.",
+      "bbox": [
+        240,
+        1624,
+        963,
+        1658
+      ],
+      "poly": [
+        [
+          240,
+          1624
+        ],
+        [
+          963,
+          1624
+        ],
+        [
+          963,
+          1658
+        ],
+        [
+          240,
+          1658
+        ]
+      ],
+      "score": 0.9867079854011536,
+      "raw_text": "черкни их и главные члены предложения.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "52",
+      "text": "",
+      "bbox": [
+        178,
+        1672,
+        366,
+        1720
+      ],
+      "poly": [
+        [
+          179,
+          1672
+        ],
+        [
+          366,
+          1677
+        ],
+        [
+          365,
+          1720
+        ],
+        [
+          178,
+          1715
+        ]
+      ],
+      "score": 0.8989328145980835,
+      "raw_text": "1. Ветер",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1. Ветер"
+    },
+    {
+      "id": "54",
+      "text": "",
+      "bbox": [
+        575,
+        1674,
+        728,
+        1719
+      ],
+      "poly": [
+        [
+          575,
+          1674
+        ],
+        [
+          728,
+          1674
+        ],
+        [
+          728,
+          1719
+        ],
+        [
+          575,
+          1719
+        ]
+      ],
+      "score": 0.9730976819992065,
+      "raw_text": "(что?).",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "(что?)."
+    },
+    {
+      "id": "56",
+      "text": "",
+      "bbox": [
+        802,
+        1676,
+        928,
+        1719
+      ],
+      "poly": [
+        [
+          803,
+          1676
+        ],
+        [
+          928,
+          1679
+        ],
+        [
+          927,
+          1719
+        ],
+        [
+          802,
+          1716
+        ]
+      ],
+      "score": 0.871052622795105,
+      "raw_text": "Mama",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Мама"
+    },
+    {
+      "id": "53",
+      "text": "",
+      "bbox": [
+        379,
+        1680,
+        566,
+        1719
+      ],
+      "poly": [
+        [
+          379,
+          1680
+        ],
+        [
+          566,
+          1680
+        ],
+        [
+          566,
+          1719
+        ],
+        [
+          379,
+          1719
+        ]
+      ],
+      "score": 0.990799069404602,
+      "raw_text": "разогнал",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "разогнал"
+    },
+    {
+      "id": "55",
+      "text": "",
+      "bbox": [
+        741,
+        1678,
+        815,
+        1717
+      ],
+      "poly": [
+        [
+          741,
+          1678
+        ],
+        [
+          815,
+          1678
+        ],
+        [
+          815,
+          1717
+        ],
+        [
+          741,
+          1717
+        ]
+      ],
+      "score": 0.9722014665603638,
+      "raw_text": "2.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2."
+    },
+    {
+      "id": "57",
+      "text": "",
+      "bbox": [
+        943,
+        1679,
+        1173,
+        1718
+      ],
+      "poly": [
+        [
+          943,
+          1679
+        ],
+        [
+          1173,
+          1679
+        ],
+        [
+          1173,
+          1718
+        ],
+        [
+          943,
+          1718
+        ]
+      ],
+      "score": 0.9829998016357422,
+      "raw_text": "прочитала²",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "прочитала²"
+    },
+    {
+      "id": "58",
+      "text": "",
+      "bbox": [
+        1172,
+        1679,
+        1314,
+        1719
+      ],
+      "poly": [
+        [
+          1172,
+          1679
+        ],
+        [
+          1314,
+          1679
+        ],
+        [
+          1314,
+          1719
+        ],
+        [
+          1172,
+          1719
+        ]
+      ],
+      "score": 0.952509343624115,
+      "raw_text": "сказку",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "сказку"
+    },
+    {
+      "id": "59",
+      "text": "",
+      "bbox": [
+        121,
+        1725,
+        1317,
+        1774
+      ],
+      "poly": [
+        [
+          121,
+          1725
+        ],
+        [
+          1317,
+          1725
+        ],
+        [
+          1317,
+          1774
+        ],
+        [
+          121,
+          1774
+        ]
+      ],
+      "score": 0.9589823484420776,
+      "raw_text": "(кому?). 3. Лётчик² управляет (чем?). 4. Моя сестра хорошо",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "(кому?). 3. Лётчик² управляет (чем?). 4. Моя сестра хорошо"
+    },
+    {
+      "id": "60",
+      "text": "",
+      "bbox": [
+        121,
+        1776,
+        1249,
+        1822
+      ],
+      "poly": [
+        [
+          121,
+          1776
+        ],
+        [
+          1249,
+          1776
+        ],
+        [
+          1249,
+          1822
+        ],
+        [
+          121,
+          1822
+        ]
+      ],
+      "score": 0.9771971106529236,
+      "raw_text": "играет³(на чём?). 5. Недавно я прочитал (что?) (о чём?).",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "играет³ (на чём?). 5. Недавно я прочитал (что?) (о чём?)."
+    },
+    {
+      "id": "61",
+      "text": "",
+      "bbox": [
+        1275,
+        1848,
+        1312,
+        1886
+      ],
+      "poly": [
+        [
+          1290,
+          1848
+        ],
+        [
+          1312,
+          1862
+        ],
+        [
+          1296,
+          1886
+        ],
+        [
+          1275,
+          1871
+        ]
+      ],
+      "score": 0.11172954738140106,
+      "raw_text": "A",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "62",
+      "text": "99",
+      "bbox": [
+        1241,
+        1931,
+        1293,
+        1968
+      ],
+      "poly": [
+        [
+          1241,
+          1931
+        ],
+        [
+          1293,
+          1931
+        ],
+        [
+          1293,
+          1968
+        ],
+        [
+          1241,
+          1968
+        ]
+      ],
+      "score": 0.9998766183853149,
+      "raw_text": "99",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "– Я видел.  | – Кого? Что?\n– Дай!!!    | – Кому? Что?\n– Там нет.  | – Кого? Чего?\n– Я думал.  | – О ком? О чём?",
+      "bbox": [
+        431,
+        287,
+        1051,
+        517
+      ],
+      "source_line_ids": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          431,
+          287
+        ],
+        [
+          1051,
+          287
+        ],
+        [
+          1051,
+          517
+        ],
+        [
+          431,
+          517
+        ]
+      ]
+    },
+    {
+      "id": "math_2",
+      "text": "Дополнение подчёркивается так: – – – – – – .",
+      "bbox": [
+        235,
+        1270,
+        1042,
+        1310
+      ],
+      "source_line_ids": [
+        "42"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          235,
+          1270
+        ],
+        [
+          1042,
+          1270
+        ],
+        [
+          1042,
+          1310
+        ],
+        [
+          235,
+          1310
+        ]
+      ]
+    },
+    {
+      "id": "math_3",
+      "text": "          кому?  что?\nПапа купил сыну ноутбук.",
+      "bbox": [
+        472,
+        1331,
+        1011,
+        1488
+      ],
+      "source_line_ids": [
+        "43",
+        "44",
+        "45"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          472,
+          1331
+        ],
+        [
+          1011,
+          1331
+        ],
+        [
+          1011,
+          1488
+        ],
+        [
+          472,
+          1488
+        ]
+      ]
+    },
+    {
+      "id": "math_4",
+      "text": "1. Ветер разогнал (что?). 2. Мама прочитала² сказку\n(кому?). 3. Лётчик² управляет (чем?). 4. Моя сестра хорошо\nиграет³ (на чём?). 5. Недавно я прочитал (что?) (о чём?).",
+      "bbox": [
+        122,
+        1677,
+        1315,
+        1818
+      ],
+      "source_line_ids": [
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          122,
+          1677
+        ],
+        [
+          1315,
+          1677
+        ],
+        [
+          1315,
+          1818
+        ],
+        [
+          122,
+          1818
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        431,
+        287,
+        1051,
+        517
+      ],
+      "transcription": "– Я видел.  | – Кого? Что?\n– Дай!!!    | – Кому? Что?\n– Там нет.  | – Кого? Чего?\n– Я думал.  | – О ком? О чём?",
+      "reason": "Реплики сына слева, реплики матери справа."
+    },
+    {
+      "bbox": [
+        235,
+        1270,
+        1042,
+        1310
+      ],
+      "transcription": "Дополнение подчёркивается так: – – – – – – .",
+      "reason": "В конце строки образец штриховой линии и точка."
+    },
+    {
+      "bbox": [
+        472,
+        1331,
+        1011,
+        1488
+      ],
+      "transcription": "          кому?  что?\nПапа купил сыну ноутбук.",
+      "reason": "Стрелки от «купил» к «сыну» и «ноутбук». Под «Папа» одна черта, под «купил» две, под «сыну» и «ноутбук» штрихи."
+    },
+    {
+      "bbox": [
+        122,
+        1677,
+        1315,
+        1818
+      ],
+      "transcription": "1. Ветер разогнал (что?). 2. Мама прочитала² сказку\n(кому?). 3. Лётчик² управляет (чем?). 4. Моя сестра хорошо\nиграет³ (на чём?). 5. Недавно я прочитал (что?) (о чём?).",
+      "reason": "Надстрочные показатели 2 после «прочитала» и «Лётчик», 3 после «играет»."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex principal review",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "cb86d2e757511e66af2e13eefda09dda61683366d7d9b7cac5a01986eb404eb1"
+  }
+}

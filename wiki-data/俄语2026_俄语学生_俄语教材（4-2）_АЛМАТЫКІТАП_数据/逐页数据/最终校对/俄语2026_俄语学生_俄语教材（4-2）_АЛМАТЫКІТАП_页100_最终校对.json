@@ -1,0 +1,740 @@
+{
+  "page": 100,
+  "pdf_page_number": 100,
+  "width": 1444,
+  "height": 2044,
+  "lines": [
+    {
+      "id": "1",
+      "text": "Прочитай утверждения и выбери из них правильные.",
+      "bbox": [
+        247,
+        147,
+        1169,
+        189
+      ],
+      "poly": [
+        [
+          247,
+          147
+        ],
+        [
+          1169,
+          151
+        ],
+        [
+          1169,
+          189
+        ],
+        [
+          247,
+          186
+        ]
+      ],
+      "score": 0.985889196395874,
+      "raw_text": "Прочитай утверждения и выбери из них правильные.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "0",
+      "text": "8.",
+      "bbox": [
+        195,
+        151,
+        231,
+        179
+      ],
+      "poly": [
+        [
+          195,
+          151
+        ],
+        [
+          231,
+          151
+        ],
+        [
+          231,
+          179
+        ],
+        [
+          195,
+          179
+        ]
+      ],
+      "score": 0.9994962215423584,
+      "raw_text": "8.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "1. Сатурн имеет ледяные кольца.",
+      "bbox": [
+        189,
+        231,
+        845,
+        280
+      ],
+      "poly": [
+        [
+          190,
+          231
+        ],
+        [
+          845,
+          237
+        ],
+        [
+          845,
+          280
+        ],
+        [
+          189,
+          274
+        ]
+      ],
+      "score": 0.9704391360282898,
+      "raw_text": "1. Сатурн имеет ледяные кольца.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "Сатурн является самой маленькой планетой Солнечной",
+      "bbox": [
+        237,
+        290,
+        1324,
+        334
+      ],
+      "poly": [
+        [
+          237,
+          292
+        ],
+        [
+          1324,
+          290
+        ],
+        [
+          1324,
+          332
+        ],
+        [
+          237,
+          334
+        ]
+      ],
+      "score": 0.9821137189865112,
+      "raw_text": "Сатурн является самой маленькой планетой Солнечной",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "2.",
+      "bbox": [
+        193,
+        293,
+        236,
+        327
+      ],
+      "poly": [
+        [
+          193,
+          293
+        ],
+        [
+          236,
+          293
+        ],
+        [
+          236,
+          327
+        ],
+        [
+          193,
+          327
+        ]
+      ],
+      "score": 0.9993084669113159,
+      "raw_text": "2.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        240,
+        343,
+        433,
+        385
+      ],
+      "poly": [
+        [
+          240,
+          348
+        ],
+        [
+          433,
+          343
+        ],
+        [
+          433,
+          380
+        ],
+        [
+          241,
+          385
+        ]
+      ],
+      "score": 0.9240339994430542,
+      "raw_text": "системы.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "системыᶜ."
+    },
+    {
+      "id": "6",
+      "text": "3. Солнце медленно вращается вокруг Земли.",
+      "bbox": [
+        187,
+        398,
+        1082,
+        446
+      ],
+      "poly": [
+        [
+          187,
+          399
+        ],
+        [
+          1082,
+          398
+        ],
+        [
+          1082,
+          445
+        ],
+        [
+          187,
+          446
+        ]
+      ],
+      "score": 0.9826479554176331,
+      "raw_text": "3. Солнце медленно вращается вокруг Земли.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "4. Солнечное излучение поддерживает жизнь на Земле.",
+      "bbox": [
+        187,
+        459,
+        1275,
+        505
+      ],
+      "poly": [
+        [
+          187,
+          459
+        ],
+        [
+          1275,
+          460
+        ],
+        [
+          1275,
+          505
+        ],
+        [
+          187,
+          504
+        ]
+      ],
+      "score": 0.9777652025222778,
+      "raw_text": "4. Солнечное излучение поддерживает жизнь на Земле.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "8",
+      "text": "5. Луна крупнее Земли в несколько раз.",
+      "bbox": [
+        189,
+        520,
+        969,
+        569
+      ],
+      "poly": [
+        [
+          190,
+          520
+        ],
+        [
+          969,
+          526
+        ],
+        [
+          969,
+          569
+        ],
+        [
+          189,
+          563
+        ]
+      ],
+      "score": 0.9749323129653931,
+      "raw_text": "5. Луна крупнее Земли в несколько раз.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "9",
+      "text": "6. Луна является естественным спутником Земли.",
+      "bbox": [
+        188,
+        578,
+        1172,
+        624
+      ],
+      "poly": [
+        [
+          188,
+          578
+        ],
+        [
+          1172,
+          581
+        ],
+        [
+          1172,
+          624
+        ],
+        [
+          188,
+          622
+        ]
+      ],
+      "score": 0.9877631068229675,
+      "raw_text": "6. Луна является естественным спутником Земли.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "10",
+      "text": "7. Марс покрыт красной пылью и кратерами.",
+      "bbox": [
+        189,
+        639,
+        1077,
+        688
+      ],
+      "poly": [
+        [
+          190,
+          639
+        ],
+        [
+          1077,
+          645
+        ],
+        [
+          1077,
+          688
+        ],
+        [
+          189,
+          682
+        ]
+      ],
+      "score": 0.9764068126678467,
+      "raw_text": "7. Марс покрыт красной пылью и кратерами.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "11",
+      "text": "8. Марс – самая большая планета Солнечной системы.",
+      "bbox": [
+        189,
+        699,
+        1251,
+        745
+      ],
+      "poly": [
+        [
+          190,
+          699
+        ],
+        [
+          1251,
+          703
+        ],
+        [
+          1251,
+          745
+        ],
+        [
+          189,
+          741
+        ]
+      ],
+      "score": 0.9621798992156982,
+      "raw_text": "8. Марс - самая большая планета Солнечной системы.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "12",
+      "text": "• Выпиши",
+      "bbox": [
+        238,
+        1589,
+        402,
+        1622
+      ],
+      "poly": [
+        [
+          239,
+          1589
+        ],
+        [
+          402,
+          1595
+        ],
+        [
+          401,
+          1622
+        ],
+        [
+          238,
+          1616
+        ]
+      ],
+      "score": 0.9678295254707336,
+      "raw_text": "Выпиши",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "13",
+      "text": "словосочетания из верных утверждений. Укажи",
+      "bbox": [
+        412,
+        1588,
+        1324,
+        1627
+      ],
+      "poly": [
+        [
+          412,
+          1592
+        ],
+        [
+          1324,
+          1588
+        ],
+        [
+          1324,
+          1622
+        ],
+        [
+          412,
+          1627
+        ]
+      ],
+      "score": 0.9800208210945129,
+      "raw_text": "словосочетания из верных утверждений. Укажи",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "14",
+      "text": "в словосочетаниях главные слова. Поставь вопрос от главных",
+      "bbox": [
+        239,
+        1632,
+        1324,
+        1666
+      ],
+      "poly": [
+        [
+          239,
+          1632
+        ],
+        [
+          1324,
+          1632
+        ],
+        [
+          1324,
+          1666
+        ],
+        [
+          239,
+          1666
+        ]
+      ],
+      "score": 0.9792328476905823,
+      "raw_text": "в словосочетаниях главные слова. Поставь вопрос от главных",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "15",
+      "text": "слов к зависимым.",
+      "bbox": [
+        243,
+        1680,
+        563,
+        1706
+      ],
+      "poly": [
+        [
+          243,
+          1680
+        ],
+        [
+          563,
+          1680
+        ],
+        [
+          563,
+          1706
+        ],
+        [
+          243,
+          1706
+        ]
+      ],
+      "score": 0.954256534576416,
+      "raw_text": "слов к зависимым.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        475,
+        1735,
+        616,
+        1774
+      ],
+      "poly": [
+        [
+          475,
+          1739
+        ],
+        [
+          615,
+          1735
+        ],
+        [
+          616,
+          1770
+        ],
+        [
+          476,
+          1774
+        ]
+      ],
+      "score": 0.8432438969612122,
+      "raw_text": "какие?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "какие?"
+    },
+    {
+      "id": "17",
+      "text": "",
+      "bbox": [
+        663,
+        1788,
+        703,
+        1822
+      ],
+      "poly": [
+        [
+          663,
+          1788
+        ],
+        [
+          703,
+          1788
+        ],
+        [
+          703,
+          1822
+        ],
+        [
+          663,
+          1822
+        ]
+      ],
+      "score": 0.694936990737915,
+      "raw_text": "X",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "X"
+    },
+    {
+      "id": "18",
+      "text": "",
+      "bbox": [
+        191,
+        1820,
+        741,
+        1871
+      ],
+      "poly": [
+        [
+          191,
+          1820
+        ],
+        [
+          741,
+          1825
+        ],
+        [
+          741,
+          1871
+        ],
+        [
+          191,
+          1866
+        ]
+      ],
+      "score": 0.962999165058136,
+      "raw_text": "Образец: Ледяные кольца.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Образец: Ледяные кольца."
+    },
+    {
+      "id": "19",
+      "text": "98",
+      "bbox": [
+        152,
+        1931,
+        203,
+        1968
+      ],
+      "poly": [
+        [
+          152,
+          1931
+        ],
+        [
+          203,
+          1931
+        ],
+        [
+          203,
+          1968
+        ],
+        [
+          152,
+          1968
+        ]
+      ],
+      "score": 0.9999412298202515,
+      "raw_text": "98",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "системыᶜ.",
+      "bbox": [
+        242,
+        346,
+        435,
+        382
+      ],
+      "source_line_ids": [
+        "5"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          242,
+          346
+        ],
+        [
+          435,
+          346
+        ],
+        [
+          435,
+          382
+        ],
+        [
+          242,
+          382
+        ]
+      ]
+    },
+    {
+      "id": "math_2",
+      "text": "                  какие?\nОбразец: Ледяные ← кольца×.",
+      "bbox": [
+        192,
+        1739,
+        741,
+        1877
+      ],
+      "source_line_ids": [
+        "16",
+        "17",
+        "18"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          192,
+          1739
+        ],
+        [
+          741,
+          1739
+        ],
+        [
+          741,
+          1877
+        ],
+        [
+          192,
+          1877
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        242,
+        346,
+        435,
+        382
+      ],
+      "transcription": "системыᶜ.",
+      "reason": "Надстрочная кириллическая «с» после «системы»."
+    },
+    {
+      "bbox": [
+        192,
+        1739,
+        741,
+        1877
+      ],
+      "transcription": "                  какие?\nОбразец: Ледяные ← кольца×.",
+      "reason": "Под «Ледяные» волнистая линия. Над «кольца» стоит крестик. Стрелка с вопросом «какие?» направлена от «кольца» к «Ледяные»."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex principal review",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "cb86d2e757511e66af2e13eefda09dda61683366d7d9b7cac5a01986eb404eb1"
+  }
+}

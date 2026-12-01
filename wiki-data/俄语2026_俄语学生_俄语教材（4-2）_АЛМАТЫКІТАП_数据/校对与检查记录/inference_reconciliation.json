@@ -1,0 +1,141 @@
+{
+  "pages": 180,
+  "raw_valid": 180,
+  "layout_valid": 180,
+  "remaining_failures": 0,
+  "method": "Due to overlap during worker transition the isolated process rejected duplicate publications; every rejected duplicate JSON was compared with retained validated output and matched exactly.",
+  "verified_duplicate_attempts": [
+    {
+      "pdf_page": 31,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 31,
+      "kind": "layout",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 91,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 32,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 153,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 35,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 37,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 39,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 159,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 102,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 163,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 45,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 47,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 167,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 169,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 110,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 171,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 112,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 114,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 175,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 58,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    },
+    {
+      "pdf_page": 118,
+      "kind": "raw",
+      "rejected_duplicate_attempts": 2,
+      "retained_json_equals_both_attempts": true
+    }
+  ]
+}

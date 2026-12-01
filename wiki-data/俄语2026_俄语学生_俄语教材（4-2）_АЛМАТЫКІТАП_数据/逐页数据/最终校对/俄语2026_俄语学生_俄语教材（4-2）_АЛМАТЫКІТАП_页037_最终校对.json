@@ -1,0 +1,2066 @@
+{
+  "page": 37,
+  "pdf_page_number": 37,
+  "width": 1444,
+  "height": 2044,
+  "lines": [
+    {
+      "id": "0",
+      "text": "2. Изучи таблицу. Какая часть слова меняется при изменении",
+      "bbox": [
+        167,
+        116,
+        1315,
+        169
+      ],
+      "poly": [
+        [
+          167,
+          116
+        ],
+        [
+          1315,
+          123
+        ],
+        [
+          1315,
+          169
+        ],
+        [
+          167,
+          162
+        ]
+      ],
+      "score": 0.9865090847015381,
+      "raw_text": "2. Изучи таблицу. Какая часть слова меняется при изменении",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "глагола?",
+      "bbox": [
+        221,
+        163,
+        379,
+        203
+      ],
+      "poly": [
+        [
+          221,
+          167
+        ],
+        [
+          378,
+          163
+        ],
+        [
+          379,
+          199
+        ],
+        [
+          222,
+          203
+        ]
+      ],
+      "score": 0.9325305819511414,
+      "raw_text": "глагола?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "",
+      "bbox": [
+        236,
+        249,
+        367,
+        298
+      ],
+      "poly": [
+        [
+          238,
+          249
+        ],
+        [
+          367,
+          254
+        ],
+        [
+          366,
+          298
+        ],
+        [
+          236,
+          294
+        ]
+      ],
+      "score": 0.9251114130020142,
+      "raw_text": "Число",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Число"
+    },
+    {
+      "id": "3",
+      "text": "",
+      "bbox": [
+        420,
+        249,
+        534,
+        302
+      ],
+      "poly": [
+        [
+          422,
+          249
+        ],
+        [
+          534,
+          255
+        ],
+        [
+          532,
+          302
+        ],
+        [
+          420,
+          296
+        ]
+      ],
+      "score": 0.9323995113372803,
+      "raw_text": "Лицо",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Лицо"
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        591,
+        255,
+        937,
+        301
+      ],
+      "poly": [
+        [
+          592,
+          255
+        ],
+        [
+          937,
+          261
+        ],
+        [
+          936,
+          301
+        ],
+        [
+          591,
+          295
+        ]
+      ],
+      "score": 0.9932929873466492,
+      "raw_text": "Настоящее время",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Настоящее время"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        981,
+        258,
+        1278,
+        300
+      ],
+      "poly": [
+        [
+          981,
+          258
+        ],
+        [
+          1278,
+          258
+        ],
+        [
+          1278,
+          300
+        ],
+        [
+          981,
+          300
+        ]
+      ],
+      "score": 0.9828644394874573,
+      "raw_text": "Будущее время",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Будущее время"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        586,
+        321,
+        804,
+        371
+      ],
+      "poly": [
+        [
+          586,
+          328
+        ],
+        [
+          802,
+          321
+        ],
+        [
+          804,
+          365
+        ],
+        [
+          588,
+          371
+        ]
+      ],
+      "score": 0.9829535484313965,
+      "raw_text": "что делаю?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что делаю?"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        955,
+        321,
+        1192,
+        371
+      ],
+      "poly": [
+        [
+          955,
+          328
+        ],
+        [
+          1191,
+          321
+        ],
+        [
+          1192,
+          365
+        ],
+        [
+          956,
+          371
+        ]
+      ],
+      "score": 0.9620368480682373,
+      "raw_text": "что сделаю?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что сделаю?"
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        232,
+        346,
+        354,
+        395
+      ],
+      "poly": [
+        [
+          232,
+          346
+        ],
+        [
+          354,
+          346
+        ],
+        [
+          354,
+          395
+        ],
+        [
+          232,
+          395
+        ]
+      ],
+      "score": 0.9388259649276733,
+      "raw_text": "Ед.ч.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Ед.ч."
+    },
+    {
+      "id": "9",
+      "text": "",
+      "bbox": [
+        385,
+        343,
+        514,
+        395
+      ],
+      "poly": [
+        [
+          387,
+          343
+        ],
+        [
+          514,
+          346
+        ],
+        [
+          513,
+          395
+        ],
+        [
+          385,
+          392
+        ]
+      ],
+      "score": 0.7818105816841125,
+      "raw_text": "1-е(я)",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1-е(я)"
+    },
+    {
+      "id": "10",
+      "text": "",
+      "bbox": [
+        584,
+        366,
+        824,
+        424
+      ],
+      "poly": [
+        [
+          585,
+          366
+        ],
+        [
+          824,
+          369
+        ],
+        [
+          823,
+          424
+        ],
+        [
+          584,
+          422
+        ]
+      ],
+      "score": 0.47985050082206726,
+      "raw_text": "uдy,cнешу",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "uдy,cнешу"
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        953,
+        366,
+        1193,
+        422
+      ],
+      "poly": [
+        [
+          954,
+          366
+        ],
+        [
+          1193,
+          371
+        ],
+        [
+          1192,
+          422
+        ],
+        [
+          953,
+          417
+        ]
+      ],
+      "score": 0.5688579678535461,
+      "raw_text": "спою,решу",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "спою,решу"
+    },
+    {
+      "id": "12",
+      "text": "",
+      "bbox": [
+        587,
+        432,
+        848,
+        482
+      ],
+      "poly": [
+        [
+          587,
+          438
+        ],
+        [
+          847,
+          432
+        ],
+        [
+          848,
+          475
+        ],
+        [
+          588,
+          482
+        ]
+      ],
+      "score": 0.9925598502159119,
+      "raw_text": "что делаешь?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что делаешь?"
+    },
+    {
+      "id": "13",
+      "text": "",
+      "bbox": [
+        958,
+        434,
+        1234,
+        479
+      ],
+      "poly": [
+        [
+          958,
+          439
+        ],
+        [
+          1234,
+          434
+        ],
+        [
+          1234,
+          474
+        ],
+        [
+          958,
+          479
+        ]
+      ],
+      "score": 0.9717351198196411,
+      "raw_text": "что сделаешь?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что сделаешь?"
+    },
+    {
+      "id": "14",
+      "text": "",
+      "bbox": [
+        384,
+        450,
+        542,
+        508
+      ],
+      "poly": [
+        [
+          386,
+          450
+        ],
+        [
+          542,
+          456
+        ],
+        [
+          540,
+          508
+        ],
+        [
+          384,
+          502
+        ]
+      ],
+      "score": 0.854486346244812,
+      "raw_text": "2-е (ты)",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2-е (ты)"
+    },
+    {
+      "id": "15",
+      "text": "",
+      "bbox": [
+        585,
+        477,
+        925,
+        532
+      ],
+      "poly": [
+        [
+          586,
+          477
+        ],
+        [
+          925,
+          480
+        ],
+        [
+          925,
+          532
+        ],
+        [
+          585,
+          528
+        ]
+      ],
+      "score": 0.7370567321777344,
+      "raw_text": "идёшьспешишь",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "идёшьспешишь"
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        954,
+        479,
+        1286,
+        529
+      ],
+      "poly": [
+        [
+          955,
+          479
+        ],
+        [
+          1286,
+          483
+        ],
+        [
+          1286,
+          529
+        ],
+        [
+          954,
+          526
+        ]
+      ],
+      "score": 0.8217669725418091,
+      "raw_text": "споёшь,решишь",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "споёшь,решишь"
+    },
+    {
+      "id": "17",
+      "text": "",
+      "bbox": [
+        383,
+        539,
+        540,
+        595
+      ],
+      "poly": [
+        [
+          384,
+          539
+        ],
+        [
+          540,
+          542
+        ],
+        [
+          539,
+          595
+        ],
+        [
+          383,
+          592
+        ]
+      ],
+      "score": 0.6684788465499878,
+      "raw_text": "3-е (оH",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3-е (оH"
+    },
+    {
+      "id": "18",
+      "text": "",
+      "bbox": [
+        587,
+        544,
+        811,
+        592
+      ],
+      "poly": [
+        [
+          587,
+          549
+        ],
+        [
+          810,
+          544
+        ],
+        [
+          811,
+          587
+        ],
+        [
+          588,
+          592
+        ]
+      ],
+      "score": 0.9784437417984009,
+      "raw_text": "что делает?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что делает?"
+    },
+    {
+      "id": "19",
+      "text": "",
+      "bbox": [
+        959,
+        546,
+        1199,
+        590
+      ],
+      "poly": [
+        [
+          959,
+          550
+        ],
+        [
+          1199,
+          546
+        ],
+        [
+          1199,
+          586
+        ],
+        [
+          959,
+          590
+        ]
+      ],
+      "score": 0.9790255427360535,
+      "raw_text": "что сделает?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что сделает?"
+    },
+    {
+      "id": "21",
+      "text": "",
+      "bbox": [
+        583,
+        586,
+        889,
+        640
+      ],
+      "poly": [
+        [
+          584,
+          586
+        ],
+        [
+          889,
+          589
+        ],
+        [
+          889,
+          640
+        ],
+        [
+          583,
+          637
+        ]
+      ],
+      "score": 0.5331859588623047,
+      "raw_text": "udёm,cnewum",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "udёm,cnewum"
+    },
+    {
+      "id": "22",
+      "text": "",
+      "bbox": [
+        954,
+        588,
+        1248,
+        641
+      ],
+      "poly": [
+        [
+          955,
+          588
+        ],
+        [
+          1248,
+          593
+        ],
+        [
+          1247,
+          641
+        ],
+        [
+          954,
+          636
+        ]
+      ],
+      "score": 0.6960665583610535,
+      "raw_text": "cnolëm,pewum",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "cnolëm,pewum"
+    },
+    {
+      "id": "20",
+      "text": "",
+      "bbox": [
+        387,
+        593,
+        570,
+        636
+      ],
+      "poly": [
+        [
+          387,
+          593
+        ],
+        [
+          570,
+          593
+        ],
+        [
+          570,
+          636
+        ],
+        [
+          387,
+          636
+        ]
+      ],
+      "score": 0.7606679201126099,
+      "raw_text": "она, оно)",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "она, оно)"
+    },
+    {
+      "id": "23",
+      "text": "",
+      "bbox": [
+        589,
+        656,
+        817,
+        701
+      ],
+      "poly": [
+        [
+          589,
+          661
+        ],
+        [
+          816,
+          656
+        ],
+        [
+          817,
+          696
+        ],
+        [
+          589,
+          701
+        ]
+      ],
+      "score": 0.9906415343284607,
+      "raw_text": "что делаем?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что делаем?"
+    },
+    {
+      "id": "24",
+      "text": "",
+      "bbox": [
+        958,
+        657,
+        1207,
+        701
+      ],
+      "poly": [
+        [
+          958,
+          661
+        ],
+        [
+          1207,
+          657
+        ],
+        [
+          1207,
+          697
+        ],
+        [
+          958,
+          701
+        ]
+      ],
+      "score": 0.9644485116004944,
+      "raw_text": "что сделаем?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что сделаем?"
+    },
+    {
+      "id": "25",
+      "text": "",
+      "bbox": [
+        231,
+        675,
+        363,
+        726
+      ],
+      "poly": [
+        [
+          233,
+          675
+        ],
+        [
+          363,
+          682
+        ],
+        [
+          360,
+          726
+        ],
+        [
+          231,
+          719
+        ]
+      ],
+      "score": 0.9047021865844727,
+      "raw_text": "Мн.ч.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Мн.ч."
+    },
+    {
+      "id": "26",
+      "text": "",
+      "bbox": [
+        386,
+        676,
+        549,
+        727
+      ],
+      "poly": [
+        [
+          386,
+          676
+        ],
+        [
+          549,
+          679
+        ],
+        [
+          548,
+          727
+        ],
+        [
+          386,
+          724
+        ]
+      ],
+      "score": 0.9013228416442871,
+      "raw_text": "1-е(мы)",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1-е(мы)"
+    },
+    {
+      "id": "27",
+      "text": "",
+      "bbox": [
+        585,
+        698,
+        875,
+        752
+      ],
+      "poly": [
+        [
+          586,
+          698
+        ],
+        [
+          875,
+          702
+        ],
+        [
+          874,
+          752
+        ],
+        [
+          585,
+          748
+        ]
+      ],
+      "score": 0.7740529179573059,
+      "raw_text": "идёмспешим",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "идёмспешим"
+    },
+    {
+      "id": "28",
+      "text": "",
+      "bbox": [
+        958,
+        705,
+        1240,
+        748
+      ],
+      "poly": [
+        [
+          958,
+          705
+        ],
+        [
+          1240,
+          705
+        ],
+        [
+          1240,
+          748
+        ],
+        [
+          958,
+          748
+        ]
+      ],
+      "score": 0.6614090800285339,
+      "raw_text": "споём,решим",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "споём,решим"
+    },
+    {
+      "id": "29",
+      "text": "",
+      "bbox": [
+        589,
+        766,
+        828,
+        810
+      ],
+      "poly": [
+        [
+          589,
+          770
+        ],
+        [
+          828,
+          766
+        ],
+        [
+          828,
+          806
+        ],
+        [
+          589,
+          810
+        ]
+      ],
+      "score": 0.9935250282287598,
+      "raw_text": "что делаете?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что делаете?"
+    },
+    {
+      "id": "30",
+      "text": "",
+      "bbox": [
+        959,
+        766,
+        1217,
+        811
+      ],
+      "poly": [
+        [
+          959,
+          771
+        ],
+        [
+          1217,
+          766
+        ],
+        [
+          1217,
+          806
+        ],
+        [
+          959,
+          811
+        ]
+      ],
+      "score": 0.9839755296707153,
+      "raw_text": "что сделаете?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что сделаете?"
+    },
+    {
+      "id": "31",
+      "text": "",
+      "bbox": [
+        384,
+        783,
+        543,
+        841
+      ],
+      "poly": [
+        [
+          386,
+          783
+        ],
+        [
+          543,
+          789
+        ],
+        [
+          541,
+          841
+        ],
+        [
+          384,
+          836
+        ]
+      ],
+      "score": 0.8836390972137451,
+      "raw_text": "2-е (вы)",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2-е (вы)"
+    },
+    {
+      "id": "32",
+      "text": "",
+      "bbox": [
+        586,
+        810,
+        921,
+        861
+      ],
+      "poly": [
+        [
+          587,
+          810
+        ],
+        [
+          921,
+          813
+        ],
+        [
+          920,
+          861
+        ],
+        [
+          586,
+          858
+        ]
+      ],
+      "score": 0.4956916272640228,
+      "raw_text": "uдëme,cneшume",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "uдëme,cneшume"
+    },
+    {
+      "id": "33",
+      "text": "",
+      "bbox": [
+        955,
+        813,
+        1285,
+        859
+      ],
+      "poly": [
+        [
+          956,
+          813
+        ],
+        [
+          1285,
+          816
+        ],
+        [
+          1285,
+          859
+        ],
+        [
+          955,
+          857
+        ]
+      ],
+      "score": 0.7085497975349426,
+      "raw_text": "cnoëme,pewume",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "cnoëme,pewume"
+    },
+    {
+      "id": "34",
+      "text": "",
+      "bbox": [
+        589,
+        877,
+        822,
+        922
+      ],
+      "poly": [
+        [
+          589,
+          882
+        ],
+        [
+          821,
+          877
+        ],
+        [
+          822,
+          917
+        ],
+        [
+          589,
+          922
+        ]
+      ],
+      "score": 0.9890859127044678,
+      "raw_text": "что делают?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что делают?"
+    },
+    {
+      "id": "35",
+      "text": "",
+      "bbox": [
+        959,
+        878,
+        1212,
+        922
+      ],
+      "poly": [
+        [
+          959,
+          882
+        ],
+        [
+          1211,
+          878
+        ],
+        [
+          1212,
+          918
+        ],
+        [
+          959,
+          922
+        ]
+      ],
+      "score": 0.9879563450813293,
+      "raw_text": "что сделают?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "что сделают?"
+    },
+    {
+      "id": "36",
+      "text": "",
+      "bbox": [
+        384,
+        895,
+        558,
+        951
+      ],
+      "poly": [
+        [
+          386,
+          895
+        ],
+        [
+          558,
+          899
+        ],
+        [
+          556,
+          951
+        ],
+        [
+          384,
+          946
+        ]
+      ],
+      "score": 0.8532907962799072,
+      "raw_text": "3-е (они)",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3-е (они)"
+    },
+    {
+      "id": "37",
+      "text": "",
+      "bbox": [
+        585,
+        920,
+        891,
+        980
+      ],
+      "poly": [
+        [
+          586,
+          920
+        ],
+        [
+          891,
+          924
+        ],
+        [
+          891,
+          980
+        ],
+        [
+          585,
+          976
+        ]
+      ],
+      "score": 0.5354084372520447,
+      "raw_text": "идум, cnешат",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "идум, cnешат"
+    },
+    {
+      "id": "38",
+      "text": "",
+      "bbox": [
+        957,
+        928,
+        1257,
+        971
+      ],
+      "poly": [
+        [
+          957,
+          928
+        ],
+        [
+          1257,
+          928
+        ],
+        [
+          1257,
+          971
+        ],
+        [
+          957,
+          971
+        ]
+      ],
+      "score": 0.5894098281860352,
+      "raw_text": "споют,решат",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "споют,решат"
+    },
+    {
+      "id": "39",
+      "text": "Сделай",
+      "bbox": [
+        175,
+        1016,
+        343,
+        1060
+      ],
+      "poly": [
+        [
+          175,
+          1016
+        ],
+        [
+          343,
+          1016
+        ],
+        [
+          343,
+          1060
+        ],
+        [
+          175,
+          1060
+        ]
+      ],
+      "score": 0.9922099113464355,
+      "raw_text": "Сделай",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "40",
+      "text": "вывод: при изменении глагола в форме настоя-",
+      "bbox": [
+        323,
+        1022,
+        1309,
+        1061
+      ],
+      "poly": [
+        [
+          323,
+          1022
+        ],
+        [
+          1309,
+          1022
+        ],
+        [
+          1309,
+          1061
+        ],
+        [
+          323,
+          1061
+        ]
+      ],
+      "score": 0.9602328538894653,
+      "raw_text": " вывод: при изменении глагола в форме настоя-",
+      "review_decision": "Строка сверена с печатным оригиналом."
+    },
+    {
+      "id": "41",
+      "text": "щего или будущего времени изменяется и его личное",
+      "bbox": [
+        114,
+        1063,
+        1155,
+        1111
+      ],
+      "poly": [
+        [
+          114,
+          1065
+        ],
+        [
+          1155,
+          1063
+        ],
+        [
+          1155,
+          1109
+        ],
+        [
+          114,
+          1111
+        ]
+      ],
+      "score": 0.9608246684074402,
+      "raw_text": "щего или будущего времени изменяется и его личное.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "42",
+      "text": "... .",
+      "bbox": [
+        1138,
+        1080,
+        1191,
+        1101
+      ],
+      "poly": [
+        [
+          1138,
+          1080
+        ],
+        [
+          1191,
+          1080
+        ],
+        [
+          1191,
+          1101
+        ],
+        [
+          1138,
+          1101
+        ]
+      ],
+      "score": 0.7978509664535522,
+      "raw_text": "... .",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "43",
+      "text": "",
+      "bbox": [
+        83,
+        1144,
+        157,
+        1187
+      ],
+      "poly": [
+        [
+          83,
+          1144
+        ],
+        [
+          157,
+          1144
+        ],
+        [
+          157,
+          1187
+        ],
+        [
+          83,
+          1187
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "44",
+      "text": "3. Прочитай стихотворение. Какой дождь называют проливным?",
+      "bbox": [
+        169,
+        1143,
+        1299,
+        1192
+      ],
+      "poly": [
+        [
+          169,
+          1143
+        ],
+        [
+          1299,
+          1146
+        ],
+        [
+          1298,
+          1192
+        ],
+        [
+          169,
+          1188
+        ]
+      ],
+      "score": 0.9858977198600769,
+      "raw_text": "3. Прочитай стихотворение. Какой дождь называют проливным?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "45",
+      "text": "Хлынул дожд...к проливной,",
+      "bbox": [
+        284,
+        1212,
+        855,
+        1263
+      ],
+      "poly": [
+        [
+          284,
+          1212
+        ],
+        [
+          855,
+          1216
+        ],
+        [
+          855,
+          1263
+        ],
+        [
+          284,
+          1259
+        ]
+      ],
+      "score": 0.9522352814674377,
+      "raw_text": "Хлынул дожд..к проливной,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "47",
+      "text": "",
+      "bbox": [
+        1265,
+        1231,
+        1315,
+        1282
+      ],
+      "poly": [
+        [
+          1265,
+          1258
+        ],
+        [
+          1292,
+          1231
+        ],
+        [
+          1315,
+          1255
+        ],
+        [
+          1288,
+          1282
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "46",
+      "text": "Застуч...л по крыше.",
+      "bbox": [
+        284,
+        1266,
+        695,
+        1313
+      ],
+      "poly": [
+        [
+          285,
+          1266
+        ],
+        [
+          695,
+          1271
+        ],
+        [
+          695,
+          1313
+        ],
+        [
+          284,
+          1308
+        ]
+      ],
+      "score": 0.9474003314971924,
+      "raw_text": "Застуч..л по крыше.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "48",
+      "text": "Пусть п...мочит, не б...да –",
+      "bbox": [
+        286,
+        1317,
+        802,
+        1363
+      ],
+      "poly": [
+        [
+          287,
+          1317
+        ],
+        [
+          802,
+          1320
+        ],
+        [
+          802,
+          1363
+        ],
+        [
+          286,
+          1361
+        ]
+      ],
+      "score": 0.9285252690315247,
+      "raw_text": "Пусть п...мочит, не б..да –",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "49",
+      "text": "Вырасту п...выше.",
+      "bbox": [
+        284,
+        1369,
+        649,
+        1416
+      ],
+      "poly": [
+        [
+          285,
+          1369
+        ],
+        [
+          649,
+          1373
+        ],
+        [
+          648,
+          1416
+        ],
+        [
+          284,
+          1411
+        ]
+      ],
+      "score": 0.954125702381134,
+      "raw_text": "Вырасту п...выше.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "50",
+      "text": "Брат торопится д...мой",
+      "bbox": [
+        283,
+        1419,
+        737,
+        1465
+      ],
+      "poly": [
+        [
+          283,
+          1419
+        ],
+        [
+          737,
+          1419
+        ],
+        [
+          737,
+          1465
+        ],
+        [
+          283,
+          1465
+        ]
+      ],
+      "score": 0.9537584781646729,
+      "raw_text": "Брат торопится д...мой",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "51",
+      "text": "С зонтик...м, в н...кидке.",
+      "bbox": [
+        284,
+        1469,
+        770,
+        1517
+      ],
+      "poly": [
+        [
+          285,
+          1469
+        ],
+        [
+          770,
+          1475
+        ],
+        [
+          769,
+          1517
+        ],
+        [
+          284,
+          1511
+        ]
+      ],
+      "score": 0.9102227687835693,
+      "raw_text": "С зонтик...м, в н..кидке.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "52",
+      "text": "Мне кр...чит:",
+      "bbox": [
+        284,
+        1519,
+        549,
+        1569
+      ],
+      "poly": [
+        [
+          285,
+          1519
+        ],
+        [
+          549,
+          1525
+        ],
+        [
+          548,
+          1569
+        ],
+        [
+          284,
+          1562
+        ]
+      ],
+      "score": 0.9464870095252991,
+      "raw_text": "Мне кр..чит:",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "53",
+      "text": "– Д...мой ск...рей!",
+      "bbox": [
+        284,
+        1567,
+        634,
+        1621
+      ],
+      "poly": [
+        [
+          284,
+          1571
+        ],
+        [
+          634,
+          1567
+        ],
+        [
+          634,
+          1617
+        ],
+        [
+          285,
+          1621
+        ]
+      ],
+      "score": 0.8919121623039246,
+      "raw_text": "– Д..мой ск..рей!",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "54",
+      "text": "Вым...кнешь до нитки!",
+      "bbox": [
+        287,
+        1625,
+        734,
+        1664
+      ],
+      "poly": [
+        [
+          287,
+          1625
+        ],
+        [
+          734,
+          1625
+        ],
+        [
+          734,
+          1664
+        ],
+        [
+          287,
+          1664
+        ]
+      ],
+      "score": 0.9621264934539795,
+      "raw_text": "Вым...кнешь до нитки!",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "55",
+      "text": "(Н. Силков)",
+      "bbox": [
+        661,
+        1681,
+        869,
+        1725
+      ],
+      "poly": [
+        [
+          661,
+          1681
+        ],
+        [
+          869,
+          1681
+        ],
+        [
+          869,
+          1725
+        ],
+        [
+          661,
+          1725
+        ]
+      ],
+      "score": 0.8422829508781433,
+      "raw_text": "(Н.Силков)",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "56",
+      "text": "Спиши текст, вставляя пропущенные буквы. Найди глаголы,",
+      "bbox": [
+        226,
+        1755,
+        1308,
+        1795
+      ],
+      "poly": [
+        [
+          226,
+          1755
+        ],
+        [
+          1308,
+          1758
+        ],
+        [
+          1307,
+          1795
+        ],
+        [
+          226,
+          1793
+        ]
+      ],
+      "score": 0.9803212881088257,
+      "raw_text": "Спиши текст, вставляя пропущенные буквы. Найди глаголы,",
+      "review_decision": "Строка сверена с печатным оригиналом."
+    },
+    {
+      "id": "57",
+      "text": "определи их время.",
+      "bbox": [
+        224,
+        1798,
+        563,
+        1834
+      ],
+      "poly": [
+        [
+          225,
+          1798
+        ],
+        [
+          563,
+          1800
+        ],
+        [
+          563,
+          1834
+        ],
+        [
+          224,
+          1832
+        ]
+      ],
+      "score": 0.9640997648239136,
+      "raw_text": "определи их время.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "58",
+      "text": "Укажи лицо и число глаголов настоящего и будущего времени.",
+      "bbox": [
+        219,
+        1832,
+        1305,
+        1874
+      ],
+      "poly": [
+        [
+          219,
+          1832
+        ],
+        [
+          1305,
+          1835
+        ],
+        [
+          1305,
+          1874
+        ],
+        [
+          219,
+          1871
+        ]
+      ],
+      "score": 0.9866026639938354,
+      "raw_text": "Укажи лицо и число глаголов настоящего и будущего времени.",
+      "review_decision": "Строка сверена с печатным оригиналом."
+    },
+    {
+      "id": "59",
+      "text": "35",
+      "bbox": [
+        1241,
+        1928,
+        1294,
+        1971
+      ],
+      "poly": [
+        [
+          1241,
+          1928
+        ],
+        [
+          1294,
+          1928
+        ],
+        [
+          1294,
+          1971
+        ],
+        [
+          1241,
+          1971
+        ]
+      ],
+      "score": 0.9996764659881592,
+      "raw_text": "35",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "Число | Лицо | Настоящее время | Будущее время\nЕд. ч. | 1-е (я) | что делаю? ид[у], спеш[у] | что сделаю? спо[ю], реш[у]\n | 2-е (ты) | что делаешь? ид[ёшь], спеш[ишь] | что сделаешь? спо[ёшь], реш[ишь]\n | 3-е (он, она, оно) | что делает? ид[ёт], спеш[ит] | что сделает? спо[ёт], реш[ит]\nМн. ч. | 1-е (мы) | что делаем? ид[ём], спеш[им] | что сделаем? спо[ём], реш[им]\n | 2-е (вы) | что делаете? ид[ёте], спеш[ите] | что сделаете? спо[ёте], реш[ите]\n | 3-е (они) | что делают? ид[ут], спеш[ат] | что сделают? спо[ют], реш[ат]",
+      "bbox": [
+        220,
+        236,
+        1310,
+        980
+      ],
+      "source_line_ids": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          220,
+          236
+        ],
+        [
+          1310,
+          236
+        ],
+        [
+          1310,
+          980
+        ],
+        [
+          220,
+          980
+        ]
+      ]
+    },
+    {
+      "id": "add_1",
+      "text": "•",
+      "bbox": [
+        192,
+        1765,
+        208,
+        1781
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          192,
+          1765
+        ],
+        [
+          208,
+          1765
+        ],
+        [
+          208,
+          1781
+        ],
+        [
+          192,
+          1781
+        ]
+      ]
+    },
+    {
+      "id": "add_2",
+      "text": "•",
+      "bbox": [
+        192,
+        1845,
+        208,
+        1860
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          192,
+          1845
+        ],
+        [
+          208,
+          1845
+        ],
+        [
+          208,
+          1860
+        ],
+        [
+          192,
+          1860
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        220,
+        236,
+        1310,
+        980
+      ],
+      "transcription": "Число | Лицо | Настоящее время | Будущее время\nЕд. ч. | 1-е (я) | что делаю? ид[у], спеш[у] | что сделаю? спо[ю], реш[у]\n | 2-е (ты) | что делаешь? ид[ёшь], спеш[ишь] | что сделаешь? спо[ёшь], реш[ишь]\n | 3-е (он, она, оно) | что делает? ид[ёт], спеш[ит] | что сделает? спо[ёт], реш[ит]\nМн. ч. | 1-е (мы) | что делаем? ид[ём], спеш[им] | что сделаем? спо[ём], реш[им]\n | 2-е (вы) | что делаете? ид[ёте], спеш[ите] | что сделаете? спо[ёте], реш[ите]\n | 3-е (они) | что делают? ид[ут], спеш[ат] | что сделают? спо[ют], реш[ат]",
+      "reason": "Таблица спряжения. Рамки личных окончаний даны в квадратных скобках."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex principal review",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "cb86d2e757511e66af2e13eefda09dda61683366d7d9b7cac5a01986eb404eb1"
+  }
+}
