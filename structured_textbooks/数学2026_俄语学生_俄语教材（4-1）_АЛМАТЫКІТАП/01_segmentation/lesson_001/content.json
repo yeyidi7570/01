@@ -1,0 +1,1966 @@
+{
+  "data_version": "math-2026-ru-g4-1-lesson-001-v1",
+  "review_status": "pending_review",
+  "book": {
+    "id": "math-2026-ru-g4-1",
+    "title_ru": "Математика",
+    "language": "ru",
+    "grade": 4,
+    "part": 1,
+    "year": 2026,
+    "publisher": "Алматыкітап"
+  },
+  "source": {
+    "repository": "yeyidi7570/01",
+    "commit": "521a42bb6e9c900afb11e35c61f4adb74f7fbb91",
+    "pdf_path": "wiki-data/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_数据/来源/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП.pdf",
+    "pdf_sha256": "5a7826773437361ce792652fe26901d2ca0cdef69aa578250e1f78339bde8e43",
+    "page_scan_paths": [
+      "wiki-data/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_数据/来源/页面/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_页006.png",
+      "wiki-data/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_数据/来源/页面/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_页007.png"
+    ]
+  },
+  "schema_rules": {
+    "instructional_note_badges": [
+      "ЗАПОМНИ!"
+    ]
+  },
+  "lesson": {
+    "id": "math-2026-ru-g4-1-lesson-001",
+    "number": 1,
+    "title_ru": "Повторение пройденного в 3 классе",
+    "context_ru": "Территория Казахстана",
+    "review_status": "pending_review",
+    "pdf_page_range": [
+      6,
+      7
+    ],
+    "printed_page_range": [
+      "4",
+      "5"
+    ],
+    "boundary_evidence": {
+      "toc_pdf_page": 167,
+      "toc_printed_page": "165",
+      "body_heading_ocr": [
+        {
+          "text": "УРОК",
+          "bbox": [
+            72,
+            57,
+            150,
+            87
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            87,
+            91,
+            132,
+            162
+          ]
+        }
+      ],
+      "toc_title_ru": "Повторение пройденного в 3 классе",
+      "next_section_pdf_page": 8,
+      "method": "目录印刷页匹配正文页码，并核对正文课号 OCR；逐课切割时仍需核对原图的首尾。",
+      "visual_check": "PDF 6 页题头为第 1 课，PDF 7 页末为本课第 5 题，PDF 8 页题头为第 2 课。"
+    },
+    "units": [
+      {
+        "id": "math-2026-ru-g4-1-lesson-001-overview",
+        "parent_id": "math-2026-ru-g4-1-lesson-001",
+        "type": "other",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 6,
+            "printed_page": "4",
+            "scan_asset_id": "scan-006",
+            "bbox": [
+              125,
+              248,
+              661,
+              520
+            ]
+          }
+        ],
+        "text_ru": "ПОВТОРЕНИЕ\nТы повторишь то, что знаешь о числах и величинах, вычислениях с ними.",
+        "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-overview"
+      },
+      {
+        "id": "math-2026-ru-g4-1-lesson-001-m01",
+        "parent_id": "math-2026-ru-g4-1-lesson-001",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 6,
+            "printed_page": "4",
+            "scan_asset_id": "scan-006",
+            "bbox": [
+              127,
+              617,
+              1317,
+              1344
+            ]
+          }
+        ],
+        "module_number": 1,
+        "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m01",
+        "elements": [
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m01-number",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m01",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  172,
+                  646,
+                  223,
+                  722
+                ]
+              }
+            ],
+            "text_ru": "1"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m01-prompt",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m01",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  253,
+                  641,
+                  1289,
+                  727
+                ]
+              }
+            ],
+            "text_ru": "Прочитай информацию. Выпиши числа. Запиши их в порядке возрастания."
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m01-material",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m01",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  150,
+                  766,
+                  1288,
+                  1310
+                ]
+              }
+            ],
+            "text_ru": "Протяжённость территории Казахстана составляет около 3 000 км с востока на запад и около 1 600 км с севера на юг.\nПо данным статистики, на начало 2026 года в городах Казахстана численность населения составляла:\n• 300 000–400 000 жителей — Семей, Павлодар, Кызылорда, Усть-Каменогорск, Атырау;\n• 200 000–280 000 жителей — Костанай, Туркестан, Талдыкорган и Петропавловск;\n• 110 000–160 000 жителей — Экибастуз и Рудный."
+          }
+        ],
+        "content_order": [
+          "math-2026-ru-g4-1-lesson-001-m01-number",
+          "math-2026-ru-g4-1-lesson-001-m01-prompt",
+          "math-2026-ru-g4-1-lesson-001-m01-material"
+        ]
+      },
+      {
+        "id": "math-2026-ru-g4-1-lesson-001-m02",
+        "parent_id": "math-2026-ru-g4-1-lesson-001",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 6,
+            "printed_page": "4",
+            "scan_asset_id": "scan-006",
+            "bbox": [
+              127,
+              1392,
+              1317,
+              1918
+            ]
+          }
+        ],
+        "module_number": 2,
+        "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m02",
+        "elements": [
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m02-pair",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m02",
+            "type": "module_badge",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  584,
+                  1391,
+                  861,
+                  1439
+                ]
+              }
+            ],
+            "scope_ids": [
+              "math-2026-ru-g4-1-lesson-001-m02"
+            ],
+            "badge_origin": "printed",
+            "text_ru": "РАБОТА В ПАРЕ"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m02-number",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m02",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  172,
+                  1442,
+                  225,
+                  1510
+                ]
+              }
+            ],
+            "text_ru": "2"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m02-prompt",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m02",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  250,
+                  1450,
+                  1248,
+                  1509
+                ]
+              }
+            ],
+            "text_ru": "Выбери правильный ответ. Обоснуй своё мнение."
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m02-problem",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m02",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  147,
+                  1564,
+                  1294,
+                  1820
+                ]
+              }
+            ],
+            "text_ru": "Масштаб карты показывает, что 1 сантиметр на карте соответствует 4 километрам на местности. Расстояние на карте между двумя городами составляет 8 сантиметров. Сколько километров между этими городами на местности?"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m02-choice-1",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m02",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  149,
+                  1842,
+                  304,
+                  1900
+                ]
+              }
+            ],
+            "role": "answer_choice",
+            "text_ru": "а) 2 км"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m02-choice-2",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m02",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  467,
+                  1842,
+                  617,
+                  1900
+                ]
+              }
+            ],
+            "role": "answer_choice",
+            "text_ru": "б) 8 км"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m02-choice-3",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m02",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  769,
+                  1842,
+                  948,
+                  1900
+                ]
+              }
+            ],
+            "role": "answer_choice",
+            "text_ru": "в) 16 км"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m02-choice-4",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m02",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 6,
+                "printed_page": "4",
+                "scan_asset_id": "scan-006",
+                "bbox": [
+                  1097,
+                  1842,
+                  1285,
+                  1900
+                ]
+              }
+            ],
+            "role": "answer_choice",
+            "text_ru": "г) 32 км"
+          }
+        ],
+        "content_order": [
+          "math-2026-ru-g4-1-lesson-001-m02-pair",
+          "math-2026-ru-g4-1-lesson-001-m02-number",
+          "math-2026-ru-g4-1-lesson-001-m02-prompt",
+          "math-2026-ru-g4-1-lesson-001-m02-problem",
+          "math-2026-ru-g4-1-lesson-001-m02-choice-1",
+          "math-2026-ru-g4-1-lesson-001-m02-choice-2",
+          "math-2026-ru-g4-1-lesson-001-m02-choice-3",
+          "math-2026-ru-g4-1-lesson-001-m02-choice-4"
+        ]
+      },
+      {
+        "id": "math-2026-ru-g4-1-lesson-001-m03",
+        "parent_id": "math-2026-ru-g4-1-lesson-001",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 7,
+            "printed_page": "5",
+            "scan_asset_id": "scan-007",
+            "bbox": [
+              127,
+              209,
+              1321,
+              1117
+            ]
+          }
+        ],
+        "module_number": 3,
+        "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03",
+        "elements": [
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m03-number",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m03",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  173,
+                  240,
+                  223,
+                  303
+                ]
+              }
+            ],
+            "text_ru": "3"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m03-prompt",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m03",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  252,
+                  231,
+                  1010,
+                  317
+                ]
+              }
+            ],
+            "text_ru": "Вспомни, как выполняются действия с величинами, и вычисли."
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m03-example",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m03",
+            "type": "example",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  129,
+                  342,
+                  1316,
+                  981
+                ]
+              }
+            ],
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-example",
+            "elements": [
+              {
+                "id": "math-2026-ru-g4-1-lesson-001-m03-example-method",
+                "parent_id": "math-2026-ru-g4-1-lesson-001-m03-example",
+                "type": "text",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 7,
+                    "printed_page": "5",
+                    "scan_asset_id": "scan-007",
+                    "bbox": [
+                      132,
+                      352,
+                      541,
+                      570
+                    ]
+                  }
+                ],
+                "text_ru": "1) Заменю крупные единицы мелкими.\n2) Выполню действия.\n3) Заменю мелкие единицы крупными."
+              },
+              {
+                "id": "math-2026-ru-g4-1-lesson-001-m03-example-length",
+                "parent_id": "math-2026-ru-g4-1-lesson-001-m03-example",
+                "type": "formula",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 7,
+                    "printed_page": "5",
+                    "scan_asset_id": "scan-007",
+                    "bbox": [
+                      552,
+                      386,
+                      913,
+                      561
+                    ]
+                  }
+                ],
+                "vertical": {
+                  "expression_ru": "7 м 48 см − 1 м 69 см → 579 см = 5 м 79 см",
+                  "upper": "748 см",
+                  "lower": "169 см",
+                  "operator": "−",
+                  "result": "579 см",
+                  "layout": {
+                    "columns": [
+                      {
+                        "id": "operation"
+                      },
+                      {
+                        "id": "place-100",
+                        "place": 100
+                      },
+                      {
+                        "id": "place-10",
+                        "place": 10
+                      },
+                      {
+                        "id": "place-1",
+                        "place": 1
+                      },
+                      {
+                        "id": "unit"
+                      }
+                    ],
+                    "units": {
+                      "m": "м",
+                      "cm": "см"
+                    },
+                    "rows": [
+                      {
+                        "role": "upper_operand",
+                        "cells": [
+                          {
+                            "column": "place-100",
+                            "kind": "digit",
+                            "value": 7
+                          },
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 4
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 8
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "cm"
+                          }
+                        ]
+                      },
+                      {
+                        "role": "lower_operand",
+                        "cells": [
+                          {
+                            "column": "operation",
+                            "kind": "operator",
+                            "value": "−"
+                          },
+                          {
+                            "column": "place-100",
+                            "kind": "digit",
+                            "value": 1
+                          },
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 6
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 9
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "cm"
+                          }
+                        ]
+                      },
+                      {
+                        "role": "rule",
+                        "cells": [
+                          {
+                            "column": "place-100",
+                            "kind": "rule",
+                            "span": 4
+                          }
+                        ]
+                      },
+                      {
+                        "role": "result",
+                        "cells": [
+                          {
+                            "column": "place-100",
+                            "kind": "digit",
+                            "value": 5
+                          },
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 7
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 9
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "cm"
+                          }
+                        ]
+                      }
+                    ],
+                    "given": {
+                      "operator": "−",
+                      "operands": [
+                        [
+                          {
+                            "value": 7,
+                            "unit": "m"
+                          },
+                          {
+                            "value": 48,
+                            "unit": "cm"
+                          }
+                        ],
+                        [
+                          {
+                            "value": 1,
+                            "unit": "m"
+                          },
+                          {
+                            "value": 69,
+                            "unit": "cm"
+                          }
+                        ]
+                      ]
+                    }
+                  },
+                  "equivalence_ru": "579 см = 5 м 79 см"
+                },
+                "text_ru": "7 м 48 см − 1 м 69 см",
+                "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-example-length"
+              },
+              {
+                "id": "math-2026-ru-g4-1-lesson-001-m03-example-time-add-a",
+                "parent_id": "math-2026-ru-g4-1-lesson-001-m03-example",
+                "type": "formula",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 7,
+                    "printed_page": "5",
+                    "scan_asset_id": "scan-007",
+                    "bbox": [
+                      915,
+                      386,
+                      1318,
+                      561
+                    ]
+                  }
+                ],
+                "vertical": {
+                  "expression_ru": "2 ч 40 мин + 55 мин → 215 мин = 3 ч 35 мин",
+                  "upper": "160 мин",
+                  "lower": "55 мин",
+                  "operator": "+",
+                  "result": "215 мин",
+                  "layout": {
+                    "columns": [
+                      {
+                        "id": "operation"
+                      },
+                      {
+                        "id": "place-100",
+                        "place": 100
+                      },
+                      {
+                        "id": "place-10",
+                        "place": 10
+                      },
+                      {
+                        "id": "place-1",
+                        "place": 1
+                      },
+                      {
+                        "id": "unit"
+                      }
+                    ],
+                    "units": {
+                      "hour": "час",
+                      "min": "мин"
+                    },
+                    "rows": [
+                      {
+                        "role": "upper_operand",
+                        "cells": [
+                          {
+                            "column": "place-100",
+                            "kind": "digit",
+                            "value": 1
+                          },
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 6
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 0
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      },
+                      {
+                        "role": "lower_operand",
+                        "cells": [
+                          {
+                            "column": "operation",
+                            "kind": "operator",
+                            "value": "+"
+                          },
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 5
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 5
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      },
+                      {
+                        "role": "rule",
+                        "cells": [
+                          {
+                            "column": "place-100",
+                            "kind": "rule",
+                            "span": 4
+                          }
+                        ]
+                      },
+                      {
+                        "role": "result",
+                        "cells": [
+                          {
+                            "column": "place-100",
+                            "kind": "digit",
+                            "value": 2
+                          },
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 1
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 5
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      }
+                    ],
+                    "given": {
+                      "operator": "+",
+                      "operands": [
+                        [
+                          {
+                            "value": 2,
+                            "unit": "hour"
+                          },
+                          {
+                            "value": 40,
+                            "unit": "min"
+                          }
+                        ],
+                        [
+                          {
+                            "value": 55,
+                            "unit": "min"
+                          }
+                        ]
+                      ]
+                    }
+                  },
+                  "equivalence_ru": "215 мин = 3 ч 35 мин"
+                },
+                "text_ru": "2 ч 40 мин + 55 мин",
+                "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-example-time-add-a"
+              },
+              {
+                "id": "math-2026-ru-g4-1-lesson-001-m03-example-time-add-b",
+                "parent_id": "math-2026-ru-g4-1-lesson-001-m03-example",
+                "type": "formula",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 7,
+                    "printed_page": "5",
+                    "scan_asset_id": "scan-007",
+                    "bbox": [
+                      190,
+                      598,
+                      564,
+                      730
+                    ]
+                  }
+                ],
+                "vertical": {
+                  "expression_ru": "45 мин + 23 мин → 68 мин = 1 ч 8 мин",
+                  "upper": "45 мин",
+                  "lower": "23 мин",
+                  "operator": "+",
+                  "result": "68 мин",
+                  "layout": {
+                    "columns": [
+                      {
+                        "id": "operation"
+                      },
+                      {
+                        "id": "place-100",
+                        "place": 100
+                      },
+                      {
+                        "id": "place-10",
+                        "place": 10
+                      },
+                      {
+                        "id": "place-1",
+                        "place": 1
+                      },
+                      {
+                        "id": "unit"
+                      }
+                    ],
+                    "units": {
+                      "min": "мин"
+                    },
+                    "rows": [
+                      {
+                        "role": "upper_operand",
+                        "cells": [
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 4
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 5
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      },
+                      {
+                        "role": "lower_operand",
+                        "cells": [
+                          {
+                            "column": "operation",
+                            "kind": "operator",
+                            "value": "+"
+                          },
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 2
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 3
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      },
+                      {
+                        "role": "rule",
+                        "cells": [
+                          {
+                            "column": "place-100",
+                            "kind": "rule",
+                            "span": 4
+                          }
+                        ]
+                      },
+                      {
+                        "role": "result",
+                        "cells": [
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 6
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 8
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      }
+                    ],
+                    "given": {
+                      "operator": "+",
+                      "operands": [
+                        [
+                          {
+                            "value": 45,
+                            "unit": "min"
+                          }
+                        ],
+                        [
+                          {
+                            "value": 23,
+                            "unit": "min"
+                          }
+                        ]
+                      ]
+                    }
+                  },
+                  "equivalence_ru": "68 мин = 1 ч 8 мин"
+                },
+                "text_ru": "45 мин + 23 мин",
+                "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-example-time-add-b"
+              },
+              {
+                "id": "math-2026-ru-g4-1-lesson-001-m03-example-minute-conversion",
+                "parent_id": "math-2026-ru-g4-1-lesson-001-m03-example",
+                "type": "text",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 7,
+                    "printed_page": "5",
+                    "scan_asset_id": "scan-007",
+                    "bbox": [
+                      733,
+                      598,
+                      1291,
+                      771
+                    ]
+                  }
+                ],
+                "text_ru": "Так как 60 минут = 1 час, заменим 60 минут на более крупную единицу измерения — 1 час.",
+                "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-example-minute-conversion"
+              },
+              {
+                "id": "math-2026-ru-g4-1-lesson-001-m03-example-borrowing-explanation",
+                "parent_id": "math-2026-ru-g4-1-lesson-001-m03-example",
+                "type": "text",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 7,
+                    "printed_page": "5",
+                    "scan_asset_id": "scan-007",
+                    "bbox": [
+                      148,
+                      794,
+                      674,
+                      972
+                    ]
+                  }
+                ],
+                "text_ru": "1 час 16 мин − 45 мин\nНе хватает минут. Заменим 1 час на 60 минут.\n60 мин + 16 мин = 76 мин"
+              },
+              {
+                "id": "math-2026-ru-g4-1-lesson-001-m03-example-time-subtract-borrow",
+                "parent_id": "math-2026-ru-g4-1-lesson-001-m03-example",
+                "type": "formula",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 7,
+                    "printed_page": "5",
+                    "scan_asset_id": "scan-007",
+                    "bbox": [
+                      747,
+                      790,
+                      1035,
+                      958
+                    ]
+                  }
+                ],
+                "review_flags": [
+                  {
+                    "code": "formula_structure",
+                    "description_ru": "Стрелка и отметка 60 показаны в вырезке. Пустой результат сохранён."
+                  }
+                ],
+                "text_ru": "  1 час 16 мин\n−       45 мин\n──────────────\n         □ мин",
+                "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-example-time-subtract-borrow"
+              },
+              {
+                "id": "math-2026-ru-g4-1-lesson-001-m03-example-time-subtract",
+                "parent_id": "math-2026-ru-g4-1-lesson-001-m03-example",
+                "type": "formula",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 7,
+                    "printed_page": "5",
+                    "scan_asset_id": "scan-007",
+                    "bbox": [
+                      1058,
+                      815,
+                      1268,
+                      963
+                    ]
+                  }
+                ],
+                "vertical": {
+                  "expression_ru": "76 мин − 45 мин",
+                  "upper": "76 мин",
+                  "lower": "45 мин",
+                  "operator": "−",
+                  "result": "31 мин",
+                  "layout": {
+                    "columns": [
+                      {
+                        "id": "operation"
+                      },
+                      {
+                        "id": "place-100",
+                        "place": 100
+                      },
+                      {
+                        "id": "place-10",
+                        "place": 10
+                      },
+                      {
+                        "id": "place-1",
+                        "place": 1
+                      },
+                      {
+                        "id": "unit"
+                      }
+                    ],
+                    "units": {
+                      "min": "мин"
+                    },
+                    "rows": [
+                      {
+                        "role": "upper_operand",
+                        "cells": [
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 7
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 6
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      },
+                      {
+                        "role": "lower_operand",
+                        "cells": [
+                          {
+                            "column": "operation",
+                            "kind": "operator",
+                            "value": "−"
+                          },
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 4
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 5
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      },
+                      {
+                        "role": "rule",
+                        "cells": [
+                          {
+                            "column": "place-100",
+                            "kind": "rule",
+                            "span": 4
+                          }
+                        ]
+                      },
+                      {
+                        "role": "result",
+                        "cells": [
+                          {
+                            "column": "place-10",
+                            "kind": "digit",
+                            "value": 3
+                          },
+                          {
+                            "column": "place-1",
+                            "kind": "digit",
+                            "value": 1
+                          },
+                          {
+                            "column": "unit",
+                            "kind": "unit",
+                            "value": "min"
+                          }
+                        ]
+                      }
+                    ],
+                    "given": {
+                      "operator": "−",
+                      "operands": [
+                        [
+                          {
+                            "value": 76,
+                            "unit": "min"
+                          }
+                        ],
+                        [
+                          {
+                            "value": 45,
+                            "unit": "min"
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                },
+                "text_ru": "76 мин − 45 мин",
+                "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-example-time-subtract"
+              }
+            ],
+            "content_order": [
+              "math-2026-ru-g4-1-lesson-001-m03-example-method",
+              "math-2026-ru-g4-1-lesson-001-m03-example-length",
+              "math-2026-ru-g4-1-lesson-001-m03-example-time-add-a",
+              "math-2026-ru-g4-1-lesson-001-m03-example-time-add-b",
+              "math-2026-ru-g4-1-lesson-001-m03-example-minute-conversion",
+              "math-2026-ru-g4-1-lesson-001-m03-example-borrowing-explanation",
+              "math-2026-ru-g4-1-lesson-001-m03-example-time-subtract-borrow",
+              "math-2026-ru-g4-1-lesson-001-m03-example-time-subtract"
+            ],
+            "worked_sequence": {
+              "description_ru": "Сначала выполни перевод в меньшие единицы, затем вычисли и переведи результат обратно, если это необходимо. Зелёные стрелки поясняют перевод и заимствование часа.",
+              "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-example",
+              "steps": [
+                "math-2026-ru-g4-1-lesson-001-m03-example-method",
+                "math-2026-ru-g4-1-lesson-001-m03-example-length",
+                "math-2026-ru-g4-1-lesson-001-m03-example-time-add-a",
+                "math-2026-ru-g4-1-lesson-001-m03-example-time-add-b",
+                "math-2026-ru-g4-1-lesson-001-m03-example-minute-conversion",
+                "math-2026-ru-g4-1-lesson-001-m03-example-borrowing-explanation",
+                "math-2026-ru-g4-1-lesson-001-m03-example-time-subtract-borrow",
+                "math-2026-ru-g4-1-lesson-001-m03-example-time-subtract"
+              ],
+              "relationships": [
+                [
+                  "math-2026-ru-g4-1-lesson-001-m03-example-time-add-b",
+                  "math-2026-ru-g4-1-lesson-001-m03-example-minute-conversion"
+                ],
+                [
+                  "math-2026-ru-g4-1-lesson-001-m03-example-borrowing-explanation",
+                  "math-2026-ru-g4-1-lesson-001-m03-example-time-subtract-borrow",
+                  "math-2026-ru-g4-1-lesson-001-m03-example-time-subtract"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m03-separator",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m03",
+            "type": "other",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  670,
+                  984,
+                  761,
+                  1017
+                ]
+              }
+            ],
+            "text_ru": "* * *"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m03-practice-1",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m03",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  211,
+                  1015,
+                  602,
+                  1063
+                ]
+              }
+            ],
+            "text_ru": "9 м 34 см − 4 м 52 см",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-practice-1"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m03-practice-2",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m03",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  212,
+                  1066,
+                  591,
+                  1111
+                ]
+              }
+            ],
+            "text_ru": "4 ч 34 мин + 67 мин",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-practice-2"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m03-practice-3",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m03",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  822,
+                  1015,
+                  1182,
+                  1061
+                ]
+              }
+            ],
+            "text_ru": "3 ц 7 кг + 5 ц 16 кг",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-practice-3"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m03-practice-4",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m03",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  822,
+                  1064,
+                  1199,
+                  1111
+                ]
+              }
+            ],
+            "text_ru": "6 ч 20 мин − 75 мин",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m03-practice-4"
+          }
+        ],
+        "content_order": [
+          "math-2026-ru-g4-1-lesson-001-m03-number",
+          "math-2026-ru-g4-1-lesson-001-m03-prompt",
+          "math-2026-ru-g4-1-lesson-001-m03-example",
+          "math-2026-ru-g4-1-lesson-001-m03-separator",
+          "math-2026-ru-g4-1-lesson-001-m03-practice-1",
+          "math-2026-ru-g4-1-lesson-001-m03-practice-2",
+          "math-2026-ru-g4-1-lesson-001-m03-practice-3",
+          "math-2026-ru-g4-1-lesson-001-m03-practice-4"
+        ]
+      },
+      {
+        "id": "math-2026-ru-g4-1-lesson-001-m04",
+        "parent_id": "math-2026-ru-g4-1-lesson-001",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 7,
+            "printed_page": "5",
+            "scan_asset_id": "scan-007",
+            "bbox": [
+              127,
+              1139,
+              1318,
+              1445
+            ]
+          }
+        ],
+        "module_number": 4,
+        "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m04",
+        "elements": [
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m04-number",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m04",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  173,
+                  1169,
+                  222,
+                  1236
+                ]
+              }
+            ],
+            "text_ru": "4"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m04-prompt",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m04",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  250,
+                  1182,
+                  729,
+                  1233
+                ]
+              }
+            ],
+            "text_ru": "Вычисли рационально."
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m04-expression-1",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m04",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  222,
+                  1270,
+                  497,
+                  1324
+                ]
+              }
+            ],
+            "text_ru": "(95 + 305) : 5",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m04-expression-1"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m04-expression-2",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m04",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  222,
+                  1322,
+                  593,
+                  1373
+                ]
+              }
+            ],
+            "text_ru": "(330 + 30 + 90) : 3",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m04-expression-2"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m04-expression-3",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m04",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  222,
+                  1371,
+                  625,
+                  1425
+                ]
+              }
+            ],
+            "text_ru": "241 + 123 + 59 + 27",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m04-expression-3"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m04-expression-4",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m04",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  820,
+                  1270,
+                  1088,
+                  1324
+                ]
+              }
+            ],
+            "text_ru": "(123 + 77) · 2",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m04-expression-4"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m04-expression-5",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m04",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  820,
+                  1323,
+                  1122,
+                  1373
+                ]
+              }
+            ],
+            "text_ru": "448 + 60 + 242",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m04-expression-5"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m04-expression-6",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m04",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  818,
+                  1372,
+                  1164,
+                  1428
+                ]
+              }
+            ],
+            "text_ru": "(12 + 18 + 20) · 6",
+            "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m04-expression-6"
+          }
+        ],
+        "content_order": [
+          "math-2026-ru-g4-1-lesson-001-m04-number",
+          "math-2026-ru-g4-1-lesson-001-m04-prompt",
+          "math-2026-ru-g4-1-lesson-001-m04-expression-1",
+          "math-2026-ru-g4-1-lesson-001-m04-expression-2",
+          "math-2026-ru-g4-1-lesson-001-m04-expression-3",
+          "math-2026-ru-g4-1-lesson-001-m04-expression-4",
+          "math-2026-ru-g4-1-lesson-001-m04-expression-5",
+          "math-2026-ru-g4-1-lesson-001-m04-expression-6"
+        ]
+      },
+      {
+        "id": "math-2026-ru-g4-1-lesson-001-m05",
+        "parent_id": "math-2026-ru-g4-1-lesson-001",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 7,
+            "printed_page": "5",
+            "scan_asset_id": "scan-007",
+            "bbox": [
+              127,
+              1452,
+              1318,
+              1929
+            ]
+          }
+        ],
+        "module_number": 5,
+        "crop_asset_id": "crop-math-2026-ru-g4-1-lesson-001-m05",
+        "elements": [
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m05-homework",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m05",
+            "type": "module_badge",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  544,
+                  1452,
+                  900,
+                  1500
+                ]
+              }
+            ],
+            "scope_ids": [
+              "math-2026-ru-g4-1-lesson-001-m05"
+            ],
+            "badge_origin": "printed",
+            "text_ru": "ДОМАШНЕЕ ЗАДАНИЕ"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m05-number",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m05",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  174,
+                  1511,
+                  225,
+                  1579
+                ]
+              }
+            ],
+            "text_ru": "5"
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m05-prompt",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m05",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  250,
+                  1514,
+                  534,
+                  1570
+                ]
+              }
+            ],
+            "text_ru": "Реши задачу."
+          },
+          {
+            "id": "math-2026-ru-g4-1-lesson-001-m05-problem",
+            "parent_id": "math-2026-ru-g4-1-lesson-001-m05",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 7,
+                "printed_page": "5",
+                "scan_asset_id": "scan-007",
+                "bbox": [
+                  146,
+                  1618,
+                  1289,
+                  1918
+                ]
+              }
+            ],
+            "text_ru": "Для группы учеников, путешествующих по Казахстану, купили 9 билетов в купейный вагон. За все билеты заплатили 108 000 тенге. Сколько нужно заплатить за 11 билетов в плацкартный вагон для другой группы, если один билет в плацкартный вагон на 3 000 тенге дешевле, чем билет в купейный?",
+            "ocr_suggestion_ids": [
+              "math-2026-ru-g4-1-lesson-001-m05-problem-ocr-split-word"
+            ]
+          }
+        ],
+        "content_order": [
+          "math-2026-ru-g4-1-lesson-001-m05-homework",
+          "math-2026-ru-g4-1-lesson-001-m05-number",
+          "math-2026-ru-g4-1-lesson-001-m05-prompt",
+          "math-2026-ru-g4-1-lesson-001-m05-problem"
+        ]
+      }
+    ],
+    "content_order": [
+      "math-2026-ru-g4-1-lesson-001-overview",
+      "math-2026-ru-g4-1-lesson-001-m01",
+      "math-2026-ru-g4-1-lesson-001-m02",
+      "math-2026-ru-g4-1-lesson-001-m03",
+      "math-2026-ru-g4-1-lesson-001-m04",
+      "math-2026-ru-g4-1-lesson-001-m05"
+    ],
+    "teaching_links": []
+  },
+  "pages": [
+    {
+      "id": "math-2026-ru-g4-1-lesson-001-page-006",
+      "pdf_page": 6,
+      "printed_page": "4",
+      "width": 1444,
+      "height": 2040,
+      "scan_asset_id": "scan-006",
+      "scan_path": "wiki-data/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_数据/来源/页面/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_页006.png",
+      "scan_sha256": "62c47c6c9fa0f1cdcfbf0962f6080a9d8e958b04aac5717f2b71c63bdb550b70"
+    },
+    {
+      "id": "math-2026-ru-g4-1-lesson-001-page-007",
+      "pdf_page": 7,
+      "printed_page": "5",
+      "width": 1444,
+      "height": 2040,
+      "scan_asset_id": "scan-007",
+      "scan_path": "wiki-data/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_数据/来源/页面/数学2026_俄语学生_俄语教材（4-1）_АЛМАТЫКІТАП_页007.png",
+      "scan_sha256": "98bd38f4eee32cbc58a1fca3a6d193bff77e2346c8e200aaec67d0f0cd22de7f"
+    }
+  ],
+  "crop_assets": {
+    "crop-math-2026-ru-g4-1-lesson-001-overview": {
+      "pdf_page": 6,
+      "printed_page": "4",
+      "scan_asset_id": "scan-006",
+      "bbox": [
+        125,
+        248,
+        661,
+        520
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m01": {
+      "pdf_page": 6,
+      "printed_page": "4",
+      "scan_asset_id": "scan-006",
+      "bbox": [
+        127,
+        617,
+        1317,
+        1344
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m02": {
+      "pdf_page": 6,
+      "printed_page": "4",
+      "scan_asset_id": "scan-006",
+      "bbox": [
+        127,
+        1392,
+        1317,
+        1918
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        127,
+        209,
+        1321,
+        1117
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-example": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        129,
+        342,
+        1316,
+        981
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-example-length": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        552,
+        386,
+        913,
+        561
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-example-time-add-a": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        915,
+        386,
+        1318,
+        561
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-example-time-add-b": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        190,
+        598,
+        564,
+        730
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-example-minute-conversion": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        733,
+        598,
+        1291,
+        771
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-example-time-subtract-borrow": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        747,
+        790,
+        1035,
+        958
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-example-time-subtract": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        1058,
+        815,
+        1268,
+        963
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-practice-1": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        211,
+        1015,
+        602,
+        1063
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-practice-2": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        212,
+        1066,
+        591,
+        1111
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-practice-3": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        822,
+        1015,
+        1182,
+        1061
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m03-practice-4": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        822,
+        1064,
+        1199,
+        1111
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m04": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        127,
+        1139,
+        1318,
+        1445
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m04-expression-1": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        222,
+        1270,
+        497,
+        1324
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m04-expression-2": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        222,
+        1322,
+        593,
+        1373
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m04-expression-3": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        222,
+        1371,
+        625,
+        1425
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m04-expression-4": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        820,
+        1270,
+        1088,
+        1324
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m04-expression-5": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        820,
+        1323,
+        1122,
+        1373
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m04-expression-6": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        818,
+        1372,
+        1164,
+        1428
+      ]
+    },
+    "crop-math-2026-ru-g4-1-lesson-001-m05": {
+      "pdf_page": 7,
+      "printed_page": "5",
+      "scan_asset_id": "scan-007",
+      "bbox": [
+        127,
+        1452,
+        1318,
+        1929
+      ]
+    }
+  },
+  "ocr_suggestions": [
+    {
+      "id": "math-2026-ru-g4-1-lesson-001-m05-problem-ocr-split-word",
+      "object_id": "math-2026-ru-g4-1-lesson-001-m05-problem",
+      "category": "ocr_linebreak",
+      "reason_ru": "Фрагмент «ты» продолжает «биле-» с предыдущей строки. По скану чтение: «билеты».",
+      "page_refs": [
+        {
+          "pdf_page": 7,
+          "printed_page": "5",
+          "scan_asset_id": "scan-007",
+          "bbox": [
+            149,
+            1670,
+            1287,
+            1769
+          ]
+        }
+      ],
+      "review_status": "pending_review",
+      "source_lines": [
+        {
+          "line_id": "math-2026-ru-student-grade4-part1-almatykitap:p007:l65",
+          "raw": "ТЫ",
+          "existing_corrected": "ты"
+        }
+      ],
+      "suggested": "билеты"
+    }
+  ]
+}

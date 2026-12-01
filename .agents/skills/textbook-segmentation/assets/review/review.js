@@ -6,6 +6,7 @@ const D = JSON.parse($('dataset').textContent);
 const images = JSON.parse($('assets').textContent);
 const translations = JSON.parse($('translations').textContent);
 const L = D.lesson;
+const sourceLang = D.book.language === 'ru' ? 'ru' : 'kk';
 const manifest = {schema_version:'textbook-review/4.0', data_version:D.data_version, textbook_id:D.book.id, lesson_id:L.id};
 const draftKey = version => `${manifest.schema_version}/${version}/${L.id}/${lang}`;
 const key = draftKey(manifest.data_version);
@@ -19,8 +20,105 @@ const ui = {
     reviewer:'Тексеруші (міндетті емес)',import:'Жазбаларды импорттау',export:'JSON жазбаларын экспорттау',scan:'Оқулықтың түпнұсқа беті',review:'Тексерілетін нысан',page:'Бет',zoom:'Масштаб',elements:'Ішкі жиектер',omission:'Бетте қалып қойған мазмұн бар',cancel:'Бас тарту',module:'Тапсырма',filter:'Сүзгі',object:'Нысан',prev:'Алдыңғы',next:'Келесі',nextUnreviewed:'Келесі тексерілмеген нысан',approve:'Мақұлдау',issue:'Ақау бар',unable:'Анықтай алмадым',skip:'Өткізіп жіберу',bulk:'Бөлім мен күмәнсіз ішкі нысандарды мақұлдау',ocr:'Мәтінде қате бар',
     total:'Нысан',unreviewed:'Тексерілмеген',approved:'Мақұлданған',unable_to_verify:'Анықталмаған',all:'Барлығы',ocrOnly:'OCR және құрылым түзетулері',visual:'Сурет, кесте немесе өрнек',linkOnly:'Оқу байланыстары',none:'Бұл сүзгіде нысан жоқ',noPending:'Бұл сүзгіде басқа тексерілмеген нысан жоқ.',
     draft:'Нобай осы браузерде ғана сақталады. JSON файлын экспорттаңыз.',noDraft:'Осы браузерде нобайды сақтау мүмкін емес. Жабар алдында JSON файлын экспорттаңыз.',saved:'Тексеру жазбасы сақталды.',skipped:'Өткізілді, тексеру күйі сақталды.',exported:'JSON жүктеп алу басталды. Файлдың сақталғанын тексеріңіз.',exportError:'Жүктеп алу басталмады.',imported:'Импорт аяқталды, бұрынғы жазбалар сақталды.',importError:'Импортталмады. Осы сабақ пен деректер нұсқасына сәйкес JSON файлын таңдаңыз.',conflict:'Тексеру жазбаларында қайшылық бар. Экспортта барлық нұсқа сақталады, шешімді адам қабылдайды.',notes:'Тексерушінің ескертпесі',kind:'Ақау түрі',corrected:'Ұсынылатын түзету (міндетті емес)',rawText:'Қазақша түпнұсқа',translation:'Қытайша аударма',advanced:'Қосымша деректер',children:'Ішкі мазмұн',currentRecords:'Ағымдағы жазбалар',known:'Тексеруге арналған ескертпе',suggestions:'Тексеруді қажет ететін түзетулер',showPage:'Орнын көру',printed:'Баспа беті',moduleNumber:'Тапсырма',missing:'Қалып қойған мазмұн',drag:'Түпнұсқадан аймақты белгілеңіз немесе бүкіл бетке ескерту қалдырыңыз.',pageOnly:'Бүкіл бетке ескерту',selectedRegion:'Қалып қойған аймақ белгіленді.',possible:'Ықтимал мазмұн түрі',save:'Сақтау және жалғастыру',newType:'Түзетілген түрі',parent:'Тиесілі жаңа нысан',order:'Оқу ретіндегі орны (1-ден бастап)',bbox:'Жаңа жақтау (пиксельмен x0, y0, x1, y1)',redraw:'Түпнұсқада аймақты қайта белгілеу',badBox:'Координаттар жарамсыз. Аймақты қайта белгілеңіз немесе дұрыс координаттарды енгізіңіз.',change:'Ұсынылатын әрекет',keep:'Сақтау',replace:'Өзгерту',remove:'Байланысты жою',supports:'Білім не әдіспен қолдайды',uses_as_material:'Материалды тікелей пайдаланады',whichPage:'Орналасқан бет',noEdit:'Ақауды ескертпеде сипаттауға болады.',cell:'Таңдалған ұяшық',reason:'Себебі (міндетті емес)',issueNote:'Ақау сипаттамасы (міндетті емес)',linked:'Нысанды ашу',select:'Таңдаңыз',root:'Осы сабақ',record:'Жазба',blank:'Бос',printedVersion:'Баспа нұсқасы',structure:'Құрылымдық сипаттама',region:'Орналасуы',suggestionConfirm:'Мақұлдағанда осы нысанның түзету ұсыныстары расталады.',protected:'Тұтас мақұлдау кезінде күмәні, түзету ұсынысы немесе ақауы бар ішкі нысандардың күйі сақталады.',partial:'Кей ішкі нысанды жеке тексеру керек.',draftError:'Жергілікті нобай ашылмады. Бұрын экспортталған жазбаларды импорттай аласыз.',pageAudit:'Бет мазмұнының толық қамтылуын тексеріңіз немесе қалып қойған аймақ туралы хабарлаңыз.',sourceOCR:'Бастапқы OCR / бұрынғы түзету',badgeScope:'Белгінің қолданылу аясы',unsure:'Тексеру керек',duplicate:'Бір жазба идентификаторы импортта әртүрлі мазмұнға берілген.',
+  },
+  ru:{
+    reviewer: "Проверяющий (необязательно)",
+    import: "Импорт записей",
+    export: "Экспорт записей JSON",
+    scan: "Страница учебника",
+    review: "Объект проверки",
+    page: "Страница",
+    zoom: "Масштаб",
+    elements: "Контуры элементов",
+    omission: "На странице пропущен материал",
+    cancel: "Отмена",
+    module: "Задание",
+    filter: "Фильтр",
+    object: "Объект",
+    prev: "Предыдущий",
+    next: "Следующий",
+    nextUnreviewed: "Следующий непроверенный",
+    approve: "Подтвердить",
+    issue: "Есть проблема",
+    unable: "Не могу проверить",
+    skip: "Пропустить",
+    bulk: "Подтвердить блок и элементы без замечаний",
+    ocr: "Ошибка в тексте",
+    total: "Объекты",
+    unreviewed: "Не проверено",
+    approved: "Подтверждено",
+    unable_to_verify: "Не удалось проверить",
+    all: "Все",
+    ocrOnly: "Предложения по OCR и структуре",
+    visual: "Иллюстрации, таблицы и формулы",
+    linkOnly: "Учебные связи",
+    none: "Нет объектов по этому фильтру",
+    noPending: "Других непроверенных объектов нет.",
+    draft: "Черновик сохраняется в этом браузере. Экспортируйте записи JSON.",
+    noDraft: "Черновик не сохраняется. Экспортируйте записи JSON перед закрытием.",
+    saved: "Запись сохранена.",
+    skipped: "Пропущено. Статус сохранён.",
+    exported: "Загрузка JSON началась. Проверьте, что файл сохранён.",
+    exportError: "Не удалось начать загрузку.",
+    imported: "Импорт завершён. Предыдущие записи сохранены.",
+    importError: "Ошибка импорта. Выберите JSON для этого урока и версии данных.",
+    conflict: "Записи содержат противоречия. Все версии сохранятся при экспорте и требуют проверки.",
+    notes: "Заметки проверяющего",
+    kind: "Тип проблемы",
+    corrected: "Предлагаемое исправление (необязательно)",
+    rawText: "Русский оригинал",
+    translation: "Справочный перевод на китайский",
+    advanced: "Дополнительно",
+    children: "Содержимое",
+    currentRecords: "Текущие записи",
+    known: "Замечание для проверки",
+    suggestions: "Предлагаемые исправления",
+    showPage: "Показать на странице",
+    printed: "Печатная стр.",
+    moduleNumber: "Задание",
+    missing: "Пропущенный материал",
+    drag: "Выделите область на странице или оставьте замечание для всей страницы.",
+    pageOnly: "Сообщить для всей страницы",
+    selectedRegion: "Область выделена.",
+    possible: "Возможный тип материала",
+    save: "Сохранить и продолжить",
+    newType: "Новый тип",
+    parent: "Новый родительский объект",
+    order: "Позиция в порядке чтения (с 1)",
+    bbox: "Новая область (пиксели x0, y0, x1, y1)",
+    redraw: "Заново выделить область",
+    badBox: "Недопустимые координаты. Выделите область заново или введите допустимые значения.",
+    change: "Предлагаемое действие",
+    keep: "Оставить",
+    replace: "Изменить",
+    remove: "Удалить связь",
+    supports: "Даёт знания или метод",
+    uses_as_material: "Использует материал",
+    whichPage: "Страница",
+    noEdit: "Опишите проблему в заметке.",
+    cell: "Выбранная ячейка",
+    reason: "Причина (необязательно)",
+    issueNote: "Описание проблемы (необязательно)",
+    linked: "Открыть объект",
+    select: "Выберите",
+    root: "Этот урок",
+    record: "Запись",
+    blank: "Пусто",
+    printedVersion: "Печатное оформление",
+    structure: "Описание структуры",
+    region: "Расположение",
+    suggestionConfirm: "Подтверждение примет перечисленные предложения для этого объекта.",
+    protected: "Общее подтверждение сохраняет статусы элементов с замечаниями или предложениями.",
+    partial: "Некоторые элементы требуют отдельной проверки.",
+    draftError: "Черновик не восстановлен. Импортируйте ранее сохранённые записи.",
+    pageAudit: "Проверьте полноту страницы или сообщите о пропуске.",
+    sourceOCR: "Исходный OCR / предыдущая правка",
+    badgeScope: "Область действия метки",
+    unsure: "Требует проверки",
+    duplicate: "В файле разные записи имеют один идентификатор.",
   }
 }[lang];
+if (sourceLang === 'ru' && lang === 'zh') ui.rawText = '俄语原文';
 const types = {
   page:'Page', module:'Module', instructional_note:'Instructional Note', subtask:'Subtask',
   example:'Example', other:'Other', text:'Text', formula:'Formula', table:'Table',
@@ -29,22 +127,29 @@ const types = {
   subtask_number:'Subtask Number', teaching_link:'Teaching Link'
 };
 const codes = {
-  subtask_number_error:['子题编号错误','Тармақ нөмірінің қатесі'],
-  missing_region:['漏切','Қалып қойған аймақ'],extra_region:['多切','Артық бөлінген аймақ'],
-  boundary:['边界错误','Жақтау қатесі'],assignment:['元素归属错误','Мазмұнның тиесілігі'],
-  element_type:['内容类型错误','Мазмұн түрінің қатесі'],badge:['Badge 错误','Белгі қатесі'],
-  instructional_note:['Instructional Note 错误','Оқу ескертпесінің қатесі'],teaching_link:['教学关联错误','Оқу байланысының қатесі'],
-  ocr_character:['OCR 字符错误','OCR таңба қатесі'],ocr_linebreak:['断词或换行错误','Тасымал не жол үзілісі'],
-  formula_structure:['公式错误','Өрнек қатесі'],table_structure:['表格结构错误','Кесте құрылымының қатесі'],
-  image_relationship:['信息性图片理解错误','Суреттегі байланысты түсіндіру қатесі'],reading_order:['阅读顺序错误','Оқу реті қатесі'],
-  cross_page:['跨页问题','Бетаралық ақау'],
-  translation_zh:['中文辅助翻译错误','Қытайша аударма қатесі'],other:['其他','Басқа']
+  subtask_number_error:['子题编号错误','Тармақ нөмірінің қатесі',"Ошибка номера подпункта"],
+  missing_region:['漏切','Қалып қойған аймақ',"Пропущенная область"],extra_region:['多切','Артық бөлінген аймақ',"Лишняя область"],
+  boundary:['边界错误','Жақтау қатесі',"Ошибка границ"],assignment:['元素归属错误','Мазмұнның тиесілігі',"Неверный родительский объект"],
+  element_type:['内容类型错误','Мазмұн түрінің қатесі',"Неверный тип содержимого"],badge:['Badge 错误','Белгі қатесі',"Ошибка метки"],
+  instructional_note:['Instructional Note 错误','Оқу ескертпесінің қатесі',"Ошибка учебного пояснения"],teaching_link:['教学关联错误','Оқу байланысының қатесі',"Ошибка учебной связи"],
+  ocr_character:['OCR 字符错误','OCR таңба қатесі',"Ошибка распознавания знака"],ocr_linebreak:['断词或换行错误','Тасымал не жол үзілісі',"Ошибка переноса или разрыва строки"],
+  formula_structure:['公式错误','Өрнек қатесі',"Ошибка формулы"],table_structure:['表格结构错误','Кесте құрылымының қатесі',"Ошибка структуры таблицы"],
+  image_relationship:['信息性图片理解错误','Суреттегі байланысты түсіндіру қатесі',"Ошибка интерпретации иллюстрации"],reading_order:['阅读顺序错误','Оқу реті қатесі',"Ошибка порядка чтения"],
+  cross_page:['跨页问题','Бетаралық ақау',"Ошибка на стыке страниц"],
+  translation_zh:['中文辅助翻译错误','Қытайша аударма қатесі',"Ошибка перевода на китайский"],other:['其他','Басқа',"Другое"]
 };
-const local = pair => pair[lang==='zh'?0:1];
-const nameOf = code => types[code] ?? code;
+const local = pair => pair[lang==='ru'?2:lang==='zh'?0:1];
+const russianTypes = {
+  page:'Страница', module:'Задание', instructional_note:'Пояснение', subtask:'Подпункт',
+  example:'Пример', other:'Другое', text:'Текст', formula:'Формула', table:'Таблица',
+  informative_image:'Иллюстрация с данными', badge:'Метка', module_number:'Номер задания',
+  module_badge:'Метка задания', instructional_note_badge:'Метка пояснения',
+  subtask_number:'Номер подпункта', teaching_link:'Учебная связь'
+};
+const nameOf = code => (lang === 'ru' ? russianTypes : types)[code] ?? code;
 const linkRoles = {
-  supports:[local(['提供方法或知识','Әдіс не білім беретін нысан']),local(['受支持的任务','Қолдау алатын тапсырма'])],
-  uses_as_material:[local(['使用者','Пайдаланатын нысан']),local(['引用材料','Пайдаланылатын материал'])]
+  supports:[local(['提供方法或知识','Әдіс не білім беретін нысан','Источник метода или знаний']),local(['受支持的任务','Қолдау алатын тапсырма','Задание, к которому относится пояснение'])],
+  uses_as_material:[local(['使用者','Пайдаланатын нысан','Объект, который использует материал']),local(['引用材料','Пайдаланылатын материал','Используемый материал'])]
 };
 const byId = new Map();
 const ordered = [];
@@ -239,7 +344,7 @@ function validRecord(r, version=manifest.data_version) {
   if (!r || typeof r.record_id!=='string' || typeof r.reviewer_stream_id!=='string' ||
       !(version===manifest.data_version?recordables:ancestry.get(version)?.ids ?? priorObjectIds).has(r.object_id) || r.textbook_id!==manifest.textbook_id ||
       r.lesson_id!==manifest.lesson_id || r.data_version!==version || r.schema_version!==manifest.schema_version ||
-      !recordStates.includes(r.status) || !['zh','kk'].includes(r.interface_language) ||
+      !recordStates.includes(r.status) || !['zh',sourceLang].includes(r.interface_language) ||
       !pages.has(r.pdf_page) || !['textbook','auxiliary_translation','page_omission'].includes(r.review_scope) || !Array.isArray(r.changes) || !Array.isArray(r.supersedes) ||
       !Array.isArray(r.source_locations) || r.issue_code!=null && !(r.issue_code in codes)) return false;
   return r.supersedes.every(x=>typeof x==='string') &&
@@ -406,16 +511,16 @@ function block(parent,title,content,cls='') {
   parent.append(node('div',content,`content ${cls}`));
 }
 const verticalLabels = {
-  reconstructed:local(['重建竖式','Қайта құрылған бағандық есеп']),
-  source:local(['原书裁图（对照）','Оқулықтан қиынды (салыстыру үшін)']),
-  edit:local(['二维布局修正（JSON）','Екі өлшемді орналасуды түзету (JSON)']),
-  invalid:local(['请输入有效的二维布局 JSON。','Екі өлшемді орналасудың жарамды JSON деректерін енгізіңіз.'])
+  reconstructed:local(['重建竖式','Қайта құрылған бағандық есеп','Структурированная запись столбиком']),
+  source:local(['原书裁图（对照）','Оқулықтан қиынды (салыстыру үшін)','Фрагмент учебника для сверки']),
+  edit:local(['二维布局修正（JSON）','Екі өлшемді орналасуды түзету (JSON)','Исправленное расположение (JSON)']),
+  invalid:local(['请输入有效的二维布局 JSON。','Екі өлшемді орналасудың жарамды JSON деректерін енгізіңіз.','Введите корректный JSON расположения.'])
 };
 
 const fractionLabels = {
-  numerator:local(['分子','Алым']),
-  denominator:local(['分母','Бөлім']),
-  invalid:local(['请输入整数分子和正整数分母。','Алымға бүтін санды, бөлімге оң бүтін санды енгізіңіз.'])
+  numerator:local(['分子','Алым','Числитель']),
+  denominator:local(['分母','Бөлім','Знаменатель']),
+  invalid:local(['请输入整数分子和正整数分母。','Алымға бүтін санды, бөлімге оң бүтін санды енгізіңіз.','Введите целый числитель и положительный целый знаменатель.'])
 };
 
 function renderFraction(fraction) {
@@ -885,7 +990,27 @@ const continuousLabels={
     structurePass:'Құрылым түзетуін растау',pending:'Тексеріліп жатыр',neutral:'',
     historyPending:'Алдыңғы жазбаларды түзетілген мәтінмен салыстырыңыз',detailsLabel:'Пікір',
     contentTotal:'Мазмұн',pageTotal:'Беттің толықтығы',structureTotal:'Құрылымды тексеру',overall:'Тексеру барысы',
-    structurePending:'Құрылымды қайта тексеру',sync:'Түпнұсқамен синхрондау'}
+    structurePending:'Құрылымды қайта тексеру',sync:'Түпнұсқамен синхрондау'},
+  ru:{
+    review: "Последовательная проверка",
+    jump: "К заданию",
+    toTop: "Наверх",
+    applyFilter: "Обновить",
+    save: "Сохранить",
+    pageReview: "Полнота страницы",
+    structureIssue: "Сообщить об ошибке структуры",
+    structurePass: "Подтвердить исправление структуры",
+    pending: "На проверке",
+    neutral: "",
+    historyPending: "Сопоставьте прежние записи с новой версией",
+    detailsLabel: "Отзыв",
+    contentTotal: "Содержание",
+    pageTotal: "Полнота страницы",
+    structureTotal: "Структура к исправлению",
+    overall: "Ход проверки",
+    structurePending: "Структура к проверке",
+    sync: "Синхронизировать со страницей",
+  }
 };
 Object.assign(ui,continuousLabels[lang]);
 const mobile=matchMedia('(max-width:680px)');
@@ -975,7 +1100,7 @@ function updateFeedback(view,o) {
   if (pending) view.feedback.append(node('p',ui.historyPending));
   if (reasons.size) {
     const group=node('div',null,'human-review-reason');
-    group.append(node('strong',local(['人工待审核原因','Қолмен қайта тексеру себебі'])));
+    group.append(node('strong',local(['人工待审核原因','Қолмен қайта тексеру себебі','Причина ручной проверки'])));
     for (const reason of reasons) group.append(node('p',reason));
     view.feedback.append(group);
   }
@@ -1066,7 +1191,7 @@ function renderCard(o,parent) {
         continue;
       }
       if (!exerciseGroup) {
-        const title=local(['练习用数','Жаттығуға берілген сандар']);
+        const title=local(['练习用数','Жаттығуға берілген сандар','Числа для упражнения']);
         exerciseGroup=node('div',null,'exercise-inputs');
         exerciseGroup.setAttribute('role','group');
         exerciseGroup.setAttribute('aria-label',title);
@@ -1368,14 +1493,26 @@ window.addEventListener('scroll',()=>{if(narrow())syncScroll();},{passive:true})
 
 const extraLabels={
   zh:{upper:'上行',lower:'下行',operator:'运算符',result:'结果',equivalence:'等值换算',invalidLink:'请检查关联端点。教学支持由说明指向任务。材料引用从使用者指向另一大题、独立材料或同一大题内另一子题的材料。',rowSpan:'跨行数',colSpan:'跨列数'},
-  kk:{upper:'Жоғарғы жол',lower:'Төменгі жол',operator:'Амал таңбасы',result:'Нәтиже',equivalence:'Тең мәнді түрлендіру',invalidLink:'Байланыс нысандарын тексеріңіз. Қолдау ескертпеден тапсырмаға бағытталады. Материалға сілтеме оны пайдаланатын нысаннан басқа тапсырмаға, дербес материалға немесе сол тапсырмадағы басқа тармақтың материалына бағытталады.',rowSpan:'Қамтитын жол саны',colSpan:'Қамтитын баған саны'}
+  kk:{upper:'Жоғарғы жол',lower:'Төменгі жол',operator:'Амал таңбасы',result:'Нәтиже',equivalence:'Тең мәнді түрлендіру',invalidLink:'Байланыс нысандарын тексеріңіз. Қолдау ескертпеден тапсырмаға бағытталады. Материалға сілтеме оны пайдаланатын нысаннан басқа тапсырмаға, дербес материалға немесе сол тапсырмадағы басқа тармақтың материалына бағытталады.',rowSpan:'Қамтитын жол саны',colSpan:'Қамтитын баған саны'},
+  ru:{
+    upper: "Верхняя строка",
+    lower: "Нижняя строка",
+    operator: "Знак операции",
+    result: "Результат",
+    equivalence: "Равносильное преобразование",
+    invalidLink: "Проверьте объекты связи. Поддержка идёт от пояснения к заданию. Ссылка на материал идёт от использующего его задания или подпункта к другому материалу.",
+    rowSpan: "Число объединённых строк",
+    colSpan: "Число объединённых столбцов",
+  }
 };
 Object.assign(ui,extraLabels[lang]);
 for (const el of document.querySelectorAll('[data-i]')) el.textContent=ui[el.dataset.i];
 $('title').textContent=L.title_kk;
-$('title').lang='kk';
+$('title').lang=sourceLang;
 const meta = lang==='zh'
   ? [D.book.title_kk,`第 ${D.book.grade??''} 年级`,`第 ${D.book.part??''} 册`,`第 ${L.number} 课`]
+  : lang==='ru'
+  ? [D.book.title_kk,`Класс ${D.book.grade??''}`,`Часть ${D.book.part??''}`,`Урок ${L.number}`]
   : [D.book.title_kk,`${D.book.grade??''}-сынып`,`${D.book.part??''}-бөлім`,`${L.number}-сабақ`];
 if (D.book.part==null) meta.splice(2,1);
 if (D.book.grade==null) meta.splice(1,1);
