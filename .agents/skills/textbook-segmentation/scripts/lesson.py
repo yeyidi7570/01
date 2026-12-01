@@ -254,6 +254,20 @@ def validate_content(data, *, allow_legacy_material_links=False):
                 require(kind == 'formula' and o.get(f'text_{language}') and o.get('crop_asset_id'),
                         f'vertical grid needs a transcription and reference crop: {o["id"]}')
                 validate_vertical_layout(vertical['layout'], o['id'])
+            if 'source_math_grid' in o:
+                grid = o['source_math_grid']
+                width = grid['column_count']
+                rows = grid['rows']
+                require(kind == 'formula' and not vertical and 'fraction' not in o
+                        and o.get('crop_asset_id') and integer(width) and 0 < width <= 100
+                        and 1 < len(rows) <= 35 and grid['source'] == 'corrected_ocr_transcription',
+                        f'invalid source math grid: {o["id"]}')
+                for row in rows:
+                    columns = [cell['column'] for cell in row]
+                    require(columns == sorted(set(columns))
+                            and all(integer(col) and 0 <= col < width for col in columns)
+                            and all(isinstance(cell['text'], str) and cell['text'].strip() for cell in row),
+                            f'invalid source math grid row: {o["id"]}')
             sequence=o.get('worked_sequence')
             if sequence:
                 require(kind=='example' and bool(sequence[f'description_{language}'])

@@ -139,14 +139,7 @@ const codes = {
   translation_zh:['中文辅助翻译错误','Қытайша аударма қатесі',"Ошибка перевода на китайский"],other:['其他','Басқа',"Другое"]
 };
 const local = pair => pair[lang==='ru'?2:lang==='zh'?0:1];
-const russianTypes = {
-  page:'Страница', module:'Задание', instructional_note:'Пояснение', subtask:'Подпункт',
-  example:'Пример', other:'Другое', text:'Текст', formula:'Формула', table:'Таблица',
-  informative_image:'Иллюстрация с данными', badge:'Метка', module_number:'Номер задания',
-  module_badge:'Метка задания', instructional_note_badge:'Метка пояснения',
-  subtask_number:'Номер подпункта', teaching_link:'Учебная связь'
-};
-const nameOf = code => (lang === 'ru' ? russianTypes : types)[code] ?? code;
+const nameOf = code => types[code] ?? code;
 const linkRoles = {
   supports:[local(['提供方法或知识','Әдіс не білім беретін нысан','Источник метода или знаний']),local(['受支持的任务','Қолдау алатын тапсырма','Задание, к которому относится пояснение'])],
   uses_as_material:[local(['使用者','Пайдаланатын нысан','Объект, который использует материал']),local(['引用材料','Пайдаланылатын материал','Используемый материал'])]
@@ -214,7 +207,7 @@ for (const id of L.content_order) {
 }
 for (const page of D.pages) {
   const group=groups.find(g=>g.pdf===page.pdf_page)??groupFor(page.pdf_page);
-  const o={id:page.id,type:'page',page_refs:[{pdf_page:page.pdf_page,printed_page:page.printed_page,
+  const o={id:page.id,type:'page',coverageNotice:page.coverage_notice_ru,page_refs:[{pdf_page:page.pdf_page,printed_page:page.printed_page,
     scan_asset_id:page.scan_asset_id,bbox:[0,0,page.width,page.height]}]};
   group.roots.push(o);
   add(o,null,group);
@@ -409,7 +402,7 @@ function exportRecords() {
 function original(o) {
   if (o.type==='teaching_link') return {from_id:o.from_id,to_id:o.to_id,relationship:o.relationship,rationale_kk:o.rationale_kk};
   if (o.type==='page') return {pdf_page:pageOf(o),printed_page:o.page_refs[0].printed_page};
-  const fields=['type','parent_id','content_order','exercise_input_ids','text_kk','cells','vertical','fraction','worked_sequence','structured_description','scope_ids','instructional_note_badge','ocr_evidence'];
+  const fields=['type','parent_id','content_order','exercise_input_ids','text_kk','cells','vertical','source_math_grid','fraction','worked_sequence','structured_description','scope_ids','instructional_note_badge','ocr_evidence'];
   return Object.fromEntries(fields.filter(k=>o[k]!==undefined).map(k=>[k,o[k]]));
 }
 function append(o,status,extra={}) {
@@ -571,7 +564,13 @@ function renderProblemStatement(div,o) {
 }
 
 function renderContent(div,o,view) {
-  if (o.type==='page') block(div,null,ui.pageAudit);
+  if (o.type==='page') {
+    block(div,null,ui.pageAudit);
+    if (o.coverageNotice) {
+      const message = lang === 'zh' ? '本页有待确认归属或切框的 OCR 片段，请对照原图。' : o.coverageNotice;
+      block(div,ui.known,message,'flag');
+    }
+  }
   if (o.instructional_note_badge && o.instructional_note_badge!==o.text_kk &&
       !children(o).some(c=>c.type==='instructional_note_badge' || c.text_kk===o.instructional_note_badge)) {
     block(div,null,o.instructional_note_badge,'caption');
@@ -579,6 +578,21 @@ function renderContent(div,o,view) {
   if (o.vertical) {
     div.append(node('div',verticalLabels.reconstructed,'caption'));
     renderVertical(div,o.vertical,o.text_kk);
+  } else if (o.source_math_grid) {
+    const source = o.source_math_grid;
+    const grid = node('div',null,'source-math-grid');
+    grid.setAttribute('role','img');
+    grid.setAttribute('aria-label',o.text_kk);
+    grid.style.gridTemplateColumns = `repeat(${source.column_count}, 1ch)`;
+    grid.style.gridTemplateRows = `repeat(${source.rows.length}, 1.35em)`;
+    source.rows.forEach((row,index)=>{
+      for (const cell of row) {
+        const element = node('span',cell.text);
+        element.style.gridArea = `${index+1} / ${cell.column+1}`;
+        grid.append(element);
+      }
+    });
+    div.append(node('div',verticalLabels.reconstructed,'caption'),grid);
   } else if (o.fraction) {
     div.append(renderFraction(o.fraction));
   } else block(div,null,o.text_kk,o.type==='formula'?'equations':'');
@@ -599,7 +613,7 @@ function renderContent(div,o,view) {
     img.height=b-y;
     img.src=images[imageId];
     img.alt=`${ui.scan} · ${nameOf(o.type)}`;
-    if (o.vertical) div.append(node('div',verticalLabels.source,'caption'));
+    if (o.vertical || o.source_math_grid) div.append(node('div',verticalLabels.source,'caption'));
     div.append(img);
   }
   if (o.worked_sequence) {

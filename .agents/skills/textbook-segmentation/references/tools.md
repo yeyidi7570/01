@@ -35,3 +35,5 @@ python "$tool" compare --old "$previous_content" --new "$new_stage/content.json"
 共用模板位于 [assets/review](../assets/review/)，从仓库 V4 连续问卷实现抽取。书级旧生成器仅用于复现历史案例。连续竖式可在 Example 中使用 `worked_sequence`，以 `steps` 引用原顺序中的直接子项，并提供整组裁图、关系及哈语简述。其中文参考以 `对象ID#worked_sequence` 提供。
 
 俄语教材在 `book.language` 写入 `ru`，此文档列出的 `_kk` 原文键改为 `_ru`。同课产物为 `content.json`、`review_zh.html` 和 `review_ru.html`。
+
+对于经过校对但尚待逐格确认的长除法或多列算式，可以用 `source_math_grid` 保存校对转写的列和行。每个非空格记录零基列号与符号，并附原图裁图与 `formula_structure` 待复核标记。能核定运算和数位时使用 `vertical.layout`。
