@@ -1,0 +1,1175 @@
+{
+  "page": 73,
+  "pdf_page_number": 73,
+  "width": 1444,
+  "height": 2040,
+  "lines": [
+    {
+      "id": "0",
+      "text": "СИНТЕЗ",
+      "bbox": [
+        661,
+        192,
+        781,
+        229
+      ],
+      "poly": [
+        [
+          661,
+          192
+        ],
+        [
+          781,
+          192
+        ],
+        [
+          781,
+          229
+        ],
+        [
+          661,
+          229
+        ]
+      ],
+      "score": 0.6561877727508545,
+      "raw_text": "СИНТЕ3",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "4",
+      "bbox": [
+        163,
+        238,
+        239,
+        315
+      ],
+      "poly": [
+        [
+          192,
+          238
+        ],
+        [
+          239,
+          267
+        ],
+        [
+          210,
+          315
+        ],
+        [
+          163,
+          286
+        ]
+      ],
+      "score": 0.32674020528793335,
+      "raw_text": "X",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "Я могу составить задачи на движение по таблице.",
+      "bbox": [
+        253,
+        249,
+        1269,
+        307
+      ],
+      "poly": [
+        [
+          253,
+          249
+        ],
+        [
+          1269,
+          254
+        ],
+        [
+          1269,
+          307
+        ],
+        [
+          253,
+          303
+        ]
+      ],
+      "score": 0.9947619438171387,
+      "raw_text": "Я могу составить задачи на движение по таблице.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "Составь и реши задачу по таблице.",
+      "bbox": [
+        161,
+        369,
+        868,
+        419
+      ],
+      "poly": [
+        [
+          161,
+          369
+        ],
+        [
+          868,
+          369
+        ],
+        [
+          868,
+          419
+        ],
+        [
+          161,
+          419
+        ]
+      ],
+      "score": 0.9934588074684143,
+      "raw_text": "Составь и реши задачу по таблице.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        1049,
+        469,
+        1090,
+        517
+      ],
+      "poly": [
+        [
+          1056,
+          469
+        ],
+        [
+          1090,
+          475
+        ],
+        [
+          1083,
+          517
+        ],
+        [
+          1049,
+          511
+        ]
+      ],
+      "score": 0.5649056434631348,
+      "raw_text": "s",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "S"
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        692,
+        475,
+        724,
+        516
+      ],
+      "poly": [
+        [
+          692,
+          475
+        ],
+        [
+          724,
+          475
+        ],
+        [
+          724,
+          516
+        ],
+        [
+          692,
+          516
+        ]
+      ],
+      "score": 0.9351529479026794,
+      "raw_text": "t",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "t"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        332,
+        483,
+        363,
+        513
+      ],
+      "poly": [
+        [
+          332,
+          483
+        ],
+        [
+          363,
+          483
+        ],
+        [
+          363,
+          513
+        ],
+        [
+          332,
+          513
+        ]
+      ],
+      "score": 0.49082449078559875,
+      "raw_text": "U",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "v"
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        667,
+        542,
+        752,
+        601
+      ],
+      "poly": [
+        [
+          670,
+          542
+        ],
+        [
+          752,
+          546
+        ],
+        [
+          750,
+          601
+        ],
+        [
+          667,
+          597
+        ]
+      ],
+      "score": 0.6603055000305176,
+      "raw_text": "6ч",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "6 ч"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        259,
+        543,
+        437,
+        604
+      ],
+      "poly": [
+        [
+          260,
+          543
+        ],
+        [
+          437,
+          547
+        ],
+        [
+          436,
+          604
+        ],
+        [
+          259,
+          600
+        ]
+      ],
+      "score": 0.7629886865615845,
+      "raw_text": "58 кM/ч",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "58 км/ч"
+    },
+    {
+      "id": "9",
+      "text": "",
+      "bbox": [
+        1053,
+        551,
+        1086,
+        594
+      ],
+      "poly": [
+        [
+          1053,
+          551
+        ],
+        [
+          1086,
+          551
+        ],
+        [
+          1086,
+          594
+        ],
+        [
+          1053,
+          594
+        ]
+      ],
+      "score": 0.9948585033416748,
+      "raw_text": "?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "?"
+    },
+    {
+      "id": "10",
+      "text": "Составь и реши обратные задачи.",
+      "bbox": [
+        160,
+        656,
+        842,
+        712
+      ],
+      "poly": [
+        [
+          160,
+          656
+        ],
+        [
+          842,
+          662
+        ],
+        [
+          841,
+          712
+        ],
+        [
+          160,
+          706
+        ]
+      ],
+      "score": 0.9662815928459167,
+      "raw_text": "Составь и реши обратные задачи.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "11",
+      "text": "ОЦЕНКА",
+      "bbox": [
+        659,
+        905,
+        783,
+        941
+      ],
+      "poly": [
+        [
+          659,
+          905
+        ],
+        [
+          783,
+          905
+        ],
+        [
+          783,
+          941
+        ],
+        [
+          659,
+          941
+        ]
+      ],
+      "score": 0.9528253674507141,
+      "raw_text": "ОЦЕНКА",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "13",
+      "text": "Я могу проверить правильность ",
+      "bbox": [
+        254,
+        948,
+        925,
+        1007
+      ],
+      "poly": [
+        [
+          254,
+          948
+        ],
+        [
+          925,
+          955
+        ],
+        [
+          925,
+          1007
+        ],
+        [
+          254,
+          999
+        ]
+      ],
+      "score": 0.9917636513710022,
+      "raw_text": "Я могу проверить правильность ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "12",
+      "text": "5",
+      "bbox": [
+        161,
+        949,
+        235,
+        1036
+      ],
+      "poly": [
+        [
+          182,
+          949
+        ],
+        [
+          235,
+          965
+        ],
+        [
+          214,
+          1036
+        ],
+        [
+          161,
+          1021
+        ]
+      ],
+      "score": 0.9988666772842407,
+      "raw_text": "5",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "14",
+      "text": "изображения",
+      "bbox": [
+        900,
+        955,
+        1188,
+        997
+      ],
+      "poly": [
+        [
+          900,
+          955
+        ],
+        [
+          1188,
+          955
+        ],
+        [
+          1188,
+          997
+        ],
+        [
+          900,
+          997
+        ]
+      ],
+      "score": 0.9956011176109314,
+      "raw_text": "изображения",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "15",
+      "text": "на диаграмме пересечения множеств.",
+      "bbox": [
+        258,
+        1009,
+        1030,
+        1054
+      ],
+      "poly": [
+        [
+          258,
+          1009
+        ],
+        [
+          1030,
+          1009
+        ],
+        [
+          1030,
+          1054
+        ],
+        [
+          258,
+          1054
+        ]
+      ],
+      "score": 0.9809011816978455,
+      "raw_text": "на диаграмме пересечения множеств.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "16",
+      "text": "Найди ошибку. Нарисуй правильно.",
+      "bbox": [
+        158,
+        1104,
+        908,
+        1160
+      ],
+      "poly": [
+        [
+          158,
+          1104
+        ],
+        [
+          908,
+          1110
+        ],
+        [
+          908,
+          1160
+        ],
+        [
+          158,
+          1154
+        ]
+      ],
+      "score": 0.9891005754470825,
+      "raw_text": "Найди ошибку. Нарисуй правильно.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "17",
+      "text": "",
+      "bbox": [
+        480,
+        1419,
+        617,
+        1467
+      ],
+      "poly": [
+        [
+          481,
+          1419
+        ],
+        [
+          617,
+          1422
+        ],
+        [
+          616,
+          1467
+        ],
+        [
+          480,
+          1464
+        ]
+      ],
+      "score": 0.9988733530044556,
+      "raw_text": "Айдын",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Айдын"
+    },
+    {
+      "id": "18",
+      "text": "",
+      "bbox": [
+        680,
+        1421,
+        788,
+        1467
+      ],
+      "poly": [
+        [
+          681,
+          1421
+        ],
+        [
+          788,
+          1426
+        ],
+        [
+          786,
+          1467
+        ],
+        [
+          680,
+          1462
+        ]
+      ],
+      "score": 0.9754090905189514,
+      "raw_text": "Саша",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Саша"
+    },
+    {
+      "id": "19",
+      "text": "",
+      "bbox": [
+        846,
+        1419,
+        983,
+        1468
+      ],
+      "poly": [
+        [
+          847,
+          1419
+        ],
+        [
+          983,
+          1423
+        ],
+        [
+          982,
+          1468
+        ],
+        [
+          846,
+          1464
+        ]
+      ],
+      "score": 0.9990842938423157,
+      "raw_text": "Айдын",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Айдын"
+    },
+    {
+      "id": "20",
+      "text": "",
+      "bbox": [
+        488,
+        1459,
+        609,
+        1510
+      ],
+      "poly": [
+        [
+          490,
+          1459
+        ],
+        [
+          609,
+          1463
+        ],
+        [
+          607,
+          1510
+        ],
+        [
+          488,
+          1506
+        ]
+      ],
+      "score": 0.9070690870285034,
+      "raw_text": "Сауле",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Сауле"
+    },
+    {
+      "id": "21",
+      "text": "",
+      "bbox": [
+        673,
+        1459,
+        793,
+        1506
+      ],
+      "poly": [
+        [
+          674,
+          1459
+        ],
+        [
+          793,
+          1462
+        ],
+        [
+          792,
+          1506
+        ],
+        [
+          673,
+          1504
+        ]
+      ],
+      "score": 0.9378241300582886,
+      "raw_text": "Женя",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Женя"
+    },
+    {
+      "id": "22",
+      "text": "",
+      "bbox": [
+        848,
+        1458,
+        980,
+        1511
+      ],
+      "poly": [
+        [
+          849,
+          1458
+        ],
+        [
+          980,
+          1462
+        ],
+        [
+          978,
+          1511
+        ],
+        [
+          848,
+          1507
+        ]
+      ],
+      "score": 0.9317032694816589,
+      "raw_text": "Марат",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Марат"
+    },
+    {
+      "id": "23",
+      "text": "",
+      "bbox": [
+        187,
+        1479,
+        345,
+        1510
+      ],
+      "poly": [
+        [
+          187,
+          1479
+        ],
+        [
+          345,
+          1479
+        ],
+        [
+          345,
+          1510
+        ],
+        [
+          187,
+          1510
+        ]
+      ],
+      "score": 0.7419196367263794,
+      "raw_text": "женские",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "женские"
+    },
+    {
+      "id": "24",
+      "text": "",
+      "bbox": [
+        492,
+        1500,
+        603,
+        1548
+      ],
+      "poly": [
+        [
+          495,
+          1500
+        ],
+        [
+          603,
+          1506
+        ],
+        [
+          601,
+          1548
+        ],
+        [
+          492,
+          1542
+        ]
+      ],
+      "score": 0.9858301877975464,
+      "raw_text": "Алия",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Алия"
+    },
+    {
+      "id": "25",
+      "text": "",
+      "bbox": [
+        860,
+        1499,
+        968,
+        1545
+      ],
+      "poly": [
+        [
+          862,
+          1499
+        ],
+        [
+          968,
+          1503
+        ],
+        [
+          967,
+          1545
+        ],
+        [
+          860,
+          1541
+        ]
+      ],
+      "score": 0.9123080968856812,
+      "raw_text": "Анна",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Анна"
+    },
+    {
+      "id": "26",
+      "text": "",
+      "bbox": [
+        209,
+        1515,
+        325,
+        1547
+      ],
+      "poly": [
+        [
+          209,
+          1515
+        ],
+        [
+          325,
+          1515
+        ],
+        [
+          325,
+          1547
+        ],
+        [
+          209,
+          1547
+        ]
+      ],
+      "score": 0.7587876319885254,
+      "raw_text": "имена",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "имена"
+    },
+    {
+      "id": "27",
+      "text": "",
+      "bbox": [
+        1075,
+        1537,
+        1241,
+        1572
+      ],
+      "poly": [
+        [
+          1075,
+          1537
+        ],
+        [
+          1241,
+          1537
+        ],
+        [
+          1241,
+          1572
+        ],
+        [
+          1075,
+          1572
+        ]
+      ],
+      "score": 0.942279040813446,
+      "raw_text": "мужские",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "мужские"
+    },
+    {
+      "id": "28",
+      "text": "",
+      "bbox": [
+        1100,
+        1578,
+        1217,
+        1611
+      ],
+      "poly": [
+        [
+          1100,
+          1578
+        ],
+        [
+          1217,
+          1578
+        ],
+        [
+          1217,
+          1611
+        ],
+        [
+          1100,
+          1611
+        ]
+      ],
+      "score": 0.7976068258285522,
+      "raw_text": "имена",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "имена"
+    },
+    {
+      "id": "29",
+      "text": "",
+      "bbox": [
+        612,
+        1693,
+        818,
+        1732
+      ],
+      "poly": [
+        [
+          613,
+          1693
+        ],
+        [
+          818,
+          1696
+        ],
+        [
+          817,
+          1732
+        ],
+        [
+          612,
+          1728
+        ]
+      ],
+      "score": 0.9340338706970215,
+      "raw_text": "и женские,",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "и женские,"
+    },
+    {
+      "id": "30",
+      "text": "",
+      "bbox": [
+        562,
+        1737,
+        871,
+        1768
+      ],
+      "poly": [
+        [
+          562,
+          1737
+        ],
+        [
+          871,
+          1737
+        ],
+        [
+          871,
+          1768
+        ],
+        [
+          562,
+          1768
+        ]
+      ],
+      "score": 0.9598935842514038,
+      "raw_text": "и мужские имена",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "и мужские имена"
+    },
+    {
+      "id": "31",
+      "text": "",
+      "bbox": [
+        750,
+        1896,
+        856,
+        1989
+      ],
+      "poly": [
+        [
+          750,
+          1915
+        ],
+        [
+          841,
+          1896
+        ],
+        [
+          856,
+          1970
+        ],
+        [
+          765,
+          1989
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "32",
+      "text": "71",
+      "bbox": [
+        1340,
+        1955,
+        1397,
+        2002
+      ],
+      "poly": [
+        [
+          1340,
+          1955
+        ],
+        [
+          1397,
+          1955
+        ],
+        [
+          1397,
+          2002
+        ],
+        [
+          1340,
+          2002
+        ]
+      ],
+      "score": 0.9998512268066406,
+      "raw_text": "71",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "v | t | S\n58 км/ч | 6 ч | ?",
+      "bbox": [
+        164,
+        459,
+        1254,
+        615
+      ],
+      "source_line_ids": [
+        "5",
+        "4",
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          164,
+          459
+        ],
+        [
+          1254,
+          459
+        ],
+        [
+          1254,
+          615
+        ],
+        [
+          164,
+          615
+        ]
+      ]
+    },
+    {
+      "id": "math_2",
+      "text": "женские имена\nАйдын Сауле Алия\nСаша Женя\nАйдын Марат Анна\nмужские имена\nи женские,\nи мужские имена",
+      "bbox": [
+        189,
+        1258,
+        1245,
+        1771
+      ],
+      "source_line_ids": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          189,
+          1258
+        ],
+        [
+          1245,
+          1258
+        ],
+        [
+          1245,
+          1771
+        ],
+        [
+          189,
+          1771
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        164,
+        459,
+        1254,
+        615
+      ],
+      "transcription": "v | t | S\n58 км/ч | 6 ч | ?",
+      "reason": "Source regional content checked; literal transcription only, original localized artwork remains authoritative."
+    },
+    {
+      "bbox": [
+        189,
+        1258,
+        1245,
+        1771
+      ],
+      "transcription": "женские имена\nАйдын Сауле Алия\nСаша Женя\nАйдын Марат Анна\nмужские имена\nи женские,\nи мужские имена",
+      "reason": "Source regional content checked; literal transcription only, original localized artwork remains authoritative."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "root Agent; source page overviews and source-crop comparison",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "77a33d6f7d1fba4fc86956cd331bd2a3ff347db03e06aaa3a600bde73f6c6a71"
+  }
+}

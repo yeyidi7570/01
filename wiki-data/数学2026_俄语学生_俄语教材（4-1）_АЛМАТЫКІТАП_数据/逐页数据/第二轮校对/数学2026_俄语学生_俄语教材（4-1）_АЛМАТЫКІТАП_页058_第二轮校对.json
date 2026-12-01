@@ -1,0 +1,42 @@
+{
+  "page": 58,
+  "corrections": {
+    "0": "УРОК",
+    "3": "Я ЗНАЮ",
+    "9": "на 2, 5 и 10.",
+    "10": "",
+    "11": "",
+    "25": "на",
+    "30": "124 012",
+    "31": "2 345"
+  },
+  "additions": [
+    {
+      "bbox": [
+        184,
+        352,
+        217,
+        393
+      ],
+      "text": "1",
+      "reason": "OCR өткізіп алған мәтін."
+    },
+    {
+      "bbox": [
+        184,
+        1291,
+        217,
+        1333
+      ],
+      "text": "2",
+      "reason": "OCR өткізіп алған мәтін."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "source_images_directly_viewed": true,
+    "reviewer_type": "AI"
+  }
+}

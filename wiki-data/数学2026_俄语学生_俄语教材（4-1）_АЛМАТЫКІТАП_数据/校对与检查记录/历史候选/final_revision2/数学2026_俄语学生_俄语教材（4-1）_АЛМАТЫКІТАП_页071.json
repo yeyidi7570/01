@@ -1,0 +1,1791 @@
+{
+  "page": 71,
+  "pdf_page_number": 71,
+  "width": 1444,
+  "height": 2040,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Трудимся в школе и дома",
+      "bbox": [
+        801,
+        78,
+        1319,
+        126
+      ],
+      "poly": [
+        [
+          801,
+          78
+        ],
+        [
+          1319,
+          81
+        ],
+        [
+          1319,
+          126
+        ],
+        [
+          801,
+          124
+        ]
+      ],
+      "score": 0.9922777414321899,
+      "raw_text": "Трудимся в школе и дома",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "5",
+      "bbox": [
+        177,
+        249,
+        222,
+        306
+      ],
+      "poly": [
+        [
+          179,
+          249
+        ],
+        [
+          222,
+          251
+        ],
+        [
+          219,
+          306
+        ],
+        [
+          177,
+          303
+        ]
+      ],
+      "score": 0.9996989965438843,
+      "raw_text": "5",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "Выполни задание. Нарисуй диаграмму.",
+      "bbox": [
+        249,
+        253,
+        1054,
+        305
+      ],
+      "poly": [
+        [
+          250,
+          253
+        ],
+        [
+          1054,
+          259
+        ],
+        [
+          1053,
+          305
+        ],
+        [
+          249,
+          299
+        ]
+      ],
+      "score": 0.9940385222434998,
+      "raw_text": "Выполни задание. Нарисуй диаграмму.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "A – дети, которые любят яблоки.",
+      "bbox": [
+        148,
+        361,
+        808,
+        406
+      ],
+      "poly": [
+        [
+          148,
+          361
+        ],
+        [
+          808,
+          361
+        ],
+        [
+          808,
+          406
+        ],
+        [
+          148,
+          406
+        ]
+      ],
+      "score": 0.9238673448562622,
+      "raw_text": "А - дети, которые любят яблоки.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        1251,
+        373,
+        1288,
+        412
+      ],
+      "poly": [
+        [
+          1251,
+          373
+        ],
+        [
+          1288,
+          373
+        ],
+        [
+          1288,
+          412
+        ],
+        [
+          1251,
+          412
+        ]
+      ],
+      "score": 0.9923809170722961,
+      "raw_text": "B",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "B"
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        904,
+        377,
+        941,
+        412
+      ],
+      "poly": [
+        [
+          904,
+          377
+        ],
+        [
+          941,
+          377
+        ],
+        [
+          941,
+          412
+        ],
+        [
+          904,
+          412
+        ]
+      ],
+      "score": 0.9908797740936279,
+      "raw_text": "A",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "A"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        1083,
+        400,
+        1117,
+        444
+      ],
+      "poly": [
+        [
+          1083,
+          400
+        ],
+        [
+          1117,
+          400
+        ],
+        [
+          1117,
+          444
+        ],
+        [
+          1083,
+          444
+        ]
+      ],
+      "score": 0.9961628913879395,
+      "raw_text": "3",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3"
+    },
+    {
+      "id": "6",
+      "text": "B – дети, которые любят груши.",
+      "bbox": [
+        147,
+        404,
+        801,
+        461
+      ],
+      "poly": [
+        [
+          147,
+          404
+        ],
+        [
+          801,
+          410
+        ],
+        [
+          801,
+          461
+        ],
+        [
+          147,
+          455
+        ]
+      ],
+      "score": 0.9362968802452087,
+      "raw_text": "В - дети, которые любят груши.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        1156,
+        411,
+        1192,
+        451
+      ],
+      "poly": [
+        [
+          1156,
+          418
+        ],
+        [
+          1184,
+          411
+        ],
+        [
+          1192,
+          445
+        ],
+        [
+          1164,
+          451
+        ]
+      ],
+      "score": 0.9989553689956665,
+      "raw_text": "4",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "4"
+    },
+    {
+      "id": "9",
+      "text": "",
+      "bbox": [
+        993,
+        441,
+        1022,
+        477
+      ],
+      "poly": [
+        [
+          993,
+          441
+        ],
+        [
+          1022,
+          441
+        ],
+        [
+          1022,
+          477
+        ],
+        [
+          993,
+          477
+        ]
+      ],
+      "score": 0.9981221556663513,
+      "raw_text": "5",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "5"
+    },
+    {
+      "id": "10",
+      "text": "C –",
+      "bbox": [
+        152,
+        457,
+        236,
+        499
+      ],
+      "poly": [
+        [
+          153,
+          457
+        ],
+        [
+          236,
+          460
+        ],
+        [
+          235,
+          499
+        ],
+        [
+          152,
+          496
+        ]
+      ],
+      "score": 0.9102861881256104,
+      "raw_text": "C-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "11",
+      "text": "дети, которые любят",
+      "bbox": [
+        214,
+        456,
+        650,
+        504
+      ],
+      "poly": [
+        [
+          214,
+          461
+        ],
+        [
+          649,
+          456
+        ],
+        [
+          650,
+          500
+        ],
+        [
+          215,
+          504
+        ]
+      ],
+      "score": 0.9800946712493896,
+      "raw_text": "дети,которые любят",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "12",
+      "text": "бананы.",
+      "bbox": [
+        643,
+        456,
+        815,
+        499
+      ],
+      "poly": [
+        [
+          643,
+          456
+        ],
+        [
+          815,
+          459
+        ],
+        [
+          814,
+          499
+        ],
+        [
+          643,
+          496
+        ]
+      ],
+      "score": 0.9772912263870239,
+      "raw_text": "бананы.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "13",
+      "text": "",
+      "bbox": [
+        1077,
+        464,
+        1125,
+        523
+      ],
+      "poly": [
+        [
+          1077,
+          464
+        ],
+        [
+          1125,
+          464
+        ],
+        [
+          1125,
+          523
+        ],
+        [
+          1077,
+          523
+        ]
+      ],
+      "score": 0.9964005947113037,
+      "raw_text": "2",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2"
+    },
+    {
+      "id": "14",
+      "text": "Есть",
+      "bbox": [
+        148,
+        500,
+        258,
+        552
+      ],
+      "poly": [
+        [
+          151,
+          500
+        ],
+        [
+          258,
+          506
+        ],
+        [
+          255,
+          552
+        ],
+        [
+          148,
+          546
+        ]
+      ],
+      "score": 0.9812273979187012,
+      "raw_text": "Есть",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "17",
+      "text": "которые",
+      "bbox": [
+        487,
+        506,
+        666,
+        555
+      ],
+      "poly": [
+        [
+          487,
+          511
+        ],
+        [
+          665,
+          506
+        ],
+        [
+          666,
+          550
+        ],
+        [
+          488,
+          555
+        ]
+      ],
+      "score": 0.9897385835647583,
+      "raw_text": "которые",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "18",
+      "text": "любят",
+      "bbox": [
+        681,
+        507,
+        820,
+        548
+      ],
+      "poly": [
+        [
+          681,
+          507
+        ],
+        [
+          820,
+          507
+        ],
+        [
+          820,
+          548
+        ],
+        [
+          681,
+          548
+        ]
+      ],
+      "score": 0.6533327102661133,
+      "raw_text": "любят",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "15",
+      "text": "ли",
+      "bbox": [
+        274,
+        510,
+        335,
+        546
+      ],
+      "poly": [
+        [
+          274,
+          510
+        ],
+        [
+          335,
+          510
+        ],
+        [
+          335,
+          546
+        ],
+        [
+          274,
+          546
+        ]
+      ],
+      "score": 0.8226312398910522,
+      "raw_text": "ЛИ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "16",
+      "text": "дети,",
+      "bbox": [
+        358,
+        512,
+        468,
+        549
+      ],
+      "poly": [
+        [
+          358,
+          512
+        ],
+        [
+          468,
+          512
+        ],
+        [
+          468,
+          549
+        ],
+        [
+          358,
+          549
+        ]
+      ],
+      "score": 0.9603716135025024,
+      "raw_text": "дети,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "19",
+      "text": "и яблоки, и груши? Есть ли дети,",
+      "bbox": [
+        149,
+        552,
+        819,
+        600
+      ],
+      "poly": [
+        [
+          149,
+          552
+        ],
+        [
+          819,
+          554
+        ],
+        [
+          819,
+          600
+        ],
+        [
+          149,
+          598
+        ]
+      ],
+      "score": 0.966894805431366,
+      "raw_text": "и яблоки, и груши? Есть ли дети,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "20",
+      "text": "",
+      "bbox": [
+        1100,
+        567,
+        1125,
+        598
+      ],
+      "poly": [
+        [
+          1100,
+          567
+        ],
+        [
+          1125,
+          567
+        ],
+        [
+          1125,
+          598
+        ],
+        [
+          1100,
+          598
+        ]
+      ],
+      "score": 0.9995923638343811,
+      "raw_text": "6",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "6"
+    },
+    {
+      "id": "21",
+      "text": "которые любят только бананы?",
+      "bbox": [
+        150,
+        601,
+        782,
+        647
+      ],
+      "poly": [
+        [
+          150,
+          606
+        ],
+        [
+          782,
+          601
+        ],
+        [
+          782,
+          642
+        ],
+        [
+          150,
+          647
+        ]
+      ],
+      "score": 0.9823781847953796,
+      "raw_text": "которые любят только бананы?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "22",
+      "text": "Сколько всего детей в этой группе?",
+      "bbox": [
+        151,
+        647,
+        850,
+        696
+      ],
+      "poly": [
+        [
+          151,
+          647
+        ],
+        [
+          850,
+          649
+        ],
+        [
+          849,
+          696
+        ],
+        [
+          151,
+          693
+        ]
+      ],
+      "score": 0.9828200340270996,
+      "raw_text": "Сколько всего детей в этой группе?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "23",
+      "text": "",
+      "bbox": [
+        1119,
+        655,
+        1146,
+        678
+      ],
+      "poly": [
+        [
+          1119,
+          655
+        ],
+        [
+          1146,
+          655
+        ],
+        [
+          1146,
+          678
+        ],
+        [
+          1119,
+          678
+        ]
+      ],
+      "score": 0.6507391333580017,
+      "raw_text": "C",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "C"
+    },
+    {
+      "id": "24",
+      "text": "РАССУЖДАЙ!",
+      "bbox": [
+        627,
+        762,
+        815,
+        800
+      ],
+      "poly": [
+        [
+          627,
+          762
+        ],
+        [
+          815,
+          762
+        ],
+        [
+          815,
+          800
+        ],
+        [
+          627,
+          800
+        ]
+      ],
+      "score": 0.7797361016273499,
+      "raw_text": "РАССУЖДАЙ!",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "25",
+      "text": "Реши задачу.",
+      "bbox": [
+        250,
+        824,
+        527,
+        876
+      ],
+      "poly": [
+        [
+          251,
+          824
+        ],
+        [
+          527,
+          831
+        ],
+        [
+          526,
+          876
+        ],
+        [
+          250,
+          868
+        ]
+      ],
+      "score": 0.9925034642219543,
+      "raw_text": "Реши задачу.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "26",
+      "text": "Алия собрала яблоки и стала их считать. Когда она счи-",
+      "bbox": [
+        152,
+        935,
+        1286,
+        982
+      ],
+      "poly": [
+        [
+          152,
+          935
+        ],
+        [
+          1286,
+          937
+        ],
+        [
+          1286,
+          982
+        ],
+        [
+          152,
+          980
+        ]
+      ],
+      "score": 0.9652037024497986,
+      "raw_text": "Алия собрала яблоки и стала их считать. Когда она счи-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "27",
+      "text": "тала их по три и по четыре, у неё оставалось по одному",
+      "bbox": [
+        149,
+        990,
+        1286,
+        1035
+      ],
+      "poly": [
+        [
+          149,
+          990
+        ],
+        [
+          1286,
+          992
+        ],
+        [
+          1286,
+          1035
+        ],
+        [
+          149,
+          1034
+        ]
+      ],
+      "score": 0.9636955261230469,
+      "raw_text": "тала их по три и по четыре, у неё оставалось по одному",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "28",
+      "text": "яблоку. Когда она посчитала их по пять, лишних яблок",
+      "bbox": [
+        152,
+        1040,
+        1287,
+        1083
+      ],
+      "poly": [
+        [
+          152,
+          1040
+        ],
+        [
+          1287,
+          1040
+        ],
+        [
+          1287,
+          1083
+        ],
+        [
+          152,
+          1083
+        ]
+      ],
+      "score": 0.9825369715690613,
+      "raw_text": "яблоку. Когда она посчитала их по пять, лишних яблок",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "29",
+      "text": "не осталось. Сколько яблок собрала Алия, если их число",
+      "bbox": [
+        149,
+        1091,
+        1288,
+        1134
+      ],
+      "poly": [
+        [
+          149,
+          1091
+        ],
+        [
+          1288,
+          1093
+        ],
+        [
+          1288,
+          1134
+        ],
+        [
+          149,
+          1132
+        ]
+      ],
+      "score": 0.961226224899292,
+      "raw_text": "не осталось. Сколько яблок собрала Алия, если их число",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "30",
+      "text": "было наименьшим из возможных?",
+      "bbox": [
+        153,
+        1142,
+        857,
+        1181
+      ],
+      "poly": [
+        [
+          153,
+          1142
+        ],
+        [
+          857,
+          1142
+        ],
+        [
+          857,
+          1181
+        ],
+        [
+          153,
+          1181
+        ]
+      ],
+      "score": 0.9645934700965881,
+      "raw_text": "было наименьшим из возможных?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "31",
+      "text": "ДОМАШНЕЕ ЗАДАНИЕ",
+      "bbox": [
+        569,
+        1251,
+        869,
+        1285
+      ],
+      "poly": [
+        [
+          569,
+          1251
+        ],
+        [
+          869,
+          1251
+        ],
+        [
+          869,
+          1285
+        ],
+        [
+          569,
+          1285
+        ]
+      ],
+      "score": 0.9991688132286072,
+      "raw_text": "ДОМАШНЕЕ ЗАДАНИЕ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "32",
+      "text": "Реши задачи.",
+      "bbox": [
+        247,
+        1309,
+        529,
+        1360
+      ],
+      "poly": [
+        [
+          248,
+          1309
+        ],
+        [
+          529,
+          1315
+        ],
+        [
+          528,
+          1360
+        ],
+        [
+          247,
+          1353
+        ]
+      ],
+      "score": 0.9986706376075745,
+      "raw_text": "Реши задачи.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "33",
+      "text": "а) Алия несла книги из школы в библиотеку. Расстоя-",
+      "bbox": [
+        150,
+        1416,
+        1287,
+        1462
+      ],
+      "poly": [
+        [
+          150,
+          1416
+        ],
+        [
+          1287,
+          1416
+        ],
+        [
+          1287,
+          1462
+        ],
+        [
+          150,
+          1462
+        ]
+      ],
+      "score": 0.9703812599182129,
+      "raw_text": "а) Алия несла книги из школы в библиотеку. Расстоя-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "34",
+      "text": "ние между ними – 900 м. За какое время она пройдёт",
+      "bbox": [
+        197,
+        1462,
+        1287,
+        1511
+      ],
+      "poly": [
+        [
+          197,
+          1462
+        ],
+        [
+          1287,
+          1462
+        ],
+        [
+          1287,
+          1511
+        ],
+        [
+          197,
+          1511
+        ]
+      ],
+      "score": 0.9757842421531677,
+      "raw_text": "ние между ними – 900 м. За какое время она пройдёт",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "35",
+      "text": "это расстояние со скоростью 60 м/мин?",
+      "bbox": [
+        197,
+        1511,
+        1002,
+        1560
+      ],
+      "poly": [
+        [
+          197,
+          1514
+        ],
+        [
+          1002,
+          1511
+        ],
+        [
+          1002,
+          1556
+        ],
+        [
+          198,
+          1560
+        ]
+      ],
+      "score": 0.9798942804336548,
+      "raw_text": "это расстояние со скоростью 60 м/мин?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "36",
+      "text": "б) Мальчик",
+      "bbox": [
+        152,
+        1561,
+        403,
+        1604
+      ],
+      "poly": [
+        [
+          152,
+          1561
+        ],
+        [
+          403,
+          1561
+        ],
+        [
+          403,
+          1604
+        ],
+        [
+          152,
+          1604
+        ]
+      ],
+      "score": 0.9409362077713013,
+      "raw_text": "б) Мальчик",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "39",
+      "text": "мусор",
+      "bbox": [
+        850,
+        1564,
+        986,
+        1608
+      ],
+      "poly": [
+        [
+          851,
+          1564
+        ],
+        [
+          986,
+          1567
+        ],
+        [
+          985,
+          1608
+        ],
+        [
+          850,
+          1605
+        ]
+      ],
+      "score": 0.5221078991889954,
+      "raw_text": "муcop",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "41",
+      "text": "уборки",
+      "bbox": [
+        1133,
+        1562,
+        1287,
+        1606
+      ],
+      "poly": [
+        [
+          1133,
+          1562
+        ],
+        [
+          1287,
+          1562
+        ],
+        [
+          1287,
+          1606
+        ],
+        [
+          1133,
+          1606
+        ]
+      ],
+      "score": 0.9546054005622864,
+      "raw_text": "уборки",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "37",
+      "text": "помогал",
+      "bbox": [
+        410,
+        1570,
+        589,
+        1601
+      ],
+      "poly": [
+        [
+          410,
+          1570
+        ],
+        [
+          589,
+          1570
+        ],
+        [
+          589,
+          1601
+        ],
+        [
+          410,
+          1601
+        ]
+      ],
+      "score": 0.9351302981376648,
+      "raw_text": "помогал",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "38",
+      "text": "переносить",
+      "bbox": [
+        598,
+        1569,
+        838,
+        1604
+      ],
+      "poly": [
+        [
+          598,
+          1569
+        ],
+        [
+          838,
+          1569
+        ],
+        [
+          838,
+          1604
+        ],
+        [
+          598,
+          1604
+        ]
+      ],
+      "score": 0.8934053182601929,
+      "raw_text": "переносить",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "40",
+      "text": "после",
+      "bbox": [
+        996,
+        1565,
+        1124,
+        1605
+      ],
+      "poly": [
+        [
+          996,
+          1565
+        ],
+        [
+          1124,
+          1565
+        ],
+        [
+          1124,
+          1605
+        ],
+        [
+          996,
+          1605
+        ]
+      ],
+      "score": 0.9488361477851868,
+      "raw_text": "после",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "42",
+      "text": "школьного двора и пробежал 20 м за 10 секунд. С ка-",
+      "bbox": [
+        197,
+        1604,
+        1285,
+        1656
+      ],
+      "poly": [
+        [
+          197,
+          1607
+        ],
+        [
+          1285,
+          1604
+        ],
+        [
+          1285,
+          1653
+        ],
+        [
+          198,
+          1656
+        ]
+      ],
+      "score": 0.9759193062782288,
+      "raw_text": "школьного двора и пробежал 20 м за 10 секунд. С ка-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "43",
+      "text": "кой скоростью он двигался?",
+      "bbox": [
+        197,
+        1654,
+        777,
+        1703
+      ],
+      "poly": [
+        [
+          197,
+          1656
+        ],
+        [
+          777,
+          1654
+        ],
+        [
+          777,
+          1701
+        ],
+        [
+          198,
+          1703
+        ]
+      ],
+      "score": 0.9857398271560669,
+      "raw_text": "кой скоростью он двигался?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "44",
+      "text": "в) Папа на тракторе развозил удобрения по участкам.",
+      "bbox": [
+        149,
+        1702,
+        1243,
+        1751
+      ],
+      "poly": [
+        [
+          149,
+          1702
+        ],
+        [
+          1243,
+          1702
+        ],
+        [
+          1243,
+          1751
+        ],
+        [
+          149,
+          1751
+        ]
+      ],
+      "score": 0.9917917251586914,
+      "raw_text": "в) Папа на тракторе развозил удобрения по участкам.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "46",
+      "text": "ПОДЕЛИСЬ",
+      "bbox": [
+        1285,
+        1733,
+        1374,
+        1766
+      ],
+      "poly": [
+        [
+          1285,
+          1738
+        ],
+        [
+          1373,
+          1733
+        ],
+        [
+          1374,
+          1762
+        ],
+        [
+          1286,
+          1766
+        ]
+      ],
+      "score": 0.9952393770217896,
+      "raw_text": "ПОДЕЛИСЬ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "45",
+      "text": "За 2 часа трактор проехал расстояние 48 км.",
+      "bbox": [
+        197,
+        1746,
+        1109,
+        1802
+      ],
+      "poly": [
+        [
+          198,
+          1746
+        ],
+        [
+          1109,
+          1749
+        ],
+        [
+          1109,
+          1802
+        ],
+        [
+          197,
+          1800
+        ]
+      ],
+      "score": 0.9880980849266052,
+      "raw_text": "За 2 часа трактор проехал расстояние 48 км.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "47",
+      "text": "ПРЕДЛОЖИ",
+      "bbox": [
+        1285,
+        1757,
+        1372,
+        1777
+      ],
+      "poly": [
+        [
+          1285,
+          1757
+        ],
+        [
+          1372,
+          1757
+        ],
+        [
+          1372,
+          1777
+        ],
+        [
+          1285,
+          1777
+        ]
+      ],
+      "score": 0.9939677715301514,
+      "raw_text": "ПРЕДЛОЖИ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "48",
+      "text": "ПРИДУМАЙ",
+      "bbox": [
+        1283,
+        1772,
+        1368,
+        1796
+      ],
+      "poly": [
+        [
+          1283,
+          1772
+        ],
+        [
+          1368,
+          1772
+        ],
+        [
+          1368,
+          1796
+        ],
+        [
+          1283,
+          1796
+        ]
+      ],
+      "score": 0.9510469436645508,
+      "raw_text": "ПРИДУМАЙ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "49",
+      "text": "С какой скоростью он двигался?",
+      "bbox": [
+        201,
+        1797,
+        861,
+        1845
+      ],
+      "poly": [
+        [
+          201,
+          1797
+        ],
+        [
+          861,
+          1800
+        ],
+        [
+          861,
+          1845
+        ],
+        [
+          201,
+          1843
+        ]
+      ],
+      "score": 0.9813697338104248,
+      "raw_text": "С какой скоростью он двигался?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "50",
+      "text": "",
+      "bbox": [
+        1233,
+        1843,
+        1256,
+        1875
+      ],
+      "poly": [
+        [
+          1233,
+          1843
+        ],
+        [
+          1256,
+          1843
+        ],
+        [
+          1256,
+          1875
+        ],
+        [
+          1233,
+          1875
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "51",
+      "text": "",
+      "bbox": [
+        796,
+        1897,
+        838,
+        1952
+      ],
+      "poly": [
+        [
+          796,
+          1897
+        ],
+        [
+          838,
+          1897
+        ],
+        [
+          838,
+          1952
+        ],
+        [
+          796,
+          1952
+        ]
+      ],
+      "score": 0.6441512703895569,
+      "raw_text": "i",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "52",
+      "text": "69",
+      "bbox": [
+        1341,
+        1956,
+        1395,
+        2002
+      ],
+      "poly": [
+        [
+          1341,
+          1959
+        ],
+        [
+          1393,
+          1956
+        ],
+        [
+          1395,
+          1999
+        ],
+        [
+          1343,
+          2002
+        ]
+      ],
+      "score": 0.9998437166213989,
+      "raw_text": "69",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "A B\n3 4\n5\n2\n2 1\n6\nC",
+      "bbox": [
+        905,
+        356,
+        1292,
+        687
+      ],
+      "source_line_ids": [
+        "5",
+        "4",
+        "7",
+        "8",
+        "9",
+        "13",
+        "20",
+        "23"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          905,
+          356
+        ],
+        [
+          1292,
+          356
+        ],
+        [
+          1292,
+          687
+        ],
+        [
+          905,
+          687
+        ]
+      ]
+    },
+    {
+      "id": "add_1",
+      "text": "6",
+      "bbox": [
+        180,
+        821,
+        220,
+        877
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          180,
+          821
+        ],
+        [
+          220,
+          821
+        ],
+        [
+          220,
+          877
+        ],
+        [
+          180,
+          877
+        ]
+      ]
+    },
+    {
+      "id": "add_2",
+      "text": "7",
+      "bbox": [
+        179,
+        1312,
+        222,
+        1372
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          179,
+          1312
+        ],
+        [
+          222,
+          1312
+        ],
+        [
+          222,
+          1372
+        ],
+        [
+          179,
+          1372
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        905,
+        356,
+        1292,
+        687
+      ],
+      "transcription": "A B\n3 4\n5\n2\n2 1\n6\nC",
+      "reason": "Source regional content checked; literal transcription only, original localized artwork remains authoritative."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "root Agent; source page overviews and source-crop comparison",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "77a33d6f7d1fba4fc86956cd331bd2a3ff347db03e06aaa3a600bde73f6c6a71"
+  }
+}

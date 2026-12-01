@@ -1,0 +1,2920 @@
+{
+  "page": 7,
+  "pdf_page_number": 7,
+  "width": 1444,
+  "height": 2040,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Территория Казахстана",
+      "bbox": [
+        844,
+        79,
+        1319,
+        124
+      ],
+      "poly": [
+        [
+          844,
+          79
+        ],
+        [
+          1319,
+          79
+        ],
+        [
+          1319,
+          124
+        ],
+        [
+          844,
+          124
+        ]
+      ],
+      "score": 0.9838575720787048,
+      "raw_text": "Территория Казахстана",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "Вспомни, как выполняются действия",
+      "bbox": [
+        254,
+        231,
+        1009,
+        280
+      ],
+      "poly": [
+        [
+          254,
+          231
+        ],
+        [
+          1009,
+          237
+        ],
+        [
+          1008,
+          280
+        ],
+        [
+          254,
+          274
+        ]
+      ],
+      "score": 0.9836912155151367,
+      "raw_text": "Вспомни, как выполняются действия",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "",
+      "bbox": [
+        1265,
+        254,
+        1340,
+        298
+      ],
+      "poly": [
+        [
+          1265,
+          254
+        ],
+        [
+          1340,
+          254
+        ],
+        [
+          1340,
+          298
+        ],
+        [
+          1265,
+          298
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "с величинами, и вычисли.",
+      "bbox": [
+        256,
+        286,
+        777,
+        316
+      ],
+      "poly": [
+        [
+          256,
+          286
+        ],
+        [
+          777,
+          286
+        ],
+        [
+          777,
+          316
+        ],
+        [
+          256,
+          316
+        ]
+      ],
+      "score": 0.9808721542358398,
+      "raw_text": "с величинами, и вычисли.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "1) Заменю крупные",
+      "bbox": [
+        134,
+        357,
+        489,
+        405
+      ],
+      "poly": [
+        [
+          135,
+          357
+        ],
+        [
+          489,
+          362
+        ],
+        [
+          488,
+          405
+        ],
+        [
+          134,
+          401
+        ]
+      ],
+      "score": 0.9985945224761963,
+      "raw_text": "1) Заменю крупные",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        552,
+        385,
+        1264,
+        432
+      ],
+      "poly": [
+        [
+          552,
+          385
+        ],
+        [
+          1264,
+          389
+        ],
+        [
+          1263,
+          432
+        ],
+        [
+          552,
+          427
+        ]
+      ],
+      "score": 0.7929341793060303,
+      "raw_text": "7 м 48 см -1 м 69 см2 ч 40 мин + 55 мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "7 м 48 см − 1 м 69 см    2 ч 40 мин + 55 мин"
+    },
+    {
+      "id": "6",
+      "text": "единицы мелкими.",
+      "bbox": [
+        175,
+        406,
+        524,
+        443
+      ],
+      "poly": [
+        [
+          175,
+          409
+        ],
+        [
+          523,
+          406
+        ],
+        [
+          524,
+          440
+        ],
+        [
+          175,
+          443
+        ]
+      ],
+      "score": 0.9969647526741028,
+      "raw_text": "единицы мелкими.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        593,
+        425,
+        720,
+        474
+      ],
+      "poly": [
+        [
+          594,
+          425
+        ],
+        [
+          720,
+          428
+        ],
+        [
+          719,
+          474
+        ],
+        [
+          593,
+          471
+        ]
+      ],
+      "score": 0.9060407280921936,
+      "raw_text": "748 CM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "748 см"
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        954,
+        427,
+        1110,
+        475
+      ],
+      "poly": [
+        [
+          954,
+          427
+        ],
+        [
+          1110,
+          427
+        ],
+        [
+          1110,
+          475
+        ],
+        [
+          954,
+          475
+        ]
+      ],
+      "score": 0.8900992274284363,
+      "raw_text": "160мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "160 мин"
+    },
+    {
+      "id": "9",
+      "text": "2) Выполню действия.",
+      "bbox": [
+        131,
+        442,
+        536,
+        488
+      ],
+      "poly": [
+        [
+          131,
+          442
+        ],
+        [
+          536,
+          445
+        ],
+        [
+          536,
+          488
+        ],
+        [
+          131,
+          485
+        ]
+      ],
+      "score": 0.9800337553024292,
+      "raw_text": "2) Выполню действия.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "10",
+      "text": "",
+      "bbox": [
+        915,
+        440,
+        962,
+        489
+      ],
+      "poly": [
+        [
+          936,
+          440
+        ],
+        [
+          962,
+          458
+        ],
+        [
+          941,
+          489
+        ],
+        [
+          915,
+          471
+        ]
+      ],
+      "score": 0.6658174395561218,
+      "raw_text": "×",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "+"
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        591,
+        468,
+        719,
+        520
+      ],
+      "poly": [
+        [
+          593,
+          468
+        ],
+        [
+          719,
+          474
+        ],
+        [
+          717,
+          520
+        ],
+        [
+          591,
+          514
+        ]
+      ],
+      "score": 0.9002723693847656,
+      "raw_text": "169 CM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "169 см"
+    },
+    {
+      "id": "12",
+      "text": "",
+      "bbox": [
+        969,
+        469,
+        1109,
+        518
+      ],
+      "poly": [
+        [
+          970,
+          469
+        ],
+        [
+          1109,
+          473
+        ],
+        [
+          1108,
+          518
+        ],
+        [
+          969,
+          514
+        ]
+      ],
+      "score": 0.8990623354911804,
+      "raw_text": "55мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "55 мин"
+    },
+    {
+      "id": "13",
+      "text": "3) Заменю мелкие",
+      "bbox": [
+        131,
+        482,
+        458,
+        533
+      ],
+      "poly": [
+        [
+          132,
+          482
+        ],
+        [
+          458,
+          490
+        ],
+        [
+          457,
+          533
+        ],
+        [
+          131,
+          526
+        ]
+      ],
+      "score": 0.9942684769630432,
+      "raw_text": "3) Заменю мелкие",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "14",
+      "text": "",
+      "bbox": [
+        597,
+        513,
+        913,
+        560
+      ],
+      "poly": [
+        [
+          597,
+          513
+        ],
+        [
+          913,
+          517
+        ],
+        [
+          912,
+          560
+        ],
+        [
+          597,
+          557
+        ]
+      ],
+      "score": 0.8088817000389099,
+      "raw_text": "579 cm = 5 m 79 CM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "579 см = 5 м 79 см"
+    },
+    {
+      "id": "15",
+      "text": "",
+      "bbox": [
+        958,
+        516,
+        1318,
+        558
+      ],
+      "poly": [
+        [
+          958,
+          516
+        ],
+        [
+          1318,
+          516
+        ],
+        [
+          1318,
+          558
+        ],
+        [
+          958,
+          558
+        ]
+      ],
+      "score": 0.8824383020401001,
+      "raw_text": "215 мин = 3 ч 35 мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "215 мин = 3 ч 35 мин"
+    },
+    {
+      "id": "16",
+      "text": "единицы крупными.",
+      "bbox": [
+        176,
+        536,
+        544,
+        570
+      ],
+      "poly": [
+        [
+          176,
+          536
+        ],
+        [
+          544,
+          536
+        ],
+        [
+          544,
+          570
+        ],
+        [
+          176,
+          570
+        ]
+      ],
+      "score": 0.9979667663574219,
+      "raw_text": "единицы крупными.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "17",
+      "text": "",
+      "bbox": [
+        236,
+        601,
+        368,
+        642
+      ],
+      "poly": [
+        [
+          236,
+          601
+        ],
+        [
+          368,
+          601
+        ],
+        [
+          368,
+          642
+        ],
+        [
+          236,
+          642
+        ]
+      ],
+      "score": 0.9014285802841187,
+      "raw_text": "45мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "45 мин"
+    },
+    {
+      "id": "18",
+      "text": "Так как 60 минут = 1 час,",
+      "bbox": [
+        740,
+        601,
+        1231,
+        649
+      ],
+      "poly": [
+        [
+          740,
+          601
+        ],
+        [
+          1231,
+          606
+        ],
+        [
+          1230,
+          649
+        ],
+        [
+          740,
+          644
+        ]
+      ],
+      "score": 0.9844734072685242,
+      "raw_text": "Так как 60 минут = 1 час,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "19",
+      "text": "",
+      "bbox": [
+        197,
+        619,
+        232,
+        658
+      ],
+      "poly": [
+        [
+          197,
+          619
+        ],
+        [
+          232,
+          619
+        ],
+        [
+          232,
+          658
+        ],
+        [
+          197,
+          658
+        ]
+      ],
+      "score": 0.9859650135040283,
+      "raw_text": "+",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "+"
+    },
+    {
+      "id": "20",
+      "text": "",
+      "bbox": [
+        235,
+        640,
+        369,
+        684
+      ],
+      "poly": [
+        [
+          235,
+          640
+        ],
+        [
+          369,
+          640
+        ],
+        [
+          369,
+          684
+        ],
+        [
+          235,
+          684
+        ]
+      ],
+      "score": 0.8852624893188477,
+      "raw_text": "23мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "23 мин"
+    },
+    {
+      "id": "22",
+      "text": "60",
+      "bbox": [
+        911,
+        646,
+        974,
+        686
+      ],
+      "poly": [
+        [
+          913,
+          646
+        ],
+        [
+          974,
+          649
+        ],
+        [
+          972,
+          686
+        ],
+        [
+          911,
+          682
+        ]
+      ],
+      "score": 0.9998389482498169,
+      "raw_text": "60",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "23",
+      "text": "минут",
+      "bbox": [
+        955,
+        645,
+        1095,
+        690
+      ],
+      "poly": [
+        [
+          956,
+          645
+        ],
+        [
+          1095,
+          649
+        ],
+        [
+          1093,
+          690
+        ],
+        [
+          955,
+          686
+        ]
+      ],
+      "score": 0.9029707908630371,
+      "raw_text": "минут",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "21",
+      "text": "заменим",
+      "bbox": [
+        740,
+        648,
+        917,
+        685
+      ],
+      "poly": [
+        [
+          740,
+          649
+        ],
+        [
+          917,
+          648
+        ],
+        [
+          917,
+          684
+        ],
+        [
+          740,
+          685
+        ]
+      ],
+      "score": 0.9986585974693298,
+      "raw_text": "заменим",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "24",
+      "text": "",
+      "bbox": [
+        236,
+        685,
+        565,
+        728
+      ],
+      "poly": [
+        [
+          236,
+          685
+        ],
+        [
+          565,
+          688
+        ],
+        [
+          565,
+          728
+        ],
+        [
+          236,
+          725
+        ]
+      ],
+      "score": 0.8538973927497864,
+      "raw_text": "68 мин = 1 ч 8 мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "68 мин = 1 ч 8 мин"
+    },
+    {
+      "id": "25",
+      "text": "на более крупную единицу",
+      "bbox": [
+        735,
+        685,
+        1251,
+        734
+      ],
+      "poly": [
+        [
+          736,
+          685
+        ],
+        [
+          1251,
+          689
+        ],
+        [
+          1251,
+          734
+        ],
+        [
+          735,
+          731
+        ]
+      ],
+      "score": 0.9853970408439636,
+      "raw_text": "на более крупную единицу",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "26",
+      "text": "измерения – 1 час.",
+      "bbox": [
+        740,
+        730,
+        1098,
+        773
+      ],
+      "poly": [
+        [
+          740,
+          733
+        ],
+        [
+          1097,
+          730
+        ],
+        [
+          1098,
+          769
+        ],
+        [
+          740,
+          773
+        ]
+      ],
+      "score": 0.9635518193244934,
+      "raw_text": "измерения — 1 час.",
+      "review_decision": "Source crop checked; preserve the independently positioned text/mark rather than append a neighbouring glyph into a small OCR box."
+    },
+    {
+      "id": "28",
+      "text": "",
+      "bbox": [
+        892,
+        791,
+        931,
+        820
+      ],
+      "poly": [
+        [
+          892,
+          791
+        ],
+        [
+          931,
+          791
+        ],
+        [
+          931,
+          820
+        ],
+        [
+          892,
+          820
+        ]
+      ],
+      "score": 0.9998742341995239,
+      "raw_text": "60",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "60"
+    },
+    {
+      "id": "27",
+      "text": "1 час 16 мин − 45 мин",
+      "bbox": [
+        148,
+        795,
+        563,
+        837
+      ],
+      "poly": [
+        [
+          148,
+          795
+        ],
+        [
+          563,
+          795
+        ],
+        [
+          563,
+          837
+        ],
+        [
+          148,
+          837
+        ]
+      ],
+      "score": 0.9577614665031433,
+      "raw_text": "1 час 16 мин — 45 мин",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "29",
+      "text": "",
+      "bbox": [
+        790,
+        821,
+        1019,
+        861
+      ],
+      "poly": [
+        [
+          790,
+          821
+        ],
+        [
+          1019,
+          821
+        ],
+        [
+          1019,
+          861
+        ],
+        [
+          790,
+          861
+        ]
+      ],
+      "score": 0.9543768763542175,
+      "raw_text": "1 час 16 мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1 час 16 мин"
+    },
+    {
+      "id": "30",
+      "text": "",
+      "bbox": [
+        1104,
+        819,
+        1242,
+        863
+      ],
+      "poly": [
+        [
+          1104,
+          819
+        ],
+        [
+          1242,
+          819
+        ],
+        [
+          1242,
+          863
+        ],
+        [
+          1104,
+          863
+        ]
+      ],
+      "score": 0.9395397901535034,
+      "raw_text": "76мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "76 мин"
+    },
+    {
+      "id": "31",
+      "text": "Не",
+      "bbox": [
+        147,
+        839,
+        216,
+        876
+      ],
+      "poly": [
+        [
+          149,
+          839
+        ],
+        [
+          216,
+          842
+        ],
+        [
+          214,
+          876
+        ],
+        [
+          147,
+          873
+        ]
+      ],
+      "score": 0.8343282341957092,
+      "raw_text": "He",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "32",
+      "text": " хватает минут.",
+      "bbox": [
+        197,
+        840,
+        495,
+        881
+      ],
+      "poly": [
+        [
+          198,
+          840
+        ],
+        [
+          495,
+          843
+        ],
+        [
+          495,
+          881
+        ],
+        [
+          197,
+          879
+        ]
+      ],
+      "score": 0.9638279676437378,
+      "raw_text": " хватает минут.",
+      "review_decision": "Source crop checked; preserve the independently positioned text/mark rather than append a neighbouring glyph into a small OCR box."
+    },
+    {
+      "id": "33",
+      "text": "",
+      "bbox": [
+        886,
+        862,
+        1024,
+        907
+      ],
+      "poly": [
+        [
+          886,
+          862
+        ],
+        [
+          1024,
+          862
+        ],
+        [
+          1024,
+          907
+        ],
+        [
+          886,
+          907
+        ]
+      ],
+      "score": 0.8667802810668945,
+      "raw_text": "45мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "45 мин"
+    },
+    {
+      "id": "34",
+      "text": "",
+      "bbox": [
+        1102,
+        862,
+        1242,
+        909
+      ],
+      "poly": [
+        [
+          1103,
+          862
+        ],
+        [
+          1242,
+          864
+        ],
+        [
+          1241,
+          909
+        ],
+        [
+          1102,
+          906
+        ]
+      ],
+      "score": 0.8884376287460327,
+      "raw_text": "45мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "45 мин"
+    },
+    {
+      "id": "35",
+      "text": "Заменим 1 час на 60 минут.",
+      "bbox": [
+        147,
+        882,
+        670,
+        930
+      ],
+      "poly": [
+        [
+          147,
+          882
+        ],
+        [
+          670,
+          887
+        ],
+        [
+          670,
+          930
+        ],
+        [
+          147,
+          925
+        ]
+      ],
+      "score": 0.9945130944252014,
+      "raw_text": "Заменим 1 час на 60 минут.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "36",
+      "text": "",
+      "bbox": [
+        1102,
+        907,
+        1240,
+        953
+      ],
+      "poly": [
+        [
+          1103,
+          907
+        ],
+        [
+          1240,
+          911
+        ],
+        [
+          1239,
+          953
+        ],
+        [
+          1102,
+          949
+        ]
+      ],
+      "score": 0.745252251625061,
+      "raw_text": "31мин",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "31 мин"
+    },
+    {
+      "id": "37",
+      "text": "",
+      "bbox": [
+        941,
+        920,
+        1025,
+        953
+      ],
+      "poly": [
+        [
+          941,
+          920
+        ],
+        [
+          1025,
+          920
+        ],
+        [
+          1025,
+          953
+        ],
+        [
+          941,
+          953
+        ]
+      ],
+      "score": 0.7535611987113953,
+      "raw_text": "МИН",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "мин"
+    },
+    {
+      "id": "38",
+      "text": "60 мин + 16 мин = 76 мин",
+      "bbox": [
+        149,
+        932,
+        641,
+        974
+      ],
+      "poly": [
+        [
+          149,
+          932
+        ],
+        [
+          641,
+          932
+        ],
+        [
+          641,
+          974
+        ],
+        [
+          149,
+          974
+        ]
+      ],
+      "score": 0.9841718673706055,
+      "raw_text": "60 мин + 16 мин = 76 мин",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "39",
+      "text": "* * *",
+      "bbox": [
+        666,
+        984,
+        765,
+        1020
+      ],
+      "poly": [
+        [
+          666,
+          984
+        ],
+        [
+          765,
+          984
+        ],
+        [
+          765,
+          1020
+        ],
+        [
+          666,
+          1020
+        ]
+      ],
+      "score": 0.8925504684448242,
+      "raw_text": "* * *",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "40",
+      "text": "9 м 34 см − 4 м 52 см",
+      "bbox": [
+        209,
+        1014,
+        601,
+        1060
+      ],
+      "poly": [
+        [
+          209,
+          1014
+        ],
+        [
+          601,
+          1017
+        ],
+        [
+          601,
+          1060
+        ],
+        [
+          209,
+          1057
+        ]
+      ],
+      "score": 0.7877089977264404,
+      "raw_text": "9 m 34 cm- 4 m 52cM",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "41",
+      "text": "3 ц 7 кг + 5 ц 16 кг",
+      "bbox": [
+        824,
+        1015,
+        1181,
+        1059
+      ],
+      "poly": [
+        [
+          824,
+          1015
+        ],
+        [
+          1181,
+          1015
+        ],
+        [
+          1181,
+          1059
+        ],
+        [
+          824,
+          1059
+        ]
+      ],
+      "score": 0.7895582914352417,
+      "raw_text": "3  7 кг + 5 ц 16 кг",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "43",
+      "text": "6 ч 20 мин − 75 мин",
+      "bbox": [
+        822,
+        1064,
+        1198,
+        1110
+      ],
+      "poly": [
+        [
+          823,
+          1064
+        ],
+        [
+          1198,
+          1067
+        ],
+        [
+          1198,
+          1110
+        ],
+        [
+          822,
+          1108
+        ]
+      ],
+      "score": 0.9085222482681274,
+      "raw_text": "6 ч 20 мин - 75 мин",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "42",
+      "text": "4 ч 34 мин + 67 мин",
+      "bbox": [
+        212,
+        1069,
+        589,
+        1108
+      ],
+      "poly": [
+        [
+          212,
+          1069
+        ],
+        [
+          589,
+          1069
+        ],
+        [
+          589,
+          1108
+        ],
+        [
+          212,
+          1108
+        ]
+      ],
+      "score": 0.8889372944831848,
+      "raw_text": "4 ч 34 мин + 67 мин",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "44",
+      "text": "Вычисли рационально.",
+      "bbox": [
+        250,
+        1183,
+        727,
+        1231
+      ],
+      "poly": [
+        [
+          251,
+          1183
+        ],
+        [
+          727,
+          1189
+        ],
+        [
+          726,
+          1231
+        ],
+        [
+          250,
+          1225
+        ]
+      ],
+      "score": 0.9937582015991211,
+      "raw_text": "Вычисли рационально.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "45",
+      "text": "(95 + 305) : 5",
+      "bbox": [
+        224,
+        1273,
+        492,
+        1324
+      ],
+      "poly": [
+        [
+          224,
+          1276
+        ],
+        [
+          491,
+          1273
+        ],
+        [
+          492,
+          1320
+        ],
+        [
+          225,
+          1324
+        ]
+      ],
+      "score": 0.947113573551178,
+      "raw_text": "(95 + 305) : 5",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "46",
+      "text": "(123 + 77) · 2",
+      "bbox": [
+        820,
+        1273,
+        1083,
+        1323
+      ],
+      "poly": [
+        [
+          820,
+          1275
+        ],
+        [
+          1083,
+          1273
+        ],
+        [
+          1083,
+          1320
+        ],
+        [
+          820,
+          1323
+        ]
+      ],
+      "score": 0.9374248385429382,
+      "raw_text": "(123 + 77)·2",
+      "review_decision": "Source crop checked; preserve the independently positioned text/mark rather than append a neighbouring glyph into a small OCR box."
+    },
+    {
+      "id": "47",
+      "text": "(330 + 30 + 90) : 3",
+      "bbox": [
+        224,
+        1324,
+        591,
+        1374
+      ],
+      "poly": [
+        [
+          224,
+          1324
+        ],
+        [
+          591,
+          1324
+        ],
+        [
+          591,
+          1374
+        ],
+        [
+          224,
+          1374
+        ]
+      ],
+      "score": 0.9593866467475891,
+      "raw_text": "(330 + 30 + 90) : 3",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "48",
+      "text": "448 + 60 + 242",
+      "bbox": [
+        820,
+        1326,
+        1120,
+        1369
+      ],
+      "poly": [
+        [
+          820,
+          1326
+        ],
+        [
+          1120,
+          1326
+        ],
+        [
+          1120,
+          1369
+        ],
+        [
+          820,
+          1369
+        ]
+      ],
+      "score": 0.98256915807724,
+      "raw_text": "448 + 60 + 242",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "49",
+      "text": "241 + 123 + 59 + 27",
+      "bbox": [
+        224,
+        1375,
+        622,
+        1421
+      ],
+      "poly": [
+        [
+          224,
+          1378
+        ],
+        [
+          621,
+          1375
+        ],
+        [
+          622,
+          1418
+        ],
+        [
+          225,
+          1421
+        ]
+      ],
+      "score": 0.9623969197273254,
+      "raw_text": "241 + 123 + 59 + 27",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "50",
+      "text": "(12 + 18 + 20) · 6",
+      "bbox": [
+        818,
+        1373,
+        1158,
+        1427
+      ],
+      "poly": [
+        [
+          818,
+          1375
+        ],
+        [
+          1157,
+          1373
+        ],
+        [
+          1158,
+          1424
+        ],
+        [
+          818,
+          1427
+        ]
+      ],
+      "score": 0.9390491843223572,
+      "raw_text": "(12 + 18 + 20) · 6",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "51",
+      "text": "ДОМАШНЕЕ ЗАДАНИЕ",
+      "bbox": [
+        569,
+        1457,
+        870,
+        1492
+      ],
+      "poly": [
+        [
+          569,
+          1457
+        ],
+        [
+          870,
+          1457
+        ],
+        [
+          870,
+          1492
+        ],
+        [
+          569,
+          1492
+        ]
+      ],
+      "score": 0.9986655712127686,
+      "raw_text": "ДОМАШНЕЕ ЗАДАНИЕ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "52",
+      "text": "5",
+      "bbox": [
+        176,
+        1520,
+        224,
+        1578
+      ],
+      "poly": [
+        [
+          176,
+          1520
+        ],
+        [
+          224,
+          1520
+        ],
+        [
+          224,
+          1578
+        ],
+        [
+          176,
+          1578
+        ]
+      ],
+      "score": 0.999767005443573,
+      "raw_text": "5",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "53",
+      "text": "Реши задачу.",
+      "bbox": [
+        248,
+        1516,
+        529,
+        1569
+      ],
+      "poly": [
+        [
+          249,
+          1516
+        ],
+        [
+          529,
+          1522
+        ],
+        [
+          528,
+          1569
+        ],
+        [
+          248,
+          1563
+        ]
+      ],
+      "score": 0.998516321182251,
+      "raw_text": "Реши задачу.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "54",
+      "text": "Для группы",
+      "bbox": [
+        149,
+        1617,
+        422,
+        1671
+      ],
+      "poly": [
+        [
+          149,
+          1617
+        ],
+        [
+          422,
+          1617
+        ],
+        [
+          422,
+          1671
+        ],
+        [
+          149,
+          1671
+        ]
+      ],
+      "score": 0.9833124279975891,
+      "raw_text": "Для группы",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "56",
+      "text": "Казахста-",
+      "bbox": [
+        1075,
+        1619,
+        1285,
+        1664
+      ],
+      "poly": [
+        [
+          1075,
+          1619
+        ],
+        [
+          1285,
+          1621
+        ],
+        [
+          1285,
+          1664
+        ],
+        [
+          1075,
+          1662
+        ]
+      ],
+      "score": 0.9799292087554932,
+      "raw_text": "Казахста-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "55",
+      "text": "путешествующих по",
+      "bbox": [
+        635,
+        1622,
+        1075,
+        1667
+      ],
+      "poly": [
+        [
+          635,
+          1627
+        ],
+        [
+          1075,
+          1622
+        ],
+        [
+          1075,
+          1662
+        ],
+        [
+          635,
+          1667
+        ]
+      ],
+      "score": 0.9790641665458679,
+      "raw_text": "путешествующих по",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "57",
+      "text": "учеников,",
+      "bbox": [
+        417,
+        1629,
+        635,
+        1664
+      ],
+      "poly": [
+        [
+          417,
+          1629
+        ],
+        [
+          635,
+          1629
+        ],
+        [
+          635,
+          1664
+        ],
+        [
+          417,
+          1664
+        ]
+      ],
+      "score": 0.982899010181427,
+      "raw_text": "учеников,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "63",
+      "text": "биле-",
+      "bbox": [
+        1165,
+        1669,
+        1285,
+        1713
+      ],
+      "poly": [
+        [
+          1165,
+          1669
+        ],
+        [
+          1285,
+          1669
+        ],
+        [
+          1285,
+          1713
+        ],
+        [
+          1165,
+          1713
+        ]
+      ],
+      "score": 0.9335335493087769,
+      "raw_text": "биле-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "58",
+      "text": "ну, купили",
+      "bbox": [
+        149,
+        1671,
+        405,
+        1719
+      ],
+      "poly": [
+        [
+          149,
+          1675
+        ],
+        [
+          405,
+          1671
+        ],
+        [
+          405,
+          1715
+        ],
+        [
+          149,
+          1719
+        ]
+      ],
+      "score": 0.9339330792427063,
+      "raw_text": "ну, купили",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "59",
+      "text": "9",
+      "bbox": [
+        403,
+        1676,
+        435,
+        1709
+      ],
+      "poly": [
+        [
+          403,
+          1676
+        ],
+        [
+          435,
+          1676
+        ],
+        [
+          435,
+          1709
+        ],
+        [
+          403,
+          1709
+        ]
+      ],
+      "score": 0.9992445707321167,
+      "raw_text": "9",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "60",
+      "text": "билетов",
+      "bbox": [
+        440,
+        1672,
+        633,
+        1713
+      ],
+      "poly": [
+        [
+          440,
+          1672
+        ],
+        [
+          633,
+          1675
+        ],
+        [
+          633,
+          1713
+        ],
+        [
+          440,
+          1711
+        ]
+      ],
+      "score": 0.979640007019043,
+      "raw_text": "билетов",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "61",
+      "text": "в купейный вагон. За",
+      "bbox": [
+        610,
+        1670,
+        1089,
+        1716
+      ],
+      "poly": [
+        [
+          610,
+          1674
+        ],
+        [
+          1088,
+          1670
+        ],
+        [
+          1089,
+          1712
+        ],
+        [
+          611,
+          1716
+        ]
+      ],
+      "score": 0.9790319204330444,
+      "raw_text": "в купейный вагон. За",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "62",
+      "text": "все",
+      "bbox": [
+        1086,
+        1670,
+        1169,
+        1713
+      ],
+      "poly": [
+        [
+          1086,
+          1670
+        ],
+        [
+          1169,
+          1670
+        ],
+        [
+          1169,
+          1713
+        ],
+        [
+          1086,
+          1713
+        ]
+      ],
+      "score": 0.6831417083740234,
+      "raw_text": "Bce",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "64",
+      "text": "108 000 тенге. Сколько",
+      "bbox": [
+        440,
+        1717,
+        939,
+        1768
+      ],
+      "poly": [
+        [
+          440,
+          1717
+        ],
+        [
+          939,
+          1723
+        ],
+        [
+          938,
+          1768
+        ],
+        [
+          440,
+          1762
+        ]
+      ],
+      "score": 0.957410991191864,
+      "raw_text": "108 000 тенге. Сколько",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "66",
+      "text": "заплатили",
+      "bbox": [
+        210,
+        1722,
+        444,
+        1766
+      ],
+      "poly": [
+        [
+          210,
+          1727
+        ],
+        [
+          443,
+          1722
+        ],
+        [
+          444,
+          1761
+        ],
+        [
+          210,
+          1766
+        ]
+      ],
+      "score": 0.9768965244293213,
+      "raw_text": "заплатили",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "65",
+      "text": "ты",
+      "bbox": [
+        153,
+        1728,
+        226,
+        1761
+      ],
+      "poly": [
+        [
+          153,
+          1728
+        ],
+        [
+          226,
+          1728
+        ],
+        [
+          226,
+          1761
+        ],
+        [
+          153,
+          1761
+        ]
+      ],
+      "score": 0.6559872627258301,
+      "raw_text": "ТЫ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "67",
+      "text": "нужно",
+      "bbox": [
+        922,
+        1728,
+        1075,
+        1763
+      ],
+      "poly": [
+        [
+          922,
+          1728
+        ],
+        [
+          1075,
+          1728
+        ],
+        [
+          1075,
+          1763
+        ],
+        [
+          922,
+          1763
+        ]
+      ],
+      "score": 0.8210659027099609,
+      "raw_text": "нужно",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "68",
+      "text": "заплатить",
+      "bbox": [
+        1067,
+        1726,
+        1285,
+        1763
+      ],
+      "poly": [
+        [
+          1067,
+          1728
+        ],
+        [
+          1285,
+          1726
+        ],
+        [
+          1285,
+          1761
+        ],
+        [
+          1067,
+          1763
+        ]
+      ],
+      "score": 0.9911940693855286,
+      "raw_text": "заплатить",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "69",
+      "text": "за 11",
+      "bbox": [
+        147,
+        1769,
+        267,
+        1816
+      ],
+      "poly": [
+        [
+          147,
+          1772
+        ],
+        [
+          265,
+          1769
+        ],
+        [
+          267,
+          1813
+        ],
+        [
+          149,
+          1816
+        ]
+      ],
+      "score": 0.8819993138313293,
+      "raw_text": "3a 11",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "70",
+      "text": "билетов в плацкартный вагон для другой группы,",
+      "bbox": [
+        257,
+        1769,
+        1286,
+        1819
+      ],
+      "poly": [
+        [
+          257,
+          1769
+        ],
+        [
+          1286,
+          1773
+        ],
+        [
+          1286,
+          1819
+        ],
+        [
+          257,
+          1816
+        ]
+      ],
+      "score": 0.9561900496482849,
+      "raw_text": "билетов в плацкартный вагон для другой группы,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "71",
+      "text": "",
+      "bbox": [
+        1291,
+        1775,
+        1391,
+        1852
+      ],
+      "poly": [
+        [
+          1295,
+          1775
+        ],
+        [
+          1391,
+          1780
+        ],
+        [
+          1387,
+          1852
+        ],
+        [
+          1291,
+          1847
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "73",
+      "text": "один",
+      "bbox": [
+        257,
+        1822,
+        370,
+        1866
+      ],
+      "poly": [
+        [
+          257,
+          1825
+        ],
+        [
+          369,
+          1822
+        ],
+        [
+          370,
+          1863
+        ],
+        [
+          258,
+          1866
+        ]
+      ],
+      "score": 0.9841253161430359,
+      "raw_text": "один",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "74",
+      "text": "билет",
+      "bbox": [
+        374,
+        1823,
+        515,
+        1863
+      ],
+      "poly": [
+        [
+          375,
+          1823
+        ],
+        [
+          515,
+          1826
+        ],
+        [
+          514,
+          1863
+        ],
+        [
+          374,
+          1860
+        ]
+      ],
+      "score": 0.9564958810806274,
+      "raw_text": "билет",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "76",
+      "text": "000",
+      "bbox": [
+        1072,
+        1819,
+        1166,
+        1864
+      ],
+      "poly": [
+        [
+          1074,
+          1819
+        ],
+        [
+          1166,
+          1822
+        ],
+        [
+          1164,
+          1864
+        ],
+        [
+          1072,
+          1861
+        ]
+      ],
+      "score": 0.9988225102424622,
+      "raw_text": "000",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "72",
+      "text": "если",
+      "bbox": [
+        152,
+        1827,
+        257,
+        1865
+      ],
+      "poly": [
+        [
+          152,
+          1827
+        ],
+        [
+          257,
+          1827
+        ],
+        [
+          257,
+          1865
+        ],
+        [
+          152,
+          1865
+        ]
+      ],
+      "score": 0.8784277439117432,
+      "raw_text": "если",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "75",
+      "text": "в плацкартный вагон на 3",
+      "bbox": [
+        503,
+        1825,
+        973,
+        1866
+      ],
+      "poly": [
+        [
+          503,
+          1827
+        ],
+        [
+          972,
+          1825
+        ],
+        [
+          973,
+          1863
+        ],
+        [
+          503,
+          1866
+        ]
+      ],
+      "score": 0.9654542207717896,
+      "raw_text": "в плацкартный вагон",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "77",
+      "text": "тенге",
+      "bbox": [
+        1165,
+        1825,
+        1288,
+        1866
+      ],
+      "poly": [
+        [
+          1165,
+          1825
+        ],
+        [
+          1288,
+          1825
+        ],
+        [
+          1288,
+          1866
+        ],
+        [
+          1165,
+          1866
+        ]
+      ],
+      "score": 0.8389710187911987,
+      "raw_text": "тенге",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "78",
+      "text": "",
+      "bbox": [
+        1298,
+        1860,
+        1326,
+        1885
+      ],
+      "poly": [
+        [
+          1298,
+          1860
+        ],
+        [
+          1326,
+          1860
+        ],
+        [
+          1326,
+          1885
+        ],
+        [
+          1298,
+          1885
+        ]
+      ],
+      "score": 0.1977328062057495,
+      "raw_text": "O",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "79",
+      "text": "чем билет в купейный?",
+      "bbox": [
+        333,
+        1870,
+        821,
+        1917
+      ],
+      "poly": [
+        [
+          333,
+          1874
+        ],
+        [
+          821,
+          1870
+        ],
+        [
+          821,
+          1914
+        ],
+        [
+          333,
+          1917
+        ]
+      ],
+      "score": 0.9752358198165894,
+      "raw_text": "чем билет в купейный?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "80",
+      "text": "",
+      "bbox": [
+        1340,
+        1868,
+        1365,
+        1887
+      ],
+      "poly": [
+        [
+          1340,
+          1868
+        ],
+        [
+          1365,
+          1868
+        ],
+        [
+          1365,
+          1887
+        ],
+        [
+          1340,
+          1887
+        ]
+      ],
+      "score": 0.38446488976478577,
+      "raw_text": "0",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "81",
+      "text": "дешевле,",
+      "bbox": [
+        152,
+        1878,
+        353,
+        1916
+      ],
+      "poly": [
+        [
+          152,
+          1880
+        ],
+        [
+          353,
+          1878
+        ],
+        [
+          353,
+          1915
+        ],
+        [
+          152,
+          1916
+        ]
+      ],
+      "score": 0.9689143896102905,
+      "raw_text": "дешевле,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "83",
+      "text": "",
+      "bbox": [
+        842,
+        1918,
+        874,
+        1951
+      ],
+      "poly": [
+        [
+          842,
+          1918
+        ],
+        [
+          874,
+          1918
+        ],
+        [
+          874,
+          1951
+        ],
+        [
+          842,
+          1951
+        ]
+      ],
+      "score": 0.5517660975456238,
+      "raw_text": "R",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "82",
+      "text": "",
+      "bbox": [
+        809,
+        1922,
+        849,
+        1979
+      ],
+      "poly": [
+        [
+          809,
+          1922
+        ],
+        [
+          849,
+          1922
+        ],
+        [
+          849,
+          1979
+        ],
+        [
+          809,
+          1979
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "84",
+      "text": "5",
+      "bbox": [
+        1355,
+        1960,
+        1382,
+        1999
+      ],
+      "poly": [
+        [
+          1355,
+          1960
+        ],
+        [
+          1382,
+          1960
+        ],
+        [
+          1382,
+          1999
+        ],
+        [
+          1355,
+          1999
+        ]
+      ],
+      "score": 0.9995891451835632,
+      "raw_text": "5",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "7 м 48 см − 1 м 69 см\n  748 см\n− 169 см\n────────\n  579 см = 5 м 79 см\n2 ч 40 мин + 55 мин\n  160 мин\n+  55 мин\n────────\n  215 мин = 3 ч 35 мин",
+      "bbox": [
+        553,
+        384,
+        1321,
+        561
+      ],
+      "source_line_ids": [
+        "5",
+        "7",
+        "8",
+        "10",
+        "11",
+        "12",
+        "14",
+        "15"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          553,
+          384
+        ],
+        [
+          1321,
+          384
+        ],
+        [
+          1321,
+          561
+        ],
+        [
+          553,
+          561
+        ]
+      ]
+    },
+    {
+      "id": "math_2",
+      "text": "  45 мин\n+ 23 мин\n────────\n  68 мин = 1 ч 8 мин",
+      "bbox": [
+        194,
+        601,
+        570,
+        731
+      ],
+      "source_line_ids": [
+        "17",
+        "19",
+        "20",
+        "24"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          194,
+          601
+        ],
+        [
+          570,
+          601
+        ],
+        [
+          570,
+          731
+        ],
+        [
+          194,
+          731
+        ]
+      ]
+    },
+    {
+      "id": "math_3",
+      "text": "60\n  1 час 16 мин\n−       45 мин\n────────────\n        □ мин\n  76 мин\n− 45 мин\n────────\n  31 мин",
+      "bbox": [
+        747,
+        790,
+        1263,
+        957
+      ],
+      "source_line_ids": [
+        "28",
+        "29",
+        "30",
+        "33",
+        "34",
+        "36",
+        "37"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          747,
+          790
+        ],
+        [
+          1263,
+          790
+        ],
+        [
+          1263,
+          957
+        ],
+        [
+          747,
+          957
+        ]
+      ]
+    },
+    {
+      "id": "add_1",
+      "text": "3",
+      "bbox": [
+        182,
+        248,
+        220,
+        301
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          182,
+          248
+        ],
+        [
+          220,
+          248
+        ],
+        [
+          220,
+          301
+        ],
+        [
+          182,
+          301
+        ]
+      ]
+    },
+    {
+      "id": "add_2",
+      "text": "4",
+      "bbox": [
+        181,
+        1182,
+        220,
+        1233
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          181,
+          1182
+        ],
+        [
+          220,
+          1182
+        ],
+        [
+          220,
+          1233
+        ],
+        [
+          181,
+          1233
+        ]
+      ]
+    },
+    {
+      "id": "add_3",
+      "text": "ПОДЕЛИСЬ\nПРЕДЛОЖИ\nПРИДУМАЙ",
+      "bbox": [
+        1297,
+        1794,
+        1380,
+        1839
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          1297,
+          1794
+        ],
+        [
+          1380,
+          1794
+        ],
+        [
+          1380,
+          1839
+        ],
+        [
+          1297,
+          1839
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        553,
+        384,
+        1321,
+        561
+      ],
+      "transcription": "7 м 48 см − 1 м 69 см\n  748 см\n− 169 см\n────────\n  579 см = 5 м 79 см\n2 ч 40 мин + 55 мин\n  160 мин\n+  55 мин\n────────\n  215 мин = 3 ч 35 мин",
+      "reason": "Source regional content checked; literal transcription only, original localized artwork remains authoritative."
+    },
+    {
+      "bbox": [
+        194,
+        601,
+        570,
+        731
+      ],
+      "transcription": "  45 мин\n+ 23 мин\n────────\n  68 мин = 1 ч 8 мин",
+      "reason": "Source regional content checked; literal transcription only, original localized artwork remains authoritative."
+    },
+    {
+      "bbox": [
+        747,
+        790,
+        1263,
+        957
+      ],
+      "transcription": "60\n  1 час 16 мин\n−       45 мин\n────────────\n        □ мин\n  76 мин\n− 45 мин\n────────\n  31 мин",
+      "reason": "Source regional content checked; literal transcription only, original localized artwork remains authoritative."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "root Agent; source page overviews and source-crop comparison",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "77a33d6f7d1fba4fc86956cd331bd2a3ff347db03e06aaa3a600bde73f6c6a71"
+  }
+}

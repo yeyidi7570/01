@@ -1,0 +1,70 @@
+{
+  "choices": {
+    "L011:41": "a",
+    "L013:149": "a",
+    "L016:101": "a",
+    "L016:102": "a",
+    "L036:25": "a",
+    "L036:64": "a",
+    "L037:75": "a",
+    "L038:31": "a",
+    "L045:59": "a",
+    "L045:60": "a",
+    "L050:43": "a",
+    "L050:55": "a",
+    "L054:6": "a",
+    "L066:35": "a",
+    "L066:37": "a",
+    "L066:46": "a",
+    "L066:49": "a",
+    "L066:72": "a",
+    "L066:78": "a",
+    "L066:79": "a",
+    "L066:81": "a",
+    "L067:36": "a",
+    "L067:59": "a",
+    "L032:86": "a",
+    "L022:18": "a",
+    "L029:129": "a",
+    "L074:22": "a",
+    "L086:30": "a",
+    "L139:126": "b",
+    "L154:8": "b"
+  },
+  "custom": {
+    "L070:9": "",
+    "L070:22": "",
+    "L092:47": "Х",
+    "L127:74": ""
+  },
+  "reasons": {
+    "L011:41": "Source prints Балкаш with к, not қ.",
+    "L013:149": "Source prints Балкаш with к, not қ.",
+    "L045:59": "Two printed dots: division colon, not multiplication dot.",
+    "L045:60": "Two printed dots: division colon, not multiplication dot.",
+    "L054:6": "Retain unpunctuated source proposal; tiny decorative punctuation remains uncertain."
+  },
+  "reviewed_text_sheet_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "human_confirmation_status": "not_recorded",
+  "reviewed_extra_text_sheet_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}
