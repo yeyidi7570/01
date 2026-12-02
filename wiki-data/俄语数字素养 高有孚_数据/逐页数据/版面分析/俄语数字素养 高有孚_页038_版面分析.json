@@ -1,0 +1,109 @@
+{
+  "page": 38,
+  "res": {
+    "boxes": [
+      {
+        "cls_id": 13,
+        "label": "header",
+        "score": 0.5178806781768799,
+        "coordinate": [
+          301.2665710449219,
+          61.32192611694336,
+          523.8035888671875,
+          117.01471710205078
+        ]
+      },
+      {
+        "cls_id": 4,
+        "label": "abstract",
+        "score": 0.589357316493988,
+        "coordinate": [
+          213.3417510986328,
+          419.5227355957031,
+          1563.4744873046875,
+          1895.8021240234375
+        ]
+      },
+      {
+        "cls_id": 0,
+        "label": "paragraph_title",
+        "score": 0.6429087519645691,
+        "coordinate": [
+          235.19522094726562,
+          506.7895202636719,
+          463.1896667480469,
+          554.9383544921875
+        ]
+      },
+      {
+        "cls_id": 2,
+        "label": "text",
+        "score": 0.6794261336326599,
+        "coordinate": [
+          215.93649291992188,
+          590.458251953125,
+          1558.8525390625,
+          884.0967407226562
+        ]
+      },
+      {
+        "cls_id": 2,
+        "label": "text",
+        "score": 0.6550710201263428,
+        "coordinate": [
+          211.7100830078125,
+          897.1253662109375,
+          1561.9603271484375,
+          1040.12890625
+        ]
+      },
+      {
+        "cls_id": 2,
+        "label": "text",
+        "score": 0.6279469132423401,
+        "coordinate": [
+          214.97999572753906,
+          1053.89111328125,
+          1560.3599853515625,
+          1299.7548828125
+        ]
+      },
+      {
+        "cls_id": 2,
+        "label": "text",
+        "score": 0.66124427318573,
+        "coordinate": [
+          212.65748596191406,
+          1314.5845947265625,
+          1559.6163330078125,
+          1876.098388671875
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "method": "overlapping inference windows, mapped to original pixels",
+    "core_height": 1900,
+    "overlap_margin": 200,
+    "detection_side_limit": 1800,
+    "model": "PP-DocLayout-S",
+    "windows": [
+      {
+        "index": 0,
+        "image": "038-00.png",
+        "top": 0,
+        "bottom": 1970,
+        "start": 0,
+        "stop": 1970,
+        "attempts": [
+          {
+            "attempt": 0,
+            "seconds": 0.137,
+            "status": "ok"
+          }
+        ],
+        "window_result_sha256": "c6aa0674aee74d3c3f92bf46f1ddd3dd6cec932ac188ee7afbcc55fec8a1af90"
+      }
+    ]
+  }
+}

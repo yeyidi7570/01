@@ -1,0 +1,65 @@
+{
+  "page": 3,
+  "res": {
+    "boxes": [
+      {
+        "cls_id": 13,
+        "label": "header",
+        "score": 0.5516531467437744,
+        "coordinate": [
+          303.1650390625,
+          62.60801696777344,
+          809.037109375,
+          110.4964599609375
+        ]
+      },
+      {
+        "cls_id": 1,
+        "label": "image",
+        "score": 0.5712227821350098,
+        "coordinate": [
+          999.379638671875,
+          1240.928466796875,
+          1115.3258056640625,
+          1358.1728515625
+        ]
+      },
+      {
+        "cls_id": 2,
+        "label": "text",
+        "score": 0.5342940092086792,
+        "coordinate": [
+          302.6528625488281,
+          1287.024658203125,
+          646.3806762695312,
+          1317.4312744140625
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "method": "overlapping inference windows, mapped to original pixels",
+    "core_height": 1900,
+    "overlap_margin": 200,
+    "detection_side_limit": 1800,
+    "model": "PP-DocLayout-S",
+    "windows": [
+      {
+        "index": 0,
+        "image": "003-00.png",
+        "top": 0,
+        "bottom": 1444,
+        "start": 0,
+        "stop": 1444,
+        "attempts": [
+          {
+            "attempt": 0,
+            "seconds": 0.088,
+            "status": "ok"
+          }
+        ],
+        "window_result_sha256": "14636d8d79ecec90253d8c894680b55132d15cb1e95aec98c0720ab5941784a8"
+      }
+    ]
+  }
+}

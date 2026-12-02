@@ -1,0 +1,43 @@
+{
+  "page": 5,
+  "res": {
+    "boxes": [
+      {
+        "cls_id": 1,
+        "label": "image",
+        "score": 0.6405699849128723,
+        "coordinate": [
+          377.3207702636719,
+          482.8428955078125,
+          1489.056640625,
+          1091.5047607421875
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "method": "overlapping inference windows, mapped to original pixels",
+    "core_height": 1900,
+    "overlap_margin": 200,
+    "detection_side_limit": 1800,
+    "model": "PP-DocLayout-S",
+    "windows": [
+      {
+        "index": 0,
+        "image": "005-00.png",
+        "top": 0,
+        "bottom": 1192,
+        "start": 0,
+        "stop": 1192,
+        "attempts": [
+          {
+            "attempt": 0,
+            "seconds": 0.061,
+            "status": "ok"
+          }
+        ],
+        "window_result_sha256": "245cc4978166fb68704f7e1e2dd7a624f4369bbd6d298315d268e0d9a56efa4b"
+      }
+    ]
+  }
+}
