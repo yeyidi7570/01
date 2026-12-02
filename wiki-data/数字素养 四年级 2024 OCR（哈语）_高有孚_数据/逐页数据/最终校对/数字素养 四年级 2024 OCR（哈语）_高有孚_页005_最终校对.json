@@ -1,0 +1,283 @@
+{
+  "page": 5,
+  "pdf_page_number": 5,
+  "width": 1800,
+  "height": 1294,
+  "lines": [
+    {
+      "id": "0",
+      "text": "СЕРГІТУ ЖАТТЫҒУЛАРЫ",
+      "bbox": [
+        300.0,
+        66.0,
+        853.0,
+        114.0
+      ],
+      "poly": [
+        [
+          300.0,
+          66.0
+        ],
+        [
+          853.0,
+          66.0
+        ],
+        [
+          853.0,
+          114.0
+        ],
+        [
+          300.0,
+          114.0
+        ]
+      ],
+      "score": 0.964832603931427,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 0,
+        "offset_y": 0
+      },
+      "raw_text": "СЕРГИТУ ЖАТТЫФУЛАРЫ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "",
+      "bbox": [
+        72.0,
+        479.0,
+        145.0,
+        528.0
+      ],
+      "poly": [
+        [
+          72.0,
+          479.0
+        ],
+        [
+          145.0,
+          479.0
+        ],
+        [
+          145.0,
+          528.0
+        ],
+        [
+          72.0,
+          528.0
+        ]
+      ],
+      "score": 0.3707208037376404,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 1,
+        "offset_y": 0
+      },
+      "raw_text": ">I",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "СЕРГІТУ",
+      "bbox": [
+        692.0,
+        736.0,
+        1164.0,
+        836.0
+      ],
+      "poly": [
+        [
+          692.0,
+          738.0
+        ],
+        [
+          1164.0,
+          736.0
+        ],
+        [
+          1164.0,
+          834.0
+        ],
+        [
+          692.0,
+          836.0
+        ]
+      ],
+      "score": 0.5015221238136292,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 2,
+        "offset_y": 0
+      },
+      "raw_text": "CEPГIТY",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "ЖАТТЫҒУЛАРЫ",
+      "bbox": [
+        454.0,
+        850.0,
+        1348.0,
+        953.0
+      ],
+      "poly": [
+        [
+          454.0,
+          850.0
+        ],
+        [
+          1348.0,
+          850.0
+        ],
+        [
+          1348.0,
+          953.0
+        ],
+        [
+          454.0,
+          953.0
+        ]
+      ],
+      "score": 0.9410569667816162,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 3,
+        "offset_y": 0
+      },
+      "raw_text": "ЖАТТЫФУЛАРЫ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        1523.0,
+        1153.0,
+        1576.0,
+        1183.0
+      ],
+      "poly": [
+        [
+          1525.0,
+          1153.0
+        ],
+        [
+          1576.0,
+          1156.0
+        ],
+        [
+          1575.0,
+          1183.0
+        ],
+        [
+          1523.0,
+          1180.0
+        ]
+      ],
+      "score": 0.5786344408988953,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 4,
+        "offset_y": 0
+      },
+      "raw_text": "г 7",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "00:00/01:55",
+      "bbox": [
+        1335.0,
+        1165.0,
+        1492.0,
+        1196.0
+      ],
+      "poly": [
+        [
+          1335.0,
+          1165.0
+        ],
+        [
+          1492.0,
+          1165.0
+        ],
+        [
+          1492.0,
+          1196.0
+        ],
+        [
+          1335.0,
+          1196.0
+        ]
+      ],
+      "score": 0.9998430609703064,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 5,
+        "offset_y": 0
+      },
+      "raw_text": "00:00/01:55",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        1522.0,
+        1177.0,
+        1576.0,
+        1206.0
+      ],
+      "poly": [
+        [
+          1524.0,
+          1177.0
+        ],
+        [
+          1576.0,
+          1180.0
+        ],
+        [
+          1575.0,
+          1206.0
+        ],
+        [
+          1522.0,
+          1204.0
+        ]
+      ],
+      "score": 0.5982720255851746,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 6,
+        "offset_y": 0
+      },
+      "raw_text": "LJ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2",
+    "tiled": true,
+    "tile_height": 1800,
+    "tile_overlap": 240,
+    "overlap_rule": "Each text center belongs to one core interval; original model objects retained per tile"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex root: direct source-page overviews and source difference crops",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "8f847380de47d487f9e6671edf04c32dde1af9ae7971ba9c8918bb5a2cda9e77"
+  }
+}

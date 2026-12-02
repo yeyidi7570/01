@@ -1,0 +1,30 @@
+{
+  "res": {
+    "input_path": "/workspace/digital_literacy_work/tiles/008_03.png",
+    "page_index": null,
+    "boxes": [
+      {
+        "cls_id": 1,
+        "label": "image",
+        "score": 0.5810520052909851,
+        "coordinate": [
+          243.9990997314453,
+          0,
+          764.3997802734375,
+          218.2732391357422
+        ]
+      },
+      {
+        "cls_id": 1,
+        "label": "image",
+        "score": 0.5358029007911682,
+        "coordinate": [
+          1000.1790161132812,
+          349.3326110839844,
+          1578.2786865234375,
+          1459.3702392578125
+        ]
+      }
+    ]
+  }
+}

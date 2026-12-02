@@ -1,0 +1,49 @@
+{
+  "res": {
+    "input_path": "/workspace/digital_literacy_work/original/001.png",
+    "page_index": 0,
+    "boxes": [
+      {
+        "cls_id": 2,
+        "label": "text",
+        "score": 0.5322511792182922,
+        "coordinate": [
+          197.3384552001953,
+          976.8220825195312,
+          580.9318237304688,
+          1003.8192749023438
+        ],
+        "tile_source": 0
+      },
+      {
+        "cls_id": 11,
+        "label": "doc_title",
+        "score": 0.6331579685211182,
+        "coordinate": [
+          655.9476318359375,
+          212.60975646972656,
+          1140.8294677734375,
+          326.53564453125
+        ],
+        "tile_source": 0
+      },
+      {
+        "cls_id": 0,
+        "label": "paragraph_title",
+        "score": 0.533638596534729,
+        "coordinate": [
+          198.9534149169922,
+          1706.2703857421875,
+          362.5066223144531,
+          1736.89599609375
+        ],
+        "tile_source": 1
+      }
+    ]
+  },
+  "provenance": {
+    "model": "PP-DocLayout-S",
+    "tiled": true,
+    "boxes_are_unmerged_candidates": true
+  }
+}

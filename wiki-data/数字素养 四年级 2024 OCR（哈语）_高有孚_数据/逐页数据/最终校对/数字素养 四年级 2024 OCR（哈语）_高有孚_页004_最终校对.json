@@ -1,0 +1,967 @@
+{
+  "page": 4,
+  "pdf_page_number": 4,
+  "width": 1800,
+  "height": 1292,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Шартты белгілер",
+      "bbox": [
+        294.0,
+        55.0,
+        686.0,
+        127.0
+      ],
+      "poly": [
+        [
+          295.0,
+          55.0
+        ],
+        [
+          686.0,
+          58.0
+        ],
+        [
+          686.0,
+          127.0
+        ],
+        [
+          294.0,
+          125.0
+        ]
+      ],
+      "score": 0.996951699256897,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 0,
+        "offset_y": 0
+      },
+      "raw_text": "Шартты белгілер",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "",
+      "bbox": [
+        125.0,
+        81.0,
+        160.0,
+        104.0
+      ],
+      "poly": [
+        [
+          125.0,
+          81.0
+        ],
+        [
+          160.0,
+          81.0
+        ],
+        [
+          160.0,
+          104.0
+        ],
+        [
+          125.0,
+          104.0
+        ]
+      ],
+      "score": 0.3451809883117676,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 1,
+        "offset_y": 0
+      },
+      "raw_text": "–",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "– топтық",
+      "bbox": [
+        1124.0,
+        483.0,
+        1303.0,
+        522.0
+      ],
+      "poly": [
+        [
+          1124.0,
+          483.0
+        ],
+        [
+          1303.0,
+          487.0
+        ],
+        [
+          1302.0,
+          522.0
+        ],
+        [
+          1124.0,
+          519.0
+        ]
+      ],
+      "score": 0.9420862197875977,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 2,
+        "offset_y": 0
+      },
+      "raw_text": "— топтық ",
+      "review_decision": "Root source comparison: retain literal text and its own word-level geometry; use recorded crop override when required."
+    },
+    {
+      "id": "3",
+      "text": "жұмыс",
+      "bbox": [
+        1288.0,
+        484.0,
+        1429.0,
+        523.0
+      ],
+      "poly": [
+        [
+          1288.0,
+          484.0
+        ],
+        [
+          1429.0,
+          484.0
+        ],
+        [
+          1429.0,
+          523.0
+        ],
+        [
+          1288.0,
+          523.0
+        ]
+      ],
+      "score": 0.9525131583213806,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 3,
+        "offset_y": 0
+      },
+      "raw_text": ", жұмыс",
+      "review_decision": "Root source comparison: retain literal text and its own word-level geometry; use recorded crop override when required."
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        1009.0,
+        495.0,
+        1019.0,
+        501.0
+      ],
+      "poly": [
+        [
+          1009.0,
+          495.0
+        ],
+        [
+          1019.0,
+          495.0
+        ],
+        [
+          1019.0,
+          501.0
+        ],
+        [
+          1009.0,
+          501.0
+        ]
+      ],
+      "score": 0.6643389463424683,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 5,
+        "offset_y": 0
+      },
+      "raw_text": "г",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "– оқу мақсаты",
+      "bbox": [
+        396.0,
+        501.0,
+        659.0,
+        541.0
+      ],
+      "poly": [
+        [
+          396.0,
+          502.0
+        ],
+        [
+          659.0,
+          501.0
+        ],
+        [
+          659.0,
+          540.0
+        ],
+        [
+          396.0,
+          541.0
+        ]
+      ],
+      "score": 0.9237329959869385,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 4,
+        "offset_y": 0
+      },
+      "raw_text": "– оқу мақсаты",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        971.0,
+        596.0,
+        1091.0,
+        694.0
+      ],
+      "poly": [
+        [
+          971.0,
+          596.0
+        ],
+        [
+          1091.0,
+          596.0
+        ],
+        [
+          1091.0,
+          694.0
+        ],
+        [
+          971.0,
+          694.0
+        ]
+      ],
+      "score": 0.0,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 6,
+        "offset_y": 0
+      },
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "– жұптық жұмыс",
+      "bbox": [
+        1128.0,
+        617.0,
+        1440.0,
+        660.0
+      ],
+      "poly": [
+        [
+          1128.0,
+          619.0
+        ],
+        [
+          1440.0,
+          617.0
+        ],
+        [
+          1440.0,
+          658.0
+        ],
+        [
+          1128.0,
+          660.0
+        ]
+      ],
+      "score": 0.9526481628417969,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 7,
+        "offset_y": 0
+      },
+      "raw_text": "– жұптық жұмыс",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "8",
+      "text": "– сұрақтар",
+      "bbox": [
+        421.0,
+        636.0,
+        596.0,
+        674.0
+      ],
+      "poly": [
+        [
+          421.0,
+          636.0
+        ],
+        [
+          596.0,
+          636.0
+        ],
+        [
+          596.0,
+          674.0
+        ],
+        [
+          421.0,
+          674.0
+        ]
+      ],
+      "score": 0.9989514946937561,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 8,
+        "offset_y": 0
+      },
+      "raw_text": "сұрақтар",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "9",
+      "text": " мен",
+      "bbox": [
+        578.0,
+        636.0,
+        667.0,
+        672.0
+      ],
+      "poly": [
+        [
+          578.0,
+          638.0
+        ],
+        [
+          666.0,
+          636.0
+        ],
+        [
+          667.0,
+          669.0
+        ],
+        [
+          579.0,
+          672.0
+        ]
+      ],
+      "score": 0.8795157670974731,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 9,
+        "offset_y": 0
+      },
+      "raw_text": " мен",
+      "review_decision": "Root source comparison: retain literal text and its own word-level geometry; use recorded crop override when required."
+    },
+    {
+      "id": "10",
+      "text": "тапсырмалар",
+      "bbox": [
+        428.0,
+        678.0,
+        671.0,
+        719.0
+      ],
+      "poly": [
+        [
+          428.0,
+          678.0
+        ],
+        [
+          671.0,
+          681.0
+        ],
+        [
+          671.0,
+          719.0
+        ],
+        [
+          428.0,
+          715.0
+        ]
+      ],
+      "score": 0.9986118078231812,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 10,
+        "offset_y": 0
+      },
+      "raw_text": "тапсырмалар",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        288.0,
+        730.0,
+        334.0,
+        770.0
+      ],
+      "poly": [
+        [
+          288.0,
+          740.0
+        ],
+        [
+          327.0,
+          730.0
+        ],
+        [
+          334.0,
+          760.0
+        ],
+        [
+          296.0,
+          770.0
+        ]
+      ],
+      "score": 0.6365110278129578,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 11,
+        "offset_y": 0
+      },
+      "raw_text": "-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "12",
+      "text": "практикалық жұмыс",
+      "bbox": [
+        1151.0,
+        752.0,
+        1531.0,
+        793.0
+      ],
+      "poly": [
+        [
+          1151.0,
+          752.0
+        ],
+        [
+          1531.0,
+          752.0
+        ],
+        [
+          1531.0,
+          793.0
+        ],
+        [
+          1151.0,
+          793.0
+        ]
+      ],
+      "score": 0.9992964267730713,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 12,
+        "offset_y": 0
+      },
+      "raw_text": "практикалық жұмыс",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "13",
+      "text": "– жаңа",
+      "bbox": [
+        420.0,
+        765.0,
+        534.0,
+        809.0
+      ],
+      "poly": [
+        [
+          420.0,
+          765.0
+        ],
+        [
+          534.0,
+          765.0
+        ],
+        [
+          534.0,
+          809.0
+        ],
+        [
+          420.0,
+          809.0
+        ]
+      ],
+      "score": 0.9702507257461548,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 13,
+        "offset_y": 0
+      },
+      "raw_text": "жаңа",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "14",
+      "text": "білім",
+      "bbox": [
+        516.0,
+        763.0,
+        624.0,
+        806.0
+      ],
+      "poly": [
+        [
+          516.0,
+          763.0
+        ],
+        [
+          624.0,
+          763.0
+        ],
+        [
+          624.0,
+          806.0
+        ],
+        [
+          516.0,
+          806.0
+        ]
+      ],
+      "score": 0.9333449602127075,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 14,
+        "offset_y": 0
+      },
+      "raw_text": "і білім",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "15",
+      "text": "–",
+      "bbox": [
+        1132.0,
+        762.0,
+        1152.0,
+        779.0
+      ],
+      "poly": [
+        [
+          1132.0,
+          762.0
+        ],
+        [
+          1152.0,
+          762.0
+        ],
+        [
+          1152.0,
+          779.0
+        ],
+        [
+          1132.0,
+          779.0
+        ]
+      ],
+      "score": 0.9044219851493835,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 16,
+        "offset_y": 0
+      },
+      "raw_text": "–",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        1021.0,
+        768.0,
+        1042.0,
+        776.0
+      ],
+      "poly": [
+        [
+          1021.0,
+          768.0
+        ],
+        [
+          1042.0,
+          768.0
+        ],
+        [
+          1042.0,
+          776.0
+        ],
+        [
+          1021.0,
+          776.0
+        ]
+      ],
+      "score": 0.0,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 15,
+        "offset_y": 0
+      },
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "17",
+      "text": "",
+      "bbox": [
+        1019.0,
+        793.0,
+        1039.0,
+        800.0
+      ],
+      "poly": [
+        [
+          1019.0,
+          793.0
+        ],
+        [
+          1039.0,
+          793.0
+        ],
+        [
+          1039.0,
+          800.0
+        ],
+        [
+          1019.0,
+          800.0
+        ]
+      ],
+      "score": 0.1535571813583374,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 18,
+        "offset_y": 0
+      },
+      "raw_text": "ш",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "18",
+      "text": "(қолдан)",
+      "bbox": [
+        1153.0,
+        789.0,
+        1315.0,
+        840.0
+      ],
+      "poly": [
+        [
+          1153.0,
+          789.0
+        ],
+        [
+          1315.0,
+          789.0
+        ],
+        [
+          1315.0,
+          840.0
+        ],
+        [
+          1153.0,
+          840.0
+        ]
+      ],
+      "score": 0.9908813238143921,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 19,
+        "offset_y": 0
+      },
+      "raw_text": "(қолдан)",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "19",
+      "text": "",
+      "bbox": [
+        996.0,
+        798.0,
+        1067.0,
+        828.0
+      ],
+      "poly": [
+        [
+          996.0,
+          798.0
+        ],
+        [
+          1067.0,
+          798.0
+        ],
+        [
+          1067.0,
+          828.0
+        ],
+        [
+          996.0,
+          828.0
+        ]
+      ],
+      "score": 0.0,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 17,
+        "offset_y": 0
+      },
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "20",
+      "text": "– интербелсенді",
+      "bbox": [
+        420.0,
+        898.0,
+        681.0,
+        943.0
+      ],
+      "poly": [
+        [
+          420.0,
+          898.0
+        ],
+        [
+          681.0,
+          898.0
+        ],
+        [
+          681.0,
+          943.0
+        ],
+        [
+          420.0,
+          943.0
+        ]
+      ],
+      "score": 0.9975993037223816,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 20,
+        "offset_y": 0
+      },
+      "raw_text": "интербелсенді",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "21",
+      "text": "– үй тапсырмасы",
+      "bbox": [
+        1124.0,
+        933.0,
+        1432.0,
+        971.0
+      ],
+      "poly": [
+        [
+          1124.0,
+          933.0
+        ],
+        [
+          1432.0,
+          933.0
+        ],
+        [
+          1432.0,
+          971.0
+        ],
+        [
+          1124.0,
+          971.0
+        ]
+      ],
+      "score": 0.9607822299003601,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 21,
+        "offset_y": 0
+      },
+      "raw_text": "– үй тапсырмасы",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "22",
+      "text": "тапсырма",
+      "bbox": [
+        428.0,
+        944.0,
+        614.0,
+        987.0
+      ],
+      "poly": [
+        [
+          428.0,
+          944.0
+        ],
+        [
+          614.0,
+          946.0
+        ],
+        [
+          613.0,
+          987.0
+        ],
+        [
+          428.0,
+          985.0
+        ]
+      ],
+      "score": 0.9898361563682556,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 22,
+        "offset_y": 0
+      },
+      "raw_text": "тапсырма",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "23",
+      "text": "– бейнематериал",
+      "bbox": [
+        424.0,
+        1033.0,
+        695.0,
+        1079.0
+      ],
+      "poly": [
+        [
+          424.0,
+          1033.0
+        ],
+        [
+          695.0,
+          1039.0
+        ],
+        [
+          695.0,
+          1079.0
+        ],
+        [
+          424.0,
+          1074.0
+        ]
+      ],
+      "score": 0.9959323406219482,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 23,
+        "offset_y": 0
+      },
+      "raw_text": "бейнематериал",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "24",
+      "text": "",
+      "bbox": [
+        1016.0,
+        1040.0,
+        1051.0,
+        1065.0
+      ],
+      "poly": [
+        [
+          1016.0,
+          1040.0
+        ],
+        [
+          1051.0,
+          1040.0
+        ],
+        [
+          1051.0,
+          1065.0
+        ],
+        [
+          1016.0,
+          1065.0
+        ]
+      ],
+      "score": 0.24147313833236694,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 24,
+        "offset_y": 0
+      },
+      "raw_text": "α",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "25",
+      "text": "– қызықты тапсырма",
+      "bbox": [
+        1124.0,
+        1068.0,
+        1519.0,
+        1105.0
+      ],
+      "poly": [
+        [
+          1124.0,
+          1068.0
+        ],
+        [
+          1519.0,
+          1068.0
+        ],
+        [
+          1519.0,
+          1105.0
+        ],
+        [
+          1124.0,
+          1105.0
+        ]
+      ],
+      "score": 0.9681307673454285,
+      "tile_source": {
+        "tile": 0,
+        "raw_index": 25,
+        "offset_y": 0
+      },
+      "raw_text": "– қызықты тапсырма",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2",
+    "tiled": true,
+    "tile_height": 1800,
+    "tile_overlap": 240,
+    "overlap_rule": "Each text center belongs to one core interval; original model objects retained per tile"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex root: direct source-page overviews and source difference crops",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "8f847380de47d487f9e6671edf04c32dde1af9ae7971ba9c8918bb5a2cda9e77"
+  }
+}
