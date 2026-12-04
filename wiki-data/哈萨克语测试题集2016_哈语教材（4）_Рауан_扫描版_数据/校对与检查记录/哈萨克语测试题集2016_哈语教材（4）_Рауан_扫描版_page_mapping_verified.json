@@ -1,0 +1,270 @@
+{
+  "basis": "主 agent 直接查看44页原图和两张放大页脚联系图核对。",
+  "mapping": [
+    {
+      "pdf_page_number": 1,
+      "printed_page_number": null,
+      "image": "original/001.png",
+      "role": "front_cover"
+    },
+    {
+      "pdf_page_number": 2,
+      "printed_page_number": null,
+      "image": "original/002.png",
+      "role": "blank"
+    },
+    {
+      "pdf_page_number": 3,
+      "printed_page_number": 1,
+      "image": "original/003.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 4,
+      "printed_page_number": 2,
+      "image": "original/004.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 5,
+      "printed_page_number": 3,
+      "image": "original/005.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 6,
+      "printed_page_number": 4,
+      "image": "original/006.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 7,
+      "printed_page_number": 5,
+      "image": "original/007.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 8,
+      "printed_page_number": 6,
+      "image": "original/008.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 9,
+      "printed_page_number": 7,
+      "image": "original/009.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 10,
+      "printed_page_number": 8,
+      "image": "original/010.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 11,
+      "printed_page_number": 9,
+      "image": "original/011.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 12,
+      "printed_page_number": 10,
+      "image": "original/012.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 13,
+      "printed_page_number": 11,
+      "image": "original/013.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 14,
+      "printed_page_number": 12,
+      "image": "original/014.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 15,
+      "printed_page_number": 13,
+      "image": "original/015.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 16,
+      "printed_page_number": 14,
+      "image": "original/016.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 17,
+      "printed_page_number": 15,
+      "image": "original/017.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 18,
+      "printed_page_number": 16,
+      "image": "original/018.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 19,
+      "printed_page_number": 17,
+      "image": "original/019.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 20,
+      "printed_page_number": 18,
+      "image": "original/020.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 21,
+      "printed_page_number": 19,
+      "image": "original/021.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 22,
+      "printed_page_number": 20,
+      "image": "original/022.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 23,
+      "printed_page_number": 21,
+      "image": "original/023.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 24,
+      "printed_page_number": 22,
+      "image": "original/024.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 25,
+      "printed_page_number": 23,
+      "image": "original/025.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 26,
+      "printed_page_number": 24,
+      "image": "original/026.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 27,
+      "printed_page_number": 25,
+      "image": "original/027.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 28,
+      "printed_page_number": 26,
+      "image": "original/028.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 29,
+      "printed_page_number": 27,
+      "image": "original/029.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 30,
+      "printed_page_number": 28,
+      "image": "original/030.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 31,
+      "printed_page_number": 29,
+      "image": "original/031.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 32,
+      "printed_page_number": 30,
+      "image": "original/032.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 33,
+      "printed_page_number": 31,
+      "image": "original/033.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 34,
+      "printed_page_number": 32,
+      "image": "original/034.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 35,
+      "printed_page_number": 33,
+      "image": "original/035.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 36,
+      "printed_page_number": 34,
+      "image": "original/036.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 37,
+      "printed_page_number": 35,
+      "image": "original/037.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 38,
+      "printed_page_number": 36,
+      "image": "original/038.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 39,
+      "printed_page_number": 37,
+      "image": "original/039.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 40,
+      "printed_page_number": 38,
+      "image": "original/040.png",
+      "role": "test_questions"
+    },
+    {
+      "pdf_page_number": 41,
+      "printed_page_number": 39,
+      "image": "original/041.png",
+      "role": "printed_answer_key_and_contents"
+    },
+    {
+      "pdf_page_number": 42,
+      "printed_page_number": 40,
+      "image": "original/042.png",
+      "role": "printed_answer_key_and_contents"
+    },
+    {
+      "pdf_page_number": 43,
+      "printed_page_number": null,
+      "image": "original/043.png",
+      "role": "blank"
+    },
+    {
+      "pdf_page_number": 44,
+      "printed_page_number": null,
+      "image": "original/044.png",
+      "role": "back_cover"
+    }
+  ],
+  "missing_or_out_of_order_printed_pages_observed": false
+}

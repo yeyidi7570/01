@@ -1,0 +1,45 @@
+{
+  "page": 43,
+  "pdf_page_number": 43,
+  "width": 1117,
+  "height": 1452,
+  "lines": [
+    {
+      "id": "0",
+      "text": "i",
+      "bbox": [
+        11,
+        1118,
+        20,
+        1130
+      ],
+      "poly": [
+        [
+          11,
+          1118
+        ],
+        [
+          20,
+          1118
+        ],
+        [
+          20,
+          1130
+        ],
+        [
+          11,
+          1130
+        ]
+      ],
+      "score": 0.646122932434082
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  }
+}

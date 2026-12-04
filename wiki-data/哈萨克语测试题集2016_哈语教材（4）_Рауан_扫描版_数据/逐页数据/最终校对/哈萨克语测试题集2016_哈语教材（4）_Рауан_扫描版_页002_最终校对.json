@@ -1,0 +1,26 @@
+{
+  "page": 2,
+  "pdf_page_number": 2,
+  "width": 1117,
+  "height": 1452,
+  "lines": [],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex root agent",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "898aef57dbbccf95f1b9596f2888959c176a46c6e4cb1d6a581acaaf617d6387"
+  }
+}
