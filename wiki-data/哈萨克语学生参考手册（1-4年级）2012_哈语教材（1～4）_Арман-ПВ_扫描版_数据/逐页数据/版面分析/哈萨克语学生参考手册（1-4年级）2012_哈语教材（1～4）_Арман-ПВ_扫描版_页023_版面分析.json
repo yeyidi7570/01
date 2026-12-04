@@ -1,0 +1,30 @@
+{
+  "res": {
+    "input_path": "/workspace/kazakh_reference2012_work/original/023.png",
+    "page_index": null,
+    "boxes": [
+      {
+        "cls_id": 0,
+        "label": "paragraph_title",
+        "score": 0.5085879564285278,
+        "coordinate": [
+          299.69427490234375,
+          555.2021484375,
+          762.410888671875,
+          581.3839111328125
+        ]
+      },
+      {
+        "cls_id": 2,
+        "label": "text",
+        "score": 0.5298407077789307,
+        "coordinate": [
+          409.2842102050781,
+          1314.3507080078125,
+          637.1839599609375,
+          1409.1806640625
+        ]
+      }
+    ]
+  }
+}

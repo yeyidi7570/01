@@ -1,0 +1,306 @@
+{
+  "page": 73,
+  "pdf_page_number": 73,
+  "width": 1151,
+  "height": 1628,
+  "lines": [
+    {
+      "id": "0",
+      "text": "73",
+      "bbox": [
+        1010,
+        48,
+        1050,
+        82
+      ],
+      "poly": [
+        [
+          1010,
+          48
+        ],
+        [
+          1050,
+          48
+        ],
+        [
+          1050,
+          82
+        ],
+        [
+          1010,
+          82
+        ]
+      ],
+      "score": 0.9992170929908752,
+      "raw_text": "73",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "",
+      "bbox": [
+        857,
+        526,
+        957,
+        533
+      ],
+      "poly": [
+        [
+          857,
+          526
+        ],
+        [
+          957,
+          526
+        ],
+        [
+          957,
+          533
+        ],
+        [
+          857,
+          533
+        ]
+      ],
+      "score": 0.39811116456985474,
+      "raw_text": "………*****…****",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "",
+      "bbox": [
+        937,
+        592,
+        957,
+        599
+      ],
+      "poly": [
+        [
+          937,
+          592
+        ],
+        [
+          957,
+          592
+        ],
+        [
+          957,
+          599
+        ],
+        [
+          937,
+          599
+        ]
+      ],
+      "score": 0.575727641582489,
+      "raw_text": "...",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "",
+      "bbox": [
+        170,
+        661,
+        185,
+        668
+      ],
+      "poly": [
+        [
+          170,
+          661
+        ],
+        [
+          185,
+          661
+        ],
+        [
+          185,
+          668
+        ],
+        [
+          170,
+          668
+        ]
+      ],
+      "score": 0.6466974020004272,
+      "raw_text": "::.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        857,
+        955,
+        962,
+        962
+      ],
+      "poly": [
+        [
+          857,
+          955
+        ],
+        [
+          962,
+          955
+        ],
+        [
+          962,
+          962
+        ],
+        [
+          857,
+          962
+        ]
+      ],
+      "score": 0.41159772872924805,
+      "raw_text": "………………*****…*",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        171,
+        959,
+        201,
+        966
+      ],
+      "poly": [
+        [
+          171,
+          959
+        ],
+        [
+          201,
+          959
+        ],
+        [
+          201,
+          966
+        ],
+        [
+          171,
+          966
+        ]
+      ],
+      "score": 0.3975500166416168,
+      "raw_text": "..*..*",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        175,
+        1222,
+        189,
+        1229
+      ],
+      "poly": [
+        [
+          175,
+          1222
+        ],
+        [
+          189,
+          1222
+        ],
+        [
+          189,
+          1229
+        ],
+        [
+          175,
+          1229
+        ]
+      ],
+      "score": 0.5431606769561768,
+      "raw_text": "::",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        247,
+        1489,
+        434,
+        1531
+      ],
+      "poly": [
+        [
+          247,
+          1489
+        ],
+        [
+          434,
+          1489
+        ],
+        [
+          434,
+          1531
+        ],
+        [
+          247,
+          1531
+        ]
+      ],
+      "score": 0.4528226852416992,
+      "raw_text": "(",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        333,
+        1501,
+        346,
+        1508
+      ],
+      "poly": [
+        [
+          333,
+          1501
+        ],
+        [
+          346,
+          1501
+        ],
+        [
+          346,
+          1508
+        ],
+        [
+          333,
+          1508
+        ]
+      ],
+      "score": 0.5889102816581726,
+      "raw_text": "—",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex root agent",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "315b3aaf42a886d9748761635e8ace8abf6d44a9efd1609a6f09e7ad806eb7b3"
+  }
+}

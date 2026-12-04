@@ -1,0 +1,58 @@
+{
+  "page": 75,
+  "pdf_page_number": 75,
+  "width": 1151,
+  "height": 1628,
+  "lines": [
+    {
+      "id": "0",
+      "text": "",
+      "bbox": [
+        9,
+        1311,
+        16,
+        1318
+      ],
+      "poly": [
+        [
+          9,
+          1311
+        ],
+        [
+          16,
+          1311
+        ],
+        [
+          16,
+          1318
+        ],
+        [
+          9,
+          1318
+        ]
+      ],
+      "score": 0.2839564383029938,
+      "raw_text": ".",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex root agent",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "315b3aaf42a886d9748761635e8ace8abf6d44a9efd1609a6f09e7ad806eb7b3"
+  }
+}
