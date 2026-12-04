@@ -1,0 +1,244 @@
+{
+  "page": 3,
+  "pdf_page_number": 3,
+  "width": 932,
+  "height": 1164,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Мұқышева А.Б. Ибрагимова Қ.Т.",
+      "bbox": [
+        193,
+        149,
+        710,
+        193
+      ],
+      "poly": [
+        [
+          193,
+          152
+        ],
+        [
+          710,
+          149
+        ],
+        [
+          710,
+          191
+        ],
+        [
+          193,
+          193
+        ]
+      ],
+      "score": 0.9420412182807922,
+      "raw_text": "Муқышева А.Б. Ибрагимова Қ.Т.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "ЕРЕЖЕЛЕР МЕН",
+      "bbox": [
+        263,
+        280,
+        640,
+        314
+      ],
+      "poly": [
+        [
+          263,
+          280
+        ],
+        [
+          640,
+          280
+        ],
+        [
+          640,
+          314
+        ],
+        [
+          263,
+          314
+        ]
+      ],
+      "score": 0.9347646832466125,
+      "raw_text": "ЕРЕЖЕЛЕР МЕН",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "ЖАТТЫҒУЛАР ЖИНАҒЫ",
+      "bbox": [
+        158,
+        320,
+        747,
+        360
+      ],
+      "poly": [
+        [
+          158,
+          322
+        ],
+        [
+          747,
+          320
+        ],
+        [
+          747,
+          358
+        ],
+        [
+          158,
+          360
+        ]
+      ],
+      "score": 0.9194183945655823,
+      "raw_text": "ЖАТТЫФУЛАР ЖННАФЫ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "Қазақ тілі оқу",
+      "bbox": [
+        337,
+        385,
+        567,
+        433
+      ],
+      "poly": [
+        [
+          338,
+          385
+        ],
+        [
+          567,
+          387
+        ],
+        [
+          566,
+          433
+        ],
+        [
+          337,
+          430
+        ]
+      ],
+      "score": 0.8899382948875427,
+      "raw_text": "Қазақ тілі оқу",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "бағдарламасы бойынша",
+      "bbox": [
+        248,
+        437,
+        659,
+        477
+      ],
+      "poly": [
+        [
+          248,
+          437
+        ],
+        [
+          659,
+          437
+        ],
+        [
+          659,
+          477
+        ],
+        [
+          248,
+          477
+        ]
+      ],
+      "score": 0.9903513789176941,
+      "raw_text": "бағдарламасы бойынша",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "4-сынып",
+      "bbox": [
+        343,
+        538,
+        564,
+        580
+      ],
+      "poly": [
+        [
+          343,
+          538
+        ],
+        [
+          564,
+          538
+        ],
+        [
+          564,
+          580
+        ],
+        [
+          343,
+          580
+        ]
+      ],
+      "score": 0.6371098756790161,
+      "raw_text": "4-cbHbn",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "add_1",
+      "text": "өлке\nБАСПАСЫ",
+      "bbox": [
+        430,
+        977,
+        485,
+        998
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          430,
+          977
+        ],
+        [
+          485,
+          977
+        ],
+        [
+          485,
+          998
+        ],
+        [
+          430,
+          998
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex root agent",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "634872a5706192c1cf28b7aa3fe0075ae2d3359c5e24ac4ef846dc203f0a6b8b"
+  }
+}

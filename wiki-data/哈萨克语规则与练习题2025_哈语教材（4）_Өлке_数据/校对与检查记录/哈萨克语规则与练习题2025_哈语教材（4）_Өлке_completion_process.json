@@ -1,0 +1,60 @@
+{
+  "stage": "two_independent_AI_rounds_and_root_adjudication",
+  "pdf_pages": 100,
+  "raw_pages": 100,
+  "layout_pages": 100,
+  "round1_pages": 100,
+  "round2_pages": 100,
+  "final_pages": 100,
+  "original_source_preserved": true,
+  "language": "kk-Cyrl",
+  "models": [
+    "PP-OCRv5_mobile_det",
+    "cyrillic_PP-OCRv5_mobile_rec",
+    "PP-DocLayout-S"
+  ],
+  "human_confirmation_status": "not_recorded",
+  "review_agents": {
+    "round1": [
+      "rules_r1_001_017",
+      "rules_r1_018_034",
+      "rules_r1_035_051",
+      "rules_r1_052_068",
+      "rules_r1_069_084",
+      "rules_r1_085_100"
+    ],
+    "round2": [
+      "rules_r2_001_017",
+      "rules_r2_018_034",
+      "rules_r2_035_051",
+      "rules_r2_052_068",
+      "rules_r2_069_084",
+      "rules_r2_085_100"
+    ],
+    "round2_fresh_context": true,
+    "review_language": "Kazakh only"
+  },
+  "root_adjudication_objects": 106,
+  "root_line_disagreements": 90,
+  "scripts": [
+    {
+      "path": "/workspace/kazakh_rules2025_work/render_book.py",
+      "sha256": "4cae0e1991f5b05c8bc48f2e82f84cb1343fc91dc0a8cd0bc4475f00ccb3f29b"
+    },
+    {
+      "path": "/workspace/kazakh_rules2025_work/finish_pdf.py",
+      "sha256": "24071a7a4673f1f7f96d8bbaf56dd25610160f14d023044078d19d1ab364351d"
+    },
+    {
+      "path": "/workspace/kazakh_rules2025_work/adjudicate.py",
+      "sha256": "0366a915597d18232281d3d546f96e96f17872f8ec37a5e25dfc0d96ed154e18"
+    },
+    {
+      "path": "/workspace/kazakh_rules2025_work/make_diff_sheets.py",
+      "sha256": "f4428f149735029ab614d131f17a1d568f2d66a9e9dea198c32dda3c617ea9fc"
+    }
+  ],
+  "no_publication_performed": true,
+  "pdf_render_revision": "final: local corrections after 100-page visual render comparison; OCR text unchanged",
+  "ocr_text_unchanged_during_pdf_revision": true
+}

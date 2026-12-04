@@ -1,0 +1,2857 @@
+{
+  "stage": "inference",
+  "processed_pdf_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "det_limit": 1800,
+  "worker_python": "/workspace/ocr_work/venv/bin/python",
+  "cache": "/workspace/ocr_work/cache",
+  "runtime": {
+    "main": {
+      "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "python": "3.12.14",
+      "packages": {
+        "PyMuPDF": "1.26.6",
+        "Pillow": "13.0.0",
+        "jsonschema": "4.26.0",
+        "paddleocr": null,
+        "paddlex": null,
+        "paddlepaddle": null,
+        "numpy": "2.3.5",
+        "opencv-python": null,
+        "opencv-contrib-python": null
+      }
+    },
+    "paddle_worker": {
+      "executable": "/workspace/ocr_work/venv/bin/python",
+      "python": "3.12.14",
+      "packages": {
+        "PyMuPDF": null,
+        "Pillow": "13.0.0",
+        "jsonschema": null,
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "numpy": "2.3.5",
+        "opencv-python": null,
+        "opencv-contrib-python": "4.10.0.84"
+      }
+    },
+    "model_cache": [
+      {
+        "name": "PP-OCRv5_mobile_det",
+        "path": "/workspace/ocr_work/cache/official_models/PP-OCRv5_mobile_det",
+        "exists": true,
+        "files": [
+          {
+            "name": ".gitattributes",
+            "bytes": 1575,
+            "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e"
+          },
+          {
+            "name": "README.md",
+            "bytes": 16243,
+            "sha256": "4cc20ad6d41af86b3ce9885ffb0956e152574a2eb14179aeb07fd2d3956161ca"
+          },
+          {
+            "name": "config.json",
+            "bytes": 2871,
+            "sha256": "7ac1c33f377ba58561f4b89d3180b6add2b7c5c60a4edac90fa4e0ceccdc6665"
+          },
+          {
+            "name": "inference.json",
+            "bytes": 229777,
+            "sha256": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c"
+          },
+          {
+            "name": "inference.pdiparams",
+            "bytes": 4692937,
+            "sha256": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b"
+          },
+          {
+            "name": "inference.yml",
+            "bytes": 903,
+            "sha256": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+          }
+        ]
+      },
+      {
+        "name": "cyrillic_PP-OCRv5_mobile_rec",
+        "path": "/workspace/ocr_work/cache/official_models/cyrillic_PP-OCRv5_mobile_rec",
+        "exists": true,
+        "files": [
+          {
+            "name": ".gitattributes",
+            "bytes": 1575,
+            "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e"
+          },
+          {
+            "name": "README.md",
+            "bytes": 6947,
+            "sha256": "4cf17ac9ad8b912d40f539569493c7252833ff18b755193e937a502b5b6fbe06"
+          },
+          {
+            "name": "config.json",
+            "bytes": 18036,
+            "sha256": "b62d0464a75de5c367adbc13bf392a99074bf8c97f3429c4888447345528efee"
+          },
+          {
+            "name": "inference.json",
+            "bytes": 217712,
+            "sha256": "5d90f1bfca52d80c01de176c5238fae2459995a99ff1dbfe5319ab4ed1735df2"
+          },
+          {
+            "name": "inference.pdiparams",
+            "bytes": 7972691,
+            "sha256": "434dc9fa2a99fa3653e08f8cf793ae56be7dd41c35c4980e6255147cc02bbc80"
+          },
+          {
+            "name": "inference.yml",
+            "bytes": 6991,
+            "sha256": "5c76cc91fa98410178a09f498db10050d0ec1634a660053d3005ab7be581f501"
+          }
+        ]
+      },
+      {
+        "name": "PP-DocLayout-S",
+        "path": "/workspace/ocr_work/cache/official_models/PP-DocLayout-S",
+        "exists": true,
+        "files": [
+          {
+            "name": ".gitattributes",
+            "bytes": 1575,
+            "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e"
+          },
+          {
+            "name": "README.md",
+            "bytes": 7298,
+            "sha256": "d8d4f20e0d2c2e091f87adbf62b99ccbcd5230ef2239ee09dfc3056b0e0999f2"
+          },
+          {
+            "name": "config.json",
+            "bytes": 4715,
+            "sha256": "45f5757daf01694c4adba0eba7ff2854caf011f02c91bdbd2ef6eb06d7a0f488"
+          },
+          {
+            "name": "inference.json",
+            "bytes": 339876,
+            "sha256": "ac09e931895d4c442e5379ab3b7e9b583baf288e816ab7675ca519da9eb2a9d7"
+          },
+          {
+            "name": "inference.pdiparams",
+            "bytes": 4804904,
+            "sha256": "491c3382d84ca04d2033afbee0c105942ed82fea392bb4a19170646adebe088a"
+          },
+          {
+            "name": "inference.yml",
+            "bytes": 1579,
+            "sha256": "6f690098c438214c67822239a568f0bc2bbe97a8f02fba93e492d4f2c47523c3"
+          }
+        ]
+      }
+    ]
+  },
+  "timeout_seconds": 300.0,
+  "retries": 1,
+  "page_results": [
+    {
+      "page": 1,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.807,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/001_raw_attempt0_1796374924297562956.log"
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.425,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/001_layout_attempt0_1796374924297397619.log"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.485,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/002_raw_attempt0_1796374927722915486.log"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.62,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/002_layout_attempt0_1796374929105191647.log"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.683,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/003_raw_attempt0_1796374930208675628.log"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.876,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/003_layout_attempt0_1796374931726130557.log"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.74,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/004_raw_attempt0_1796374933892420761.log"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.523,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/004_layout_attempt0_1796374934603289386.log"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.8,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/005_raw_attempt0_1796374937126607910.log"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.626,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/005_layout_attempt0_1796374938633014201.log"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.634,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/006_raw_attempt0_1796374941259732960.log"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.825,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/006_layout_attempt0_1796374941927057246.log"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.537,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/007_raw_attempt0_1796374944752204883.log"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.179,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/007_layout_attempt0_1796374945894721209.log"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.1,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/008_raw_attempt0_1796374949074315550.log"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.423,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/008_layout_attempt0_1796374950289863325.log"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.264,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/009_raw_attempt0_1796374952713612902.log"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.375,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/009_layout_attempt0_1796374955175224255.log"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.597,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/010_raw_attempt0_1796374957550889677.log"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.611,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/010_layout_attempt0_1796374959979399093.log"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.6,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/011_raw_attempt0_1796374962590659318.log"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.028,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/011_layout_attempt0_1796374963157613728.log"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.48,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/012_raw_attempt0_1796374966186282197.log"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.32,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/012_layout_attempt0_1796374968191467439.log"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.945,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/013_raw_attempt0_1796374969667055275.log"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.473,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/013_layout_attempt0_1796374970511856252.log"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.594,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/014_raw_attempt0_1796374972985678301.log"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.665,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/014_layout_attempt0_1796374975612546732.log"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.004,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/015_raw_attempt0_1796374978278396570.log"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.338,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/015_layout_attempt0_1796374978580296134.log"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.334,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/016_raw_attempt0_1796374981919521417.log"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.725,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/016_layout_attempt0_1796374983282962704.log"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.742,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/017_raw_attempt0_1796374986008434582.log"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.492,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/017_layout_attempt0_1796374986254111176.log"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.511,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/018_raw_attempt0_1796374988747090338.log"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.25,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/018_layout_attempt0_1796374989751361640.log"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.552,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/019_raw_attempt0_1796374993001969783.log"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.731,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/019_layout_attempt0_1796374993259490701.log"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.336,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/020_raw_attempt0_1796374995991229957.log"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.774,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/020_layout_attempt0_1796374998554824666.log"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.092,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/021_raw_attempt0_1796375000327452934.log"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.287,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/021_layout_attempt0_1796375001329904334.log"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.793,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/022_raw_attempt0_1796375004618110067.log"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.478,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/022_layout_attempt0_1796375005420354563.log"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.536,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/023_raw_attempt0_1796375007898492418.log"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.681,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/023_layout_attempt0_1796375008413067282.log"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.999,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/024_raw_attempt0_1796375011094676629.log"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.329,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/024_layout_attempt0_1796375012435076965.log"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.803,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/025_raw_attempt0_1796375015764279554.log"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.631,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/025_layout_attempt0_1796375016094640492.log"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.057,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/026_raw_attempt0_1796375018727058285.log"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.426,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/026_layout_attempt0_1796375021568320277.log"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.954,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/027_raw_attempt0_1796375023784536523.log"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.627,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/027_layout_attempt0_1796375023995139348.log"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.203,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/028_raw_attempt0_1796375026623404860.log"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.921,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/028_layout_attempt0_1796375029739396890.log"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.581,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/029_raw_attempt0_1796375031826961046.log"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.572,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/029_layout_attempt0_1796375032661363680.log"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.297,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/030_raw_attempt0_1796375035233960722.log"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.937,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/030_layout_attempt0_1796375036408496836.log"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.843,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/031_raw_attempt0_1796375039345849290.log"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.473,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/031_layout_attempt0_1796375039531415774.log"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.948,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/032_raw_attempt0_1796375042005519780.log"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.88,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/032_layout_attempt0_1796375045191819590.log"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.118,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/033_raw_attempt0_1796375047953794530.log"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.829,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/033_layout_attempt0_1796375048074835978.log"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.341,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/034_raw_attempt0_1796375050904216707.log"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.234,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/034_layout_attempt0_1796375053072444585.log"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.12,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/035_raw_attempt0_1796375055246254920.log"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.676,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/035_layout_attempt0_1796375056307051530.log"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.661,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/036_raw_attempt0_1796375058984283876.log"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.412,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/036_layout_attempt0_1796375060368599821.log"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.859,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/037_raw_attempt0_1796375063781268378.log"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.879,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/037_layout_attempt0_1796375065645999546.log"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.747,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/038_raw_attempt0_1796375068526227223.log"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.13,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/038_layout_attempt0_1796375069640728737.log"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.365,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/039_raw_attempt0_1796375072800462142.log"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.024,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/039_layout_attempt0_1796375074273819114.log"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.094,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/040_raw_attempt0_1796375077298883401.log"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.372,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/040_layout_attempt0_1796375080166442055.log"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.452,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/041_raw_attempt0_1796375083539962827.log"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.085,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/041_layout_attempt0_1796375084393270364.log"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.995,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/042_raw_attempt0_1796375087479682270.log"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.629,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/042_layout_attempt0_1796375089994449821.log"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.347,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/043_raw_attempt0_1796375091475584237.log"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.196,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/043_layout_attempt0_1796375092623858568.log"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.8,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/044_raw_attempt0_1796375095820362197.log"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.24,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/044_layout_attempt0_1796375096823219330.log"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.747,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/045_raw_attempt0_1796375100064298588.log"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.339,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/045_layout_attempt0_1796375101621507377.log"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.488,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/046_raw_attempt0_1796375104961068965.log"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.821,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/046_layout_attempt0_1796375105811556101.log"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.051,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/047_raw_attempt0_1796375108449276695.log"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.529,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/047_layout_attempt0_1796375108633824526.log"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.84,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/048_raw_attempt0_1796375111165263368.log"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.575,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/048_layout_attempt0_1796375114501098094.log"
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.348,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/049_raw_attempt0_1796375116007167657.log"
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.632,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/049_layout_attempt0_1796375117077315386.log"
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.598,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/050_raw_attempt0_1796375119710987539.log"
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.396,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/050_layout_attempt0_1796375121356231303.log"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.311,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/051_raw_attempt0_1796375124754576402.log"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.671,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/051_layout_attempt0_1796375125310178575.log"
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.101,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/052_raw_attempt0_1796375127982637560.log"
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.829,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/052_layout_attempt0_1796375131066902880.log"
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.29,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/053_raw_attempt0_1796375133085860890.log"
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.176,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/053_layout_attempt0_1796375133896558179.log"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.165,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/054_raw_attempt0_1796375137074444997.log"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.097,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/054_layout_attempt0_1796375137376371174.log"
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.191,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/055_raw_attempt0_1796375140476706495.log"
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.54,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/055_layout_attempt0_1796375142239877925.log"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.431,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/056_raw_attempt0_1796375144668261390.log"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.526,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/056_layout_attempt0_1796375144780440564.log"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.096,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/057_raw_attempt0_1796375147307528803.log"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.835,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/057_layout_attempt0_1796375148099645885.log"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.661,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/058_raw_attempt0_1796375150936560219.log"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.776,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/058_layout_attempt0_1796375152404122907.log"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.236,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/059_raw_attempt0_1796375155182130655.log"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.632,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/059_layout_attempt0_1796375155598121977.log"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.883,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/060_raw_attempt0_1796375158231490156.log"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.074,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/060_layout_attempt0_1796375159419625545.log"
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.926,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/061_raw_attempt0_1796375162115049914.log"
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.672,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/061_layout_attempt0_1796375162494007589.log"
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.492,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/062_raw_attempt0_1796375165046596068.log"
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.522,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/062_layout_attempt0_1796375165166427270.log"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.413,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/063_raw_attempt0_1796375167689541735.log"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.07,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/063_layout_attempt0_1796375169539677389.log"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.598,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/064_raw_attempt0_1796375171103397940.log"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.677,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/064_layout_attempt0_1796375172610429100.log"
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.183,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/065_raw_attempt0_1796375175289249056.log"
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.27,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/065_layout_attempt0_1796375176702047428.log"
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.96,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/066_raw_attempt0_1796375179974626102.log"
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.727,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/066_layout_attempt0_1796375180473042832.log"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.911,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/067_raw_attempt0_1796375183205644322.log"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.573,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/067_layout_attempt0_1796375185935698933.log"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.906,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/068_raw_attempt0_1796375188118002605.log"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.796,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/068_layout_attempt0_1796375188509266959.log"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.211,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/069_raw_attempt0_1796375191309344100.log"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.602,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/069_layout_attempt0_1796375194025031301.log"
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.748,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/070_raw_attempt0_1796375195522376558.log"
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.521,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/070_layout_attempt0_1796375196628127839.log"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.382,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/071_raw_attempt0_1796375199150721165.log"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.738,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/071_layout_attempt0_1796375201271055652.log"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.387,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/072_raw_attempt0_1796375202533857825.log"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.826,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/072_layout_attempt0_1796375204009962763.log"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.995,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/073_raw_attempt0_1796375205921465132.log"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.528,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/073_layout_attempt0_1796375206836578747.log"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.937,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/074_raw_attempt0_1796375209365758963.log"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.527,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/074_layout_attempt0_1796375209916938805.log"
+        }
+      ]
+    },
+    {
+      "page": 75,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.095,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/075_raw_attempt0_1796375212445809499.log"
+        }
+      ]
+    },
+    {
+      "page": 75,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.677,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/075_layout_attempt0_1796375213303838497.log"
+        }
+      ]
+    },
+    {
+      "page": 76,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 7.666,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/076_raw_attempt0_1796375215983006969.log"
+        }
+      ]
+    },
+    {
+      "page": 76,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.625,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/076_layout_attempt0_1796375217541914686.log"
+        }
+      ]
+    },
+    {
+      "page": 77,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.394,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/077_raw_attempt0_1796375220168473543.log"
+        }
+      ]
+    },
+    {
+      "page": 77,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.866,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/077_layout_attempt0_1796375223650369434.log"
+        }
+      ]
+    },
+    {
+      "page": 78,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.731,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/078_raw_attempt0_1796375225563761949.log"
+        }
+      ]
+    },
+    {
+      "page": 78,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.779,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/078_layout_attempt0_1796375226516640515.log"
+        }
+      ]
+    },
+    {
+      "page": 79,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.643,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/079_raw_attempt0_1796375229296646249.log"
+        }
+      ]
+    },
+    {
+      "page": 79,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.677,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/079_layout_attempt0_1796375229296759932.log"
+        }
+      ]
+    },
+    {
+      "page": 80,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.708,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/080_raw_attempt0_1796375231975316792.log"
+        }
+      ]
+    },
+    {
+      "page": 80,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.181,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/080_layout_attempt0_1796375232940623044.log"
+        }
+      ]
+    },
+    {
+      "page": 81,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 8.361,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/081_raw_attempt0_1796375236123869260.log"
+        }
+      ]
+    },
+    {
+      "page": 81,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.574,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/081_layout_attempt0_1796375238683819876.log"
+        }
+      ]
+    },
+    {
+      "page": 82,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.287,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/082_raw_attempt0_1796375241259245451.log"
+        }
+      ]
+    },
+    {
+      "page": 82,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.534,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/082_layout_attempt0_1796375244489633188.log"
+        }
+      ]
+    },
+    {
+      "page": 83,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.961,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/083_raw_attempt0_1796375245547999793.log"
+        }
+      ]
+    },
+    {
+      "page": 83,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.573,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/083_layout_attempt0_1796375247024214391.log"
+        }
+      ]
+    },
+    {
+      "page": 84,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.626,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/084_raw_attempt0_1796375249602820619.log"
+        }
+      ]
+    },
+    {
+      "page": 84,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.676,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/084_layout_attempt0_1796375250509909229.log"
+        }
+      ]
+    },
+    {
+      "page": 85,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.446,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/085_raw_attempt0_1796375253193131242.log"
+        }
+      ]
+    },
+    {
+      "page": 85,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.583,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/085_layout_attempt0_1796375254229075400.log"
+        }
+      ]
+    },
+    {
+      "page": 86,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.572,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/086_raw_attempt0_1796375256813921671.log"
+        }
+      ]
+    },
+    {
+      "page": 86,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.131,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/086_layout_attempt0_1796375259639806790.log"
+        }
+      ]
+    },
+    {
+      "page": 87,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.207,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/087_raw_attempt0_1796375261386370065.log"
+        }
+      ]
+    },
+    {
+      "page": 87,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.778,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/087_layout_attempt0_1796375262771511518.log"
+        }
+      ]
+    },
+    {
+      "page": 88,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.396,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/088_raw_attempt0_1796375265550547110.log"
+        }
+      ]
+    },
+    {
+      "page": 88,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.13,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/088_layout_attempt0_1796375266594398738.log"
+        }
+      ]
+    },
+    {
+      "page": 89,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.997,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/089_raw_attempt0_1796375269724955787.log"
+        }
+      ]
+    },
+    {
+      "page": 89,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.678,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/089_layout_attempt0_1796375270947104501.log"
+        }
+      ]
+    },
+    {
+      "page": 90,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.755,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/090_raw_attempt0_1796375273627403457.log"
+        }
+      ]
+    },
+    {
+      "page": 90,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.826,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/090_layout_attempt0_1796375273722827490.log"
+        }
+      ]
+    },
+    {
+      "page": 91,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 6.412,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/091_raw_attempt0_1796375276549902430.log"
+        }
+      ]
+    },
+    {
+      "page": 91,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.584,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/091_layout_attempt0_1796375279385910984.log"
+        }
+      ]
+    },
+    {
+      "page": 92,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.189,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/092_raw_attempt0_1796375281970981362.log"
+        }
+      ]
+    },
+    {
+      "page": 92,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.474,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/092_layout_attempt0_1796375282962206057.log"
+        }
+      ]
+    },
+    {
+      "page": 93,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.995,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/093_raw_attempt0_1796375285436474283.log"
+        }
+      ]
+    },
+    {
+      "page": 93,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.773,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/093_layout_attempt0_1796375287161853379.log"
+        }
+      ]
+    },
+    {
+      "page": 94,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.789,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/094_raw_attempt0_1796375289935745953.log"
+        }
+      ]
+    },
+    {
+      "page": 94,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.625,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/094_layout_attempt0_1796375290432412128.log"
+        }
+      ]
+    },
+    {
+      "page": 95,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.802,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/095_raw_attempt0_1796375293059200711.log"
+        }
+      ]
+    },
+    {
+      "page": 95,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.274,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/095_layout_attempt0_1796375294725790900.log"
+        }
+      ]
+    },
+    {
+      "page": 96,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.347,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/096_raw_attempt0_1796375298000328952.log"
+        }
+      ]
+    },
+    {
+      "page": 96,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.521,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/096_layout_attempt0_1796375298861538300.log"
+        }
+      ]
+    },
+    {
+      "page": 97,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 5.413,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/097_raw_attempt0_1796375301383482581.log"
+        }
+      ]
+    },
+    {
+      "page": 97,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.843,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/097_layout_attempt0_1796375303347914599.log"
+        }
+      ]
+    },
+    {
+      "page": 98,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 3.324,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/098_raw_attempt0_1796375306191805202.log"
+        }
+      ]
+    },
+    {
+      "page": 98,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.53,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/098_layout_attempt0_1796375306797082917.log"
+        }
+      ]
+    },
+    {
+      "page": 99,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.83,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/099_raw_attempt0_1796375309327360401.log"
+        }
+      ]
+    },
+    {
+      "page": 99,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.473,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/099_layout_attempt0_1796375309516231087.log"
+        }
+      ]
+    },
+    {
+      "page": 100,
+      "kind": "raw",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 4.192,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/100_raw_attempt0_1796375311989827028.log"
+        }
+      ]
+    },
+    {
+      "page": 100,
+      "kind": "layout",
+      "status": "recognized_unreviewed",
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 2.882,
+          "status": "ok",
+          "log": "/workspace/kazakh_rules2025_work/review/100_layout_attempt0_1796375312158728492.log"
+        }
+      ]
+    }
+  ]
+}
