@@ -6,6 +6,9 @@ const D = JSON.parse($('dataset').textContent);
 const images = JSON.parse($('assets').textContent);
 const translations = JSON.parse($('translations').textContent);
 const L = D.lesson;
+const sourceLang = (D.book.language ?? 'kk').split('-')[0].toLowerCase();
+const sourceField = o => sourceLang==='ru' && (o?.text_ru!==undefined || o?.text_kk===undefined) ? 'text_ru' : 'text_kk';
+const sourceText = o => o?.[sourceField(o)];
 const manifest = {schema_version:'textbook-review/4.0', data_version:D.data_version, textbook_id:D.book.id, lesson_id:L.id};
 const draftKey = version => `${manifest.schema_version}/${version}/${L.id}/${lang}`;
 const key = draftKey(manifest.data_version);
@@ -19,6 +22,100 @@ const ui = {
     reviewer:'Тексеруші (міндетті емес)',import:'Жазбаларды импорттау',export:'JSON жазбаларын экспорттау',scan:'Оқулықтың түпнұсқа беті',review:'Тексерілетін нысан',page:'Бет',zoom:'Масштаб',elements:'Ішкі жиектер',omission:'Бетте қалып қойған мазмұн бар',cancel:'Бас тарту',module:'Тапсырма',filter:'Сүзгі',object:'Нысан',prev:'Алдыңғы',next:'Келесі',nextUnreviewed:'Келесі тексерілмеген нысан',approve:'Мақұлдау',issue:'Ақау бар',unable:'Анықтай алмадым',skip:'Өткізіп жіберу',bulk:'Бөлім мен күмәнсіз ішкі нысандарды мақұлдау',ocr:'Мәтінде қате бар',
     total:'Нысан',unreviewed:'Тексерілмеген',approved:'Мақұлданған',unable_to_verify:'Анықталмаған',all:'Барлығы',ocrOnly:'OCR және құрылым түзетулері',visual:'Сурет, кесте немесе өрнек',linkOnly:'Оқу байланыстары',none:'Бұл сүзгіде нысан жоқ',noPending:'Бұл сүзгіде басқа тексерілмеген нысан жоқ.',
     draft:'Нобай осы браузерде ғана сақталады. JSON файлын экспорттаңыз.',noDraft:'Осы браузерде нобайды сақтау мүмкін емес. Жабар алдында JSON файлын экспорттаңыз.',saved:'Тексеру жазбасы сақталды.',skipped:'Өткізілді, тексеру күйі сақталды.',exported:'JSON жүктеп алу басталды. Файлдың сақталғанын тексеріңіз.',exportError:'Жүктеп алу басталмады.',imported:'Импорт аяқталды, бұрынғы жазбалар сақталды.',importError:'Импортталмады. Осы сабақ пен деректер нұсқасына сәйкес JSON файлын таңдаңыз.',conflict:'Тексеру жазбаларында қайшылық бар. Экспортта барлық нұсқа сақталады, шешімді адам қабылдайды.',notes:'Тексерушінің ескертпесі',kind:'Ақау түрі',corrected:'Ұсынылатын түзету (міндетті емес)',rawText:'Қазақша түпнұсқа',translation:'Қытайша аударма',advanced:'Қосымша деректер',children:'Ішкі мазмұн',currentRecords:'Ағымдағы жазбалар',known:'Тексеруге арналған ескертпе',suggestions:'Тексеруді қажет ететін түзетулер',showPage:'Орнын көру',printed:'Баспа беті',moduleNumber:'Тапсырма',missing:'Қалып қойған мазмұн',drag:'Түпнұсқадан аймақты белгілеңіз немесе бүкіл бетке ескерту қалдырыңыз.',pageOnly:'Бүкіл бетке ескерту',selectedRegion:'Қалып қойған аймақ белгіленді.',possible:'Ықтимал мазмұн түрі',save:'Сақтау және жалғастыру',newType:'Түзетілген түрі',parent:'Тиесілі жаңа нысан',order:'Оқу ретіндегі орны (1-ден бастап)',bbox:'Жаңа жақтау (пиксельмен x0, y0, x1, y1)',redraw:'Түпнұсқада аймақты қайта белгілеу',badBox:'Координаттар жарамсыз. Аймақты қайта белгілеңіз немесе дұрыс координаттарды енгізіңіз.',change:'Ұсынылатын әрекет',keep:'Сақтау',replace:'Өзгерту',remove:'Байланысты жою',supports:'Білім не әдіспен қолдайды',uses_as_material:'Материалды тікелей пайдаланады',whichPage:'Орналасқан бет',noEdit:'Ақауды ескертпеде сипаттауға болады.',cell:'Таңдалған ұяшық',reason:'Себебі (міндетті емес)',issueNote:'Ақау сипаттамасы (міндетті емес)',linked:'Нысанды ашу',select:'Таңдаңыз',root:'Осы сабақ',record:'Жазба',blank:'Бос',printedVersion:'Баспа нұсқасы',structure:'Құрылымдық сипаттама',region:'Орналасуы',suggestionConfirm:'Мақұлдағанда осы нысанның түзету ұсыныстары расталады.',protected:'Тұтас мақұлдау кезінде күмәні, түзету ұсынысы немесе ақауы бар ішкі нысандардың күйі сақталады.',partial:'Кей ішкі нысанды жеке тексеру керек.',draftError:'Жергілікті нобай ашылмады. Бұрын экспортталған жазбаларды импорттай аласыз.',pageAudit:'Бет мазмұнының толық қамтылуын тексеріңіз немесе қалып қойған аймақ туралы хабарлаңыз.',sourceOCR:'Бастапқы OCR / бұрынғы түзету',badgeScope:'Белгінің қолданылу аясы',unsure:'Тексеру керек',duplicate:'Бір жазба идентификаторы импортта әртүрлі мазмұнға берілген.',
+  },
+  ru:{
+    reviewer: "Проверяющий (необязательно)",
+    import: "Импорт замечаний",
+    export: "Экспорт замечаний JSON",
+    scan: "Страница учебника",
+    review: "Проверка по порядку",
+    page: "Страница",
+    zoom: "Масштаб",
+    elements: "Границы элементов",
+    omission: "Сообщить о пропуске",
+    cancel: "Отмена",
+    module: "Задание",
+    filter: "Фильтр",
+    object: "Элемент",
+    prev: "Предыдущий",
+    next: "Следующий",
+    nextUnreviewed: "Следующий непроверенный",
+    approve: "Подтвердить",
+    issue: "Есть замечание",
+    unable: "Не удаётся проверить",
+    skip: "Пропустить",
+    bulk: "Подтвердить группу и элементы без вопросов",
+    ocr: "Ошибка в тексте",
+    total: "Элементы",
+    unreviewed: "Не проверено",
+    approved: "Подтверждено",
+    all: "Все",
+    ocrOnly: "Исправления текста и структуры",
+    visual: "Рисунки, таблицы и формулы",
+    linkOnly: "Связи между заданиями",
+    none: "Подходящих элементов нет",
+    noPending: "Нет непроверенных элементов.",
+    draft: "Черновик хранится в этом браузере. Экспортируйте JSON для передачи.",
+    noDraft: "Черновик недоступен. Экспортируйте JSON перед закрытием.",
+    saved: "Замечание сохранено.",
+    skipped: "Пропущено. Статус сохранён.",
+    exported: "Скачивание JSON началось.",
+    exportError: "Не удалось скачать файл.",
+    imported: "Импорт завершён. Предыдущие записи сохранены.",
+    importError: "Не удалось импортировать записи. Проверьте урок и версию.",
+    conflict: "Записи противоречат друг другу. Обе версии останутся в экспорте.",
+    notes: "Комментарий проверяющего",
+    kind: "Тип замечания",
+    corrected: "Предлагаемое исправление",
+    rawText: "Русский оригинал",
+    translation: "Справочный перевод на китайский",
+    advanced: "Дополнительные сведения",
+    children: "Состав задания",
+    currentRecords: "Текущие записи",
+    known: "Замечание для проверки",
+    suggestions: "Предлагаемые исправления",
+    showPage: "Показать на странице",
+    printed: "Страница книги",
+    moduleNumber: "Задание",
+    missing: "Пропущенный фрагмент",
+    drag: "Выделите фрагмент на странице или оставьте замечание ко всей странице.",
+    pageOnly: "Замечание ко всей странице",
+    selectedRegion: "Фрагмент выделен.",
+    possible: "Возможный тип элемента",
+    save: "Сохранить",
+    newType: "Новый тип",
+    parent: "Новое место в структуре",
+    order: "Позиция в порядке чтения (с 1)",
+    bbox: "Новая рамка (x0, y0, x1, y1)",
+    redraw: "Выделить на странице",
+    badBox: "Проверьте координаты или выделите область ещё раз.",
+    change: "Предлагаемое действие",
+    keep: "Оставить",
+    replace: "Изменить",
+    remove: "Удалить связь",
+    supports: "Даёт правило или способ",
+    whichPage: "Страница",
+    noEdit: "Опишите замечание в комментарии.",
+    cell: "Выбранная ячейка",
+    reason: "Причина (необязательно)",
+    issueNote: "Описание замечания",
+    linked: "Открыть элемент",
+    select: "Выберите",
+    root: "Этот урок",
+    record: "Запись",
+    blank: "Пусто",
+    printedVersion: "В оригинале",
+    structure: "Структура",
+    region: "Место на странице",
+    suggestionConfirm: "Подтверждение относится к показанному тексту.",
+    protected: "Элементы с замечаниями проверяются отдельно.",
+    partial: "Некоторые элементы надо проверить отдельно.",
+    draftError: "Черновик не восстановлен. Импортируйте сохранённый JSON.",
+    pageAudit: "Подтвердите полноту страницы или отметьте пропущенный фрагмент.",
+    sourceOCR: "Исходное OCR / прежняя правка",
+    badgeScope: "К чему относится значок",
+    unsure: "Проверить",
+    duplicate: "У одного идентификатора разные записи.",
   }
 }[lang];
 const types = {
@@ -29,22 +126,22 @@ const types = {
   subtask_number:'Subtask Number', teaching_link:'Teaching Link'
 };
 const codes = {
-  subtask_number_error:['子题编号错误','Тармақ нөмірінің қатесі'],
-  missing_region:['漏切','Қалып қойған аймақ'],extra_region:['多切','Артық бөлінген аймақ'],
-  boundary:['边界错误','Жақтау қатесі'],assignment:['元素归属错误','Мазмұнның тиесілігі'],
-  element_type:['内容类型错误','Мазмұн түрінің қатесі'],badge:['Badge 错误','Белгі қатесі'],
-  instructional_note:['Instructional Note 错误','Оқу ескертпесінің қатесі'],teaching_link:['教学关联错误','Оқу байланысының қатесі'],
-  ocr_character:['OCR 字符错误','OCR таңба қатесі'],ocr_linebreak:['断词或换行错误','Тасымал не жол үзілісі'],
-  formula_structure:['公式错误','Өрнек қатесі'],table_structure:['表格结构错误','Кесте құрылымының қатесі'],
-  image_relationship:['信息性图片理解错误','Суреттегі байланысты түсіндіру қатесі'],reading_order:['阅读顺序错误','Оқу реті қатесі'],
-  cross_page:['跨页问题','Бетаралық ақау'],
-  translation_zh:['中文辅助翻译错误','Қытайша аударма қатесі'],other:['其他','Басқа']
+  subtask_number_error:['子题编号错误','Тармақ нөмірінің қатесі', "Номер подзадания"],
+  missing_region:['漏切','Қалып қойған аймақ', "Пропущенный фрагмент"],extra_region:['多切','Артық бөлінген аймақ', "Лишний фрагмент"],
+  boundary:['边界错误','Жақтау қатесі', "Неточные границы"],assignment:['元素归属错误','Мазмұнның тиесілігі', "Элемент относится к другому заданию"],
+  element_type:['内容类型错误','Мазмұн түрінің қатесі', "Неверный тип"],badge:['Badge 错误','Белгі қатесі', "Ошибка в значке"],
+  instructional_note:['Instructional Note 错误','Оқу ескертпесінің қатесі', "Ошибка в правиле"],teaching_link:['教学关联错误','Оқу байланысының қатесі', "Ошибка связи"],
+  ocr_character:['OCR 字符错误','OCR таңба қатесі', "Ошибка в тексте OCR"],ocr_linebreak:['断词或换行错误','Тасымал не жол үзілісі', "Ошибка переноса"],
+  formula_structure:['公式错误','Өрнек қатесі', "Ошибка в формуле"],table_structure:['表格结构错误','Кесте құрылымының қатесі', "Ошибка в таблице"],
+  image_relationship:['信息性图片理解错误','Суреттегі байланысты түсіндіру қатесі', "Ошибка в рисунке"],reading_order:['阅读顺序错误','Оқу реті қатесі', "Порядок чтения"],
+  cross_page:['跨页问题','Бетаралық ақау', "Продолжение на другой странице"],
+  translation_zh:['中文辅助翻译错误','Қытайша аударма қатесі', "Ошибка в переводе на китайский"],other:['其他','Басқа', "Другое"]
 };
-const local = pair => pair[lang==='zh'?0:1];
+const local = values => values[{zh:0, kk:1, ru:2}[lang]];
 const nameOf = code => types[code] ?? code;
 const linkRoles = {
-  supports:[local(['提供方法或知识','Әдіс не білім беретін нысан']),local(['受支持的任务','Қолдау алатын тапсырма'])],
-  uses_as_material:[local(['使用者','Пайдаланатын нысан']),local(['引用材料','Пайдаланылатын материал'])]
+  supports:[local(['提供方法或知识','Әдіс не білім беретін нысан', "Правило или способ"]),local(['受支持的任务','Қолдау алатын тапсырма', "Задание"])],
+  uses_as_material:[local(['使用者','Пайдаланатын нысан', "Использующее задание"]),local(['引用材料','Пайдаланылатын материал', "Материал"])]
 };
 const byId = new Map();
 const ordered = [];
@@ -136,8 +233,8 @@ function priorFor(id) {
 function hasContent(o) {
   const kids=children(o);
   const noteBadge=o.instructional_note_badge &&
-    !kids.some(c=>c.type==='instructional_note_badge' || c.text_kk===o.instructional_note_badge);
-  return o.type==='page' || o.type==='teaching_link' || Boolean(o.text_kk?.trim() || o.cells?.length ||
+    !kids.some(c=>c.type==='instructional_note_badge' || sourceText(c)===o.instructional_note_badge);
+  return o.type==='page' || o.type==='teaching_link' || Boolean(sourceText(o)?.trim() || o.cells?.length ||
     o.vertical || o.structured_description || noteBadge || (!kids.length && o.crop_asset_id));
 }
 const isContainer = o => groupsOnly.has(o.type) || children(o).length > 0;
@@ -196,7 +293,13 @@ function option(value,label) {
 function optionSet(select,pairs) {
   select.replaceChildren(...pairs.map(([value,label]) => option(value,label)));
 }
-const aux = id => translations.objects?.[id];
+const cellsById = new Map(ordered.flatMap(o=>(o.cells??[]).map(cell=>[cell.id,cell])));
+const translationObject = id => byId.get(id)?.o ?? cellsById.get(id);
+const aux = id => {
+  if (lang!=='zh') return undefined;
+  const o = translationObject(id);
+  return (o?.type==='teaching_link' ? o.rationale_zh ?? o.text_zh : o?.text_zh) ?? translations.objects?.[id];
+};
 function label(o) {
   const owner=byId.get(o.id)?.owner;
   const mod=owner && byId.get(owner).o.module_number;
@@ -205,7 +308,7 @@ function label(o) {
   if (o.type==='teaching_link') return `${nameOf(o.type)} · ${label(byId.get(o.from_id).o).split(' · ')[0]} → ${nameOf(byId.get(o.to_id).o.type)}`;
   const part=o.subtask_label ?? byId.get(o.parent_id)?.o.subtask_label;
   const prefix=part ?? mod;
-  const excerpt=(o.text_kk??'').split('\n')[0];
+  const excerpt=(sourceText(o)??'').split('\n')[0];
   const hint=excerpt && !['subtask_number','module_number'].includes(o.type) ? ' · '+(excerpt.length>46?excerpt.slice(0,45)+'…':excerpt) : '';
   return (prefix ? prefix+' · ' : '')+nameOf(o.type)+hint;
 }
@@ -239,7 +342,7 @@ function validRecord(r, version=manifest.data_version) {
   if (!r || typeof r.record_id!=='string' || typeof r.reviewer_stream_id!=='string' ||
       !(version===manifest.data_version?recordables:ancestry.get(version)?.ids ?? priorObjectIds).has(r.object_id) || r.textbook_id!==manifest.textbook_id ||
       r.lesson_id!==manifest.lesson_id || r.data_version!==version || r.schema_version!==manifest.schema_version ||
-      !recordStates.includes(r.status) || !['zh','kk'].includes(r.interface_language) ||
+      !recordStates.includes(r.status) || !['zh','kk','ru'].includes(r.interface_language) ||
       !pages.has(r.pdf_page) || !['textbook','auxiliary_translation','page_omission'].includes(r.review_scope) || !Array.isArray(r.changes) || !Array.isArray(r.supersedes) ||
       !Array.isArray(r.source_locations) || r.issue_code!=null && !(r.issue_code in codes)) return false;
   return r.supersedes.every(x=>typeof x==='string') &&
@@ -304,7 +407,7 @@ function exportRecords() {
 function original(o) {
   if (o.type==='teaching_link') return {from_id:o.from_id,to_id:o.to_id,relationship:o.relationship,rationale_kk:o.rationale_kk};
   if (o.type==='page') return {pdf_page:pageOf(o),printed_page:o.page_refs[0].printed_page};
-  const fields=['type','parent_id','content_order','exercise_input_ids','text_kk','cells','vertical','fraction','worked_sequence','structured_description','scope_ids','instructional_note_badge','ocr_evidence'];
+  const fields=['type','parent_id','content_order','exercise_input_ids','text_kk','text_ru','text_zh','role','cells','vertical','fraction','worked_sequence','structured_description','scope_ids','instructional_note_badge','ocr_evidence'];
   return Object.fromEntries(fields.filter(k=>o[k]!==undefined).map(k=>[k,o[k]]));
 }
 function append(o,status,extra={}) {
@@ -406,16 +509,16 @@ function block(parent,title,content,cls='') {
   parent.append(node('div',content,`content ${cls}`));
 }
 const verticalLabels = {
-  reconstructed:local(['重建竖式','Қайта құрылған бағандық есеп']),
-  source:local(['原书裁图（对照）','Оқулықтан қиынды (салыстыру үшін)']),
-  edit:local(['二维布局修正（JSON）','Екі өлшемді орналасуды түзету (JSON)']),
-  invalid:local(['请输入有效的二维布局 JSON。','Екі өлшемді орналасудың жарамды JSON деректерін енгізіңіз.'])
+  reconstructed:local(['重建竖式','Қайта құрылған бағандық есеп', "Восстановленная запись"]),
+  source:local(['原书裁图（对照）','Оқулықтан қиынды (салыстыру үшін)', "Фрагмент оригинала"]),
+  edit:local(['二维布局修正（JSON）','Екі өлшемді орналасуды түзету (JSON)', "Исправление двумерной записи (JSON)"]),
+  invalid:local(['请输入有效的二维布局 JSON。','Екі өлшемді орналасудың жарамды JSON деректерін енгізіңіз.', "Введите корректный JSON двумерной записи."])
 };
 
 const fractionLabels = {
-  numerator:local(['分子','Алым']),
-  denominator:local(['分母','Бөлім']),
-  invalid:local(['请输入整数分子和正整数分母。','Алымға бүтін санды, бөлімге оң бүтін санды енгізіңіз.'])
+  numerator:local(['分子','Алым', "Числитель"]),
+  denominator:local(['分母','Бөлім', "Знаменатель"]),
+  invalid:local(['请输入整数分子和正整数分母。','Алымға бүтін санды, бөлімге оң бүтін санды енгізіңіз.', "Введите целый числитель и положительный целый знаменатель."])
 };
 
 function renderFraction(fraction) {
@@ -434,7 +537,7 @@ function renderFraction(fraction) {
 function renderProblemStatement(div,o) {
   const parts=o.elements??[];
   if (o.role!=='problem_statement' || !parts.some(part=>part.fraction) ||
-      !parts.every(part=>part.fraction || part.text_kk)) return;
+      !parts.every(part=>part.fraction || sourceText(part))) return;
   const render=(getText,separator,cls)=>{
     const paragraph=node('p',null,`content problem-passage ${cls}`);
     for (const part of parts) {
@@ -458,25 +561,57 @@ function renderProblemStatement(div,o) {
     }
     div.append(paragraph);
   };
-  render(part=>part.text_kk,' ','');
+  render(part=>sourceText(part),' ','');
   if (lang==='zh' && parts.every(part=>part.fraction || aux(part.id))) {
     div.append(node('div',ui.translation,'caption'));
     render(part=>aux(part.id),'','translation');
   }
 }
 
+function renderProofText(parent,o) {
+  const original = sourceText(o);
+  if (!original) return;
+  const requested=o.emphasized_occurrences_ru??(o.emphasized_words_ru??[]).map(text=>({text}));
+  if (!requested.length) {
+    block(parent,null,original,o.type==='formula'?'equations':'');
+    return;
+  }
+  const ranges=[];
+  for (const {text,sentence,occurrence=1} of requested) {
+    let seen=0;
+    const startOffset=sentence?(original.match(/[^.!?]+[.!?]+(?:\s+|$)/gu)||[]).slice(0,sentence-1).join('').length:0;
+    let start=original.indexOf(text,startOffset);
+    while(start>=0){
+      const before=original[start-1]??'',after=original[start+text.length]??'';
+      if(!/\p{L}/u.test(before)&&(!/\p{L}/u.test(after)||after==="ᶜ")&&++seen===occurrence)break;
+      start=original.indexOf(text,start+text.length);
+    }
+    if(start>=0)ranges.push([start,start+text.length]);
+  }
+  ranges.sort((a,b)=>a[0]-b[0]);
+  const div=node('div',null,'content');
+  let pos=0;
+  for(const [start,end] of ranges) {
+    if(start<pos)continue;
+    div.append(document.createTextNode(original.slice(pos,start)),node('strong',original.slice(start,end)));
+    pos=end;
+  }
+  div.append(document.createTextNode(original.slice(pos)));
+  parent.append(div);
+}
+
 function renderContent(div,o,view) {
   if (o.type==='page') block(div,null,ui.pageAudit);
-  if (o.instructional_note_badge && o.instructional_note_badge!==o.text_kk &&
-      !children(o).some(c=>c.type==='instructional_note_badge' || c.text_kk===o.instructional_note_badge)) {
+  if (o.instructional_note_badge && o.instructional_note_badge!==sourceText(o) &&
+      !children(o).some(c=>c.type==='instructional_note_badge' || sourceText(c)===o.instructional_note_badge)) {
     block(div,null,o.instructional_note_badge,'caption');
   }
   if (o.vertical) {
     div.append(node('div',verticalLabels.reconstructed,'caption'));
-    renderVertical(div,o.vertical,o.text_kk);
+    renderVertical(div,o.vertical,sourceText(o));
   } else if (o.fraction) {
     div.append(renderFraction(o.fraction));
-  } else block(div,null,o.text_kk,o.type==='formula'?'equations':'');
+  } else renderProofText(div,o);
   renderProblemStatement(div,o);
   if (aux(o.id) && hasContent(o) && !['teaching_link','subtask_number'].includes(o.type)) {
     block(div,ui.translation,aux(o.id),'translation');
@@ -525,7 +660,7 @@ function renderContent(div,o,view) {
   if (flags.length) {
     const item=node('div',null,'flag');
     block(item,ui.known,[...new Set(flags.map(f=>f.description_kk))].join('\n'));
-    const zh=flags.map(f=>aux(o.id+'#'+f.code)).filter(Boolean);
+    const zh=lang==='zh' ? flags.map(f=>f.description_zh ?? aux(o.id+'#'+f.code)).filter(Boolean) : [];
     if (zh.length) block(item,null,[...new Set(zh)].join('\n'),'translation');
     div.append(item);
   }
@@ -607,15 +742,15 @@ function renderTable(parent,o,view) {
       td.colSpan=c.colspan;
       td.rowSpan=c.rowspan;
       if (c.header) td.scope='col';
-      const b=button(c.time_interval?'':c.printed_text_kk??c.text_kk,()=>{
+      const b=button(c.time_interval?'':(sourceLang==='ru' ? c.printed_text_ru ?? c.printed_text_kk : c.printed_text_kk) ?? sourceText(c),()=>{
         view.cell=view.cell?.id===c.id?null:c;
         table.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed','false');
         b.setAttribute('aria-pressed',String(view.cell===c));
         pick.hidden=!view.cell;
-        pick.textContent=view.cell?`${ui.cell} ${c.row+1}, ${c.column+1} · ${c.text_kk||ui.blank}`:'';
+        pick.textContent=view.cell?`${ui.cell} ${c.row+1}, ${c.column+1} · ${sourceText(c)||ui.blank}`:'';
         manualScan(o,pageOf(o));
       });
-      b.setAttribute('aria-label',`${ui.cell} ${c.row+1}, ${c.column+1} ${c.text_kk||ui.blank}`);
+      b.setAttribute('aria-label',`${ui.cell} ${c.row+1}, ${c.column+1} ${sourceText(c)||ui.blank}`);
       b.setAttribute('aria-pressed','false');
       if (c.time_interval) timeText(b,c.time_interval);
       if (c.empty) b.append(node('span','\u00a0'));
@@ -674,7 +809,7 @@ function get(ctx,name) {
 }
 const change = (op,target_id,field,old_value,value,extra={}) => ({op,target_id,field,old_value,value,...extra});
 function originalText(o,cell) {
-  return cell?.text_kk ?? o.text_kk ?? '';
+  return sourceText(cell) ?? sourceText(o) ?? '';
 }
 function setFields(panel,code,ctx) {
   const {o,cell,pdf}=ctx;
@@ -723,7 +858,7 @@ function setFields(panel,code,ctx) {
     updateRoles();
     inputText(o.rationale_kk);
   } else if (code==='badge') {
-    inputText(o.text_kk??'');
+    inputText(sourceText(o)??'');
     const owner=byId.get(o.id)?.owner;
     if (o.type==='module_badge' && owner) {
       const parent=byId.get(owner).o;
@@ -735,9 +870,9 @@ function setFields(panel,code,ctx) {
     }
   } else if (code==='instructional_note') {
     selectField(panel,'note-badge',ui.kind,[['',ui.select],...D.schema_rules.instructional_note_badges.map(b=>[b,b])],o.instructional_note_badge??'');
-    inputText(o.text_kk??'');
+    inputText(sourceText(o)??'');
   } else if (code==='table_structure' && cell) {
-    inputText(cell.text_kk);
+    inputText(sourceText(cell));
     const f=field(panel,'new-rowspan',ui.rowSpan,'input');
     f.type='number'; f.min=1; f.max=o.row_count-cell.row; f.value=cell.rowspan;
     const g=field(panel,'new-colspan',ui.colSpan,'input');
@@ -758,7 +893,7 @@ function setFields(panel,code,ctx) {
       field(panel,'vertical-'+key,label,'input').value=o.vertical[key]??'';
     }
   } else if (code==='image_relationship') inputText(o.structured_description?.description_kk??'');
-  else if (code==='formula_structure') inputText(o.text_kk??'');
+  else if (code==='formula_structure') inputText(sourceText(o)??'');
   else if (code==='missing_region') {
     selectField(panel,'missing-type',ui.possible,[['',ui.unsure],...['module','instructional_note','text','table','formula','informative_image','other'].map(t=>[t,nameOf(t)])]);
   } else {
@@ -792,10 +927,11 @@ function issueChanges(ctx,code) {
     if (JSON.stringify(oldValue??null)!==JSON.stringify(newValue??null)) list.push(change(op,target,field,oldValue??null,newValue??null,extra));
   };
   if (['ocr_character','ocr_linebreak','subtask_number_error'].includes(code)) {
-    if (value || cell || o.text_kk!==undefined) put(cell?.id??o.id,'text_kk',originalText(o,cell),value,'replace_value',cell?{table_id:o.id}:{});
+    if (value || cell || sourceText(o)!==undefined) put(cell?.id??o.id,sourceField(cell??o),originalText(o,cell),value,'replace_value',cell?{table_id:o.id}:{});
   } else if (code==='translation_zh') {
     const target=cell?.id??o.id;
-    put(target,'translation_zh',aux(target),value,'replace_auxiliary_translation');
+    const translationField = L.title_zh || translationObject(target)?.text_zh !== undefined ? 'text_zh' : 'translation_zh';
+    put(target,translationField,aux(target),value,'replace_auxiliary_translation');
   } else if (code==='element_type') put(o.id,'type',o.type,field('new-type').value);
   else if (code==='extra_region') list.push(change('remove_region',o.id,'page_refs',o.page_refs,null));
   else if (code==='assignment') put(o.id,'parent_id',o.parent_id,field('new-parent').value,'move_object');
@@ -825,14 +961,14 @@ function issueChanges(ctx,code) {
       }
     }
   } else if (code==='badge') {
-    put(o.id,'text_kk',o.text_kk,value);
+    put(o.id,sourceField(o),sourceText(o),value);
     if (field('new-scope')) put(o.id,'scope_ids',o.scope_ids,[...field('new-scope').selectedOptions].map(opt=>opt.value));
   } else if (code==='instructional_note') {
     if (field('note-badge').value) put(o.id,'instructional_note_badge',o.instructional_note_badge,field('note-badge').value);
-    if (value || o.text_kk!==undefined) put(o.id,'text_kk',o.text_kk,value);
+    if (value || sourceText(o)!==undefined) put(o.id,sourceField(o),sourceText(o),value);
   } else if (code==='table_structure' && cell) {
     const extra={table_id:o.id};
-    put(cell.id,'text_kk',cell.text_kk,value,'replace_table_cell',extra);
+    put(cell.id,sourceField(cell),sourceText(cell),value,'replace_table_cell',extra);
     for (const span of ['rowspan','colspan']) {
       const v=field('new-'+span).value;
       if (v) put(cell.id,span,cell[span],Number(v),'replace_table_cell',extra);
@@ -845,7 +981,7 @@ function issueChanges(ctx,code) {
     }
     if (numerator!==o.fraction.numerator || denominator!==o.fraction.denominator) {
       put(o.id,'fraction',o.fraction,{...o.fraction,numerator,denominator},'replace_formula_layout');
-      put(o.id,'text_kk',o.text_kk,`${numerator}/${denominator}`);
+      put(o.id,sourceField(o),sourceText(o),`${numerator}/${denominator}`);
     }
   } else if (code==='formula_structure' && o.vertical?.layout) {
     let layout;
@@ -865,7 +1001,7 @@ function issueChanges(ctx,code) {
       if (v || key in next) next[key]=v||null;
     }
     put(o.id,'vertical',o.vertical,next,'replace_formula_layout');
-  } else if (code==='formula_structure') put(o.id,'text_kk',o.text_kk,value);
+  } else if (code==='formula_structure') put(o.id,sourceField(o),sourceText(o),value);
   else if (code==='image_relationship') put(o.id,'structured_description.description_kk',o.structured_description?.description_kk,value,'replace_visual_description');
   else if (code==='missing_region') {
     list.push(change('review_missing_region',o.id,'page_refs',null,{pdf_page:pdf,bbox:box??null,possible_type:field('missing-type')?.value||null}));
@@ -885,7 +1021,27 @@ const continuousLabels={
     structurePass:'Құрылым түзетуін растау',pending:'Тексеріліп жатыр',neutral:'',
     historyPending:'Алдыңғы жазбаларды түзетілген мәтінмен салыстырыңыз',detailsLabel:'Пікір',
     contentTotal:'Мазмұн',pageTotal:'Беттің толықтығы',structureTotal:'Құрылымды тексеру',overall:'Тексеру барысы',
-    structurePending:'Құрылымды қайта тексеру',sync:'Түпнұсқамен синхрондау'}
+    structurePending:'Құрылымды қайта тексеру',sync:'Түпнұсқамен синхрондау'},
+  ru:{
+    review: "Проверка по порядку",
+    jump: "Перейти к заданию",
+    toTop: "Наверх",
+    applyFilter: "Применить фильтр",
+    save: "Сохранить",
+    pageReview: "Полнота страницы",
+    structureIssue: "Замечание к структуре",
+    structurePass: "Подтвердить структуру",
+    pending: "Проверяется",
+    neutral: "",
+    historyPending: "Сверьте старую запись с новой версией.",
+    detailsLabel: "Замечание",
+    contentTotal: "Содержание",
+    pageTotal: "Полнота страницы",
+    structureTotal: "Структура",
+    overall: "Ход проверки",
+    structurePending: "Проверить структуру",
+    sync: "Синхронизировать страницу",
+  }
 };
 Object.assign(ui,continuousLabels[lang]);
 const mobile=matchMedia('(max-width:680px)');
@@ -975,7 +1131,7 @@ function updateFeedback(view,o) {
   if (pending) view.feedback.append(node('p',ui.historyPending));
   if (reasons.size) {
     const group=node('div',null,'human-review-reason');
-    group.append(node('strong',local(['人工待审核原因','Қолмен қайта тексеру себебі'])));
+    group.append(node('strong',local(['人工待审核原因','Қолмен қайта тексеру себебі', "Причина дополнительной проверки"])));
     for (const reason of reasons) group.append(node('p',reason));
     view.feedback.append(group);
   }
@@ -1066,7 +1222,7 @@ function renderCard(o,parent) {
         continue;
       }
       if (!exerciseGroup) {
-        const title=local(['练习用数','Жаттығуға берілген сандар']);
+        const title=local(['练习用数','Жаттығуға берілген сандар', "Числа для упражнения"]);
         exerciseGroup=node('div',null,'exercise-inputs');
         exerciseGroup.setAttribute('role','group');
         exerciseGroup.setAttribute('aria-label',title);
@@ -1368,19 +1524,34 @@ window.addEventListener('scroll',()=>{if(narrow())syncScroll();},{passive:true})
 
 const extraLabels={
   zh:{upper:'上行',lower:'下行',operator:'运算符',result:'结果',equivalence:'等值换算',invalidLink:'请检查关联端点。教学支持由说明指向任务。材料引用从使用者指向另一大题、独立材料或同一大题内另一子题的材料。',rowSpan:'跨行数',colSpan:'跨列数'},
-  kk:{upper:'Жоғарғы жол',lower:'Төменгі жол',operator:'Амал таңбасы',result:'Нәтиже',equivalence:'Тең мәнді түрлендіру',invalidLink:'Байланыс нысандарын тексеріңіз. Қолдау ескертпеден тапсырмаға бағытталады. Материалға сілтеме оны пайдаланатын нысаннан басқа тапсырмаға, дербес материалға немесе сол тапсырмадағы басқа тармақтың материалына бағытталады.',rowSpan:'Қамтитын жол саны',colSpan:'Қамтитын баған саны'}
+  kk:{upper:'Жоғарғы жол',lower:'Төменгі жол',operator:'Амал таңбасы',result:'Нәтиже',equivalence:'Тең мәнді түрлендіру',invalidLink:'Байланыс нысандарын тексеріңіз. Қолдау ескертпеден тапсырмаға бағытталады. Материалға сілтеме оны пайдаланатын нысаннан басқа тапсырмаға, дербес материалға немесе сол тапсырмадағы басқа тармақтың материалына бағытталады.',rowSpan:'Қамтитын жол саны',colSpan:'Қамтитын баған саны'},
+  ru:{
+    upper: "Верхняя строка",
+    lower: "Нижняя строка",
+    operator: "Знак действия",
+    result: "Результат",
+    equivalence: "Равносильное преобразование",
+    invalidLink: "Проверьте направление связи.",
+    rowSpan: "Число строк",
+    colSpan: "Число столбцов",
+  }
 };
 Object.assign(ui,extraLabels[lang]);
+if (lang==='zh' && sourceLang==='ru') ui.rawText='俄语原文';
 for (const el of document.querySelectorAll('[data-i]')) el.textContent=ui[el.dataset.i];
 $('title').textContent=L.title_kk;
-$('title').lang='kk';
+$('title').lang=sourceLang;
+const lessonNumber = L.number_as_printed ?? L.number;
 const meta = lang==='zh'
-  ? [D.book.title_kk,`第 ${D.book.grade??''} 年级`,`第 ${D.book.part??''} 册`,`第 ${L.number} 课`]
-  : [D.book.title_kk,`${D.book.grade??''}-сынып`,`${D.book.part??''}-бөлім`,`${L.number}-сабақ`];
+  ? [D.book.title_kk,`第 ${D.book.grade??''} 年级`,`第 ${D.book.part??''} 册`,`第 ${lessonNumber} 课`]
+  : lang==='ru'
+    ? [D.book.title_kk,`${D.book.grade??''} класс`,`Часть ${D.book.part??''}`,`Уроки ${lessonNumber}`]
+    : [D.book.title_kk,`${D.book.grade??''}-сынып`,`${D.book.part??''}-бөлім`,`${lessonNumber}-сабақ`];
 if (D.book.part==null) meta.splice(2,1);
 if (D.book.grade==null) meta.splice(1,1);
 $('course-meta').textContent = [...meta,`PDF ${L.pdf_page_range.join('–')}`].filter(Boolean).join(' · ');
-$('translated-title').textContent=translations.title?[translations.title,translations.theme].filter(Boolean).join(' · '):L.context_kk;
+const chineseTitle = lang==='zh' ? L.title_zh ?? translations.title : undefined;
+$('translated-title').textContent=chineseTitle?[chineseTitle,L.theme_zh ?? translations.theme].filter(Boolean).join(' · '):L.context_kk;
 $('reviewer').setAttribute('aria-label',ui.reviewer);
 optionSet($('page'),D.pages.map(p=>[String(p.pdf_page),`PDF ${p.pdf_page} · ${ui.printed} ${p.printed_page}`]));
 optionSet($('filter'),filterOptions.map(([v,key])=>[v,ui[key]]));

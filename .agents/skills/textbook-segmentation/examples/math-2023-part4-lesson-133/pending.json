@@ -1,0 +1,86 @@
+[
+  {
+    "lesson_label": "133",
+    "question_label": "4",
+    "object_id": "math-2023-grade4-part4:lesson-133:m04:questions",
+    "page_refs": [
+      {
+        "pdf_page": 14,
+        "printed_page": "14",
+        "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+        "bbox": [
+          156,
+          803,
+          862,
+          988
+        ]
+      }
+    ],
+    "reason": "操作指令与追问同段，保留原节点，待核拆分范围。",
+    "code": "mixed_instruction_body",
+    "review_status": "pending_review"
+  },
+  {
+    "lesson_label": "133",
+    "question_label": "4",
+    "object_id": "math-2023-grade4-part4:lesson-133:m04:questions",
+    "page_refs": [
+      {
+        "pdf_page": 14,
+        "printed_page": "14",
+        "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+        "bbox": [
+          156,
+          803,
+          862,
+          988
+        ]
+      }
+    ],
+    "reason": "原书同时使用 88、47 和严格不等式，保留原文和开区间，不推断题面应改。",
+    "code": "strict-endpoints",
+    "review_status": "pending_review"
+  },
+  {
+    "lesson_label": "133",
+    "question_label": "续页页眉",
+    "object_id": "math-2023-grade4-part4:lesson-133:continued-14",
+    "page_refs": [
+      {
+        "pdf_page": 14,
+        "printed_page": "14",
+        "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+        "bbox": [
+          110,
+          81,
+          462,
+          114
+        ]
+      }
+    ],
+    "reason": "本页页眉印为「解双重不等式」，课首页印为「双重不等式」。两处分别照录。",
+    "code": "title-variant",
+    "review_status": "pending_review"
+  },
+  {
+    "lesson_label": "133",
+    "question_label": "课末提示",
+    "object_id": "math-2023-grade4-part4:lesson-133:closing-prompt:text",
+    "page_refs": [
+      {
+        "pdf_page": 15,
+        "printed_page": "15",
+        "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+        "bbox": [
+          726,
+          1150,
+          817,
+          1198
+        ]
+      }
+    ],
+    "reason": "页末提示是否只适用于最后一题，待核。",
+    "code": "scope_unconfirmed",
+    "review_status": "pending_review"
+  }
+]

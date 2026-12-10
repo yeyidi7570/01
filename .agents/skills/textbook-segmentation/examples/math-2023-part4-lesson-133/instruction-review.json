@@ -1,0 +1,52 @@
+[
+  {
+    "base_entry": {
+      "file": "base/KK/grade-4/MATH/textbook-2023/part-4/lesson-133.json",
+      "owner_id": "math-2023-grade4-part4:lesson-133:m06:sub-01",
+      "node_id": "math-2023-grade4-part4:lesson-133:m06:sub-01:prompt",
+      "page_refs": [
+        {
+          "pdf_page": 15,
+          "printed_page": "15",
+          "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+          "bbox": [
+            174,
+            185,
+            834,
+            249
+          ]
+        }
+      ],
+      "reason": "ambiguous_prompt",
+      "text": "Сызбаны дәптеріңе сыз және оны толықтыр. Есеп бойынша теңдеу құр.",
+      "part": 4,
+      "lesson": 133,
+      "index": 101
+    },
+    "status": "role_migrated",
+    "question_label": "6А",
+    "result": {
+      "id": "math-2023-grade4-part4:lesson-133:m06:sub-01:prompt",
+      "parent_id": "math-2023-grade4-part4:lesson-133:m06:sub-01",
+      "type": "text",
+      "role": "instruction",
+      "text_kk": "Сызбаны дәптеріңе сыз және оны толықтыр. Есеп бойынша теңдеу құр.",
+      "text_zh": "把线段图画到练习本上并补全，再根据题意列方程。",
+      "page_refs": [
+        {
+          "pdf_page": 15,
+          "printed_page": "15",
+          "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+          "bbox": [
+            174,
+            185,
+            834,
+            249
+          ]
+        }
+      ],
+      "review_status": "pending_review"
+    },
+    "source_evidence": "原书第15页 6А 题号右侧绿色栏，下面白底为题干和线段图。"
+  }
+]

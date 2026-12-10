@@ -13,7 +13,7 @@ import sys
 import unicodedata
 
 ASSETS = Path(__file__).resolve().parents[1] / 'assets' / 'review'
-FILES = ('content.json', 'review_zh.html', 'review_kk.html')
+SOURCE_LANGUAGES = ('kk', 'ru')
 MAX_BYTES = 100 * 1024 * 1024
 
 
@@ -98,6 +98,16 @@ def validate_vertical_layout(layout, object_id):
 
 
 def selected_lessons(selector, available):
+    aliases = {}
+    for number, entry in available.items():
+        label = str(entry.get('label', number))
+        match = re.fullmatch(r'([0-9]+)(?:\s*[-–—]\s*([0-9]+))?', label)
+        require(match is not None, f'invalid printed lesson label: {label}')
+        first, last = int(match[1]), int(match[2] or match[1])
+        require(0 < first == number <= last, f'label does not match lesson start: {label}')
+        for printed in range(first, last + 1):
+            require(printed not in aliases, f'overlapping printed lesson number: {printed}')
+            aliases[printed] = number
     if selector == 'all':
         require(bool(available), 'all requires --catalog with confirmed boundaries')
         return sorted(available)
@@ -108,10 +118,10 @@ def selected_lessons(selector, available):
         first, last = int(match[1]), int(match[2] or match[1])
         require(0 < first <= last, f'invalid lesson range: {part}')
         if available:
-            require(last-first+1 <= len(available), f'lesson range outside catalog: {part}')
+            require(last-first+1 <= len(aliases), f'lesson range outside catalog: {part}')
         numbers.update(range(first, last + 1))
-    require(not available or numbers <= available.keys(), 'some selected lessons are outside the catalog')
-    return sorted(numbers)
+    require(not available or numbers <= aliases.keys(), 'some selected lessons are outside the catalog')
+    return sorted({aliases.get(number, number) for number in numbers})
 
 
 def catalog(path):
@@ -145,7 +155,8 @@ def plan(args):
         slug = f'lesson_{n:03}'
         dst = book / '01_segmentation' / slug
         review = book / '02_segmentation_review' / slug
-        present = [name for name in FILES if (dst / name).is_file()]
+        present = [name for name in ('content.json','review_zh.html','review_kk.html','review_ru.html')
+                   if (dst / name).is_file()]
         state = 'rerun_candidate' if args.rerun and present else 'inspect_existing' if present else 'new'
         results.append(dict(lesson=slug, path=str(dst), action=state, existing_files=present,
                             boundary=known.get(n), feedback={str(p.relative_to(book)):sha(p)
@@ -155,9 +166,12 @@ def plan(args):
 
 def validate_content(data, *, allow_legacy_material_links=False):
     lesson = data['lesson']
+    source = source_language(data)
     require(data['data_version'] and data['book']['id'] and data['book']['title_kk']
             and lesson['id'] and lesson['title_kk'] and integer(lesson['number']) and lesson['number'] > 0,
             'missing book, Lesson or version metadata')
+    if 'title_zh' in lesson:
+        require(isinstance(lesson['title_zh'], str) and lesson['title_zh'].strip(), 'invalid Chinese Lesson title')
     require(data['review_status'] == lesson['review_status'] == 'pending_review',
             'initial segmentation must be pending_review')
     require(lesson['boundary_evidence'] and data['source'] and lesson['units'],
@@ -183,6 +197,8 @@ def validate_content(data, *, allow_legacy_material_links=False):
     def register(obj):
         key = obj['id']
         require(isinstance(key,str) and key and key not in ids, f'duplicate or missing object ID: {key!r}')
+        if 'text_zh' in obj:
+            require(isinstance(obj['text_zh'], str), f'invalid Chinese translation: {key}')
         ids[key] = obj
 
     def location(ref):
@@ -207,6 +223,7 @@ def validate_content(data, *, allow_legacy_material_links=False):
             for ref in o['page_refs']:
                 location(ref)
             kind = o['type']
+            original_text = o.get(f'text_{source}', o.get('text_kk', ''))
             item_owner = o['id'] if kind in ('module', 'instructional_note') else owner
             item_subtask = o['id'] if kind == 'subtask' else subtask
             unit_owners[o['id']] = item_owner
@@ -215,10 +232,10 @@ def validate_content(data, *, allow_legacy_material_links=False):
                 require(parent==lesson['id'] and o['instructional_note_badge'] in note_badges, f'invalid Note: {o["id"]}')
             if kind == 'module_badge' and o.get('badge_origin')=='lesson_inherited':
                 is_self_check = lesson['title_kk'].strip().upper()=='ӨЗІҢДІ ТЕКСЕР' or lesson.get('self_check') is True
-                require(is_self_check and o.get('text_kk','').strip().upper()=='ӨЗІҢДІ ТЕКСЕР',
+                require(is_self_check and original_text.strip().upper()=='ӨЗІҢДІ ТЕКСЕР',
                         f'unjustified inherited Badge: {o["id"]}')
             if kind == 'subtask_number':
-                text = o['text_kk'].strip()
+                text = original_text.strip()
                 letters = [c for c in text if c.isalpha()]
                 require(all('CYRILLIC' in unicodedata.name(c, '') for c in letters)
                         and (all(c.isupper() for c in letters)
@@ -229,12 +246,12 @@ def validate_content(data, *, allow_legacy_material_links=False):
             vertical = o.get('vertical') or {}
             if 'fraction' in o:
                 fraction = o['fraction']
-                require(kind == 'formula' and not vertical and o.get('text_kk')
+                require(kind == 'formula' and not vertical and original_text
                         and isinstance(fraction,dict) and fraction.get('notation') == 'stacked'
                         and integer(fraction.get('numerator')) and integer(fraction.get('denominator'))
                         and fraction['denominator'] > 0, f'invalid stacked fraction: {o["id"]}')
             if 'layout' in vertical:
-                require(kind == 'formula' and o.get('text_kk') and o.get('crop_asset_id'),
+                require(kind == 'formula' and original_text and o.get('crop_asset_id'),
                         f'vertical grid needs a transcription and reference crop: {o["id"]}')
                 validate_vertical_layout(vertical['layout'], o['id'])
             sequence=o.get('worked_sequence')
@@ -394,7 +411,7 @@ def validate_review_history(data, ids, history):
                 and record['object_id'] in permitted.get(record['data_version'], ())
                 and all(record[key] == history[key] for key in ('textbook_id','lesson_id','schema_version'))
                 and record['status'] in ('approved','issue','unable_to_verify')
-                and record['interface_language'] in ('zh','kk')
+                and record['interface_language'] in ('zh', *SOURCE_LANGUAGES)
                 and record['review_scope'] in ('textbook','auxiliary_translation','page_omission')
                 and all(isinstance(record[key], list) for key in ('supersedes','changes','source_locations')),
                 f'invalid prior review record: {record_id}')
@@ -422,11 +439,23 @@ def validate_current_review(data, ids, package):
         seen.add(record_id)
 
 
+def source_language(data):
+    language = data['book'].get('language', 'kk')
+    require(isinstance(language, str), 'reviewer language must be a language tag')
+    primary = language.split('-', 1)[0].lower()
+    require(primary in SOURCE_LANGUAGES, f'unsupported reviewer language: {language}')
+    return primary
+
+
+def package_file(directory, name):
+    path = directory / name
+    require(path.is_file() and 0 < path.stat().st_size <= MAX_BYTES,
+            f'missing, empty or oversized file: {path}')
+    return path
+
+
 def read_package(directory, allow_legacy=False, *, allow_legacy_material_links=False):
-    for name in FILES:
-        p=directory/name
-        require(p.is_file() and 0 < p.stat().st_size <= MAX_BYTES, f'missing, empty or oversized file: {p}')
-    raw=(directory/'content.json').read_bytes()
+    raw=package_file(directory, 'content.json').read_bytes()
     data=json.loads(raw)
     ids, asset_ids=validate_content(data,allow_legacy_material_links=allow_legacy_material_links)
     slug=f'lesson_{data["lesson"]["number"]:03}'
@@ -434,8 +463,12 @@ def read_package(directory, allow_legacy=False, *, allow_legacy_material_links=F
         require(directory.name==slug, f'folder name must be {slug}')
     paired={}
     editions={}
-    for lang in ('zh','kk'):
-        existing=(directory/f'review_{lang}.html').read_text(encoding='utf-8')
+    source = source_language(data)
+    edition = source
+    if allow_legacy and source == 'ru' and not (directory/'review_ru.html').exists():
+        edition = 'kk'
+    for lang in ('zh', edition):
+        existing=package_file(directory, f'review_{lang}.html').read_text(encoding='utf-8')
         html=ReviewHTML(existing)
         require(html.lang==lang and html.csp and "default-src 'none'" in html.csp, f'invalid offline shell: {lang}')
         require(allow_legacy or {'cards','review-scroll'} <= html.ids, f'continuous reviewer missing: {lang}')
@@ -459,10 +492,10 @@ def read_package(directory, allow_legacy=False, *, allow_legacy_material_links=F
         validate_current_review(data,ids,current)
         behavior=(assets,html.sections['script'],html.sections['style'],prior,current)
         aux=json.loads(html.sections['translations'])
-        require(lang=='zh' or not aux, 'Kazakh page must not depend on Chinese translations')
+        require(lang=='zh' or not aux, 'source-language page must not depend on Chinese translations')
         paired[lang]=behavior
         editions[lang]=(existing,aux)
-    require(paired['zh']==paired['kk'], 'both editions must embed identical assets and logic')
+    require(paired['zh']==paired[edition], 'both editions must embed identical assets and logic')
     stats=dict(lesson_id=data['lesson']['id'], objects=len(ids), assets=len(asset_ids),
                 notes=sum(o.get('type')=='instructional_note' for o in ids.values()),
                 modules=sum(o.get('type')=='module' for o in ids.values()),
@@ -485,15 +518,20 @@ def render(args):
     raw=args.content.read_bytes()
     data=json.loads(raw)
     ids,_=validate_content(data)
-    translations=read(args.translations)
+    translations=read(args.translations) if args.translations else {}
     permitted=set(ids)
     permitted.update(o['id'] for o in data['ocr_suggestions'])
     permitted.update(f'{o["id"]}#worked_sequence' for o in ids.values() if o.get('worked_sequence'))
     permitted.update(f'{o["id"]}#{flag["code"]}' for o in ids.values() for flag in o.get('review_flags',[]))
-    require(translations.get('title') and isinstance(translations['objects'],dict)
-            and set(translations['objects']) <= permitted
-            and all(isinstance(s,str) and s.strip() for s in translations['objects'].values()),
-            'invalid Chinese auxiliary translations or unknown object IDs')
+    if args.translations:
+        require(translations.get('title') and isinstance(translations.get('objects'),dict)
+                and set(translations['objects']) <= permitted
+                and all(isinstance(s,str) and s.strip() for s in translations['objects'].values()),
+                'invalid Chinese auxiliary translations or unknown object IDs')
+    else:
+        lesson = data['lesson']
+        require(lesson.get('title_zh') or lesson.get('review_flags'),
+                'include the Chinese Lesson title in content.json or flag the unresolved title')
     prior=read(args.prior_review) if args.prior_review else None
     validate_review_history(data,ids,prior)
     if args.prior_review:
@@ -522,7 +560,7 @@ def render(args):
                 im=im.convert('RGB')
             im.save(stream,format='PNG',optimize=True)
             images[id_]=embed('PNG',stream.getvalue())
-    pages=review_pages(data,images,{'zh':translations,'kk':{}},prior)
+    pages=review_pages(data,images,translations,prior)
     print(json.dumps(write_package(args.output,raw,pages),ensure_ascii=False))
 
 
@@ -534,8 +572,9 @@ def review_pages(data, images, translations, prior, current=None):
     for key in (*fields,'LANG','TITLE','AUX'):
         require(html.count(f'@@{key}@@')==1, f'bad template marker: {key}')
     pages={}
-    for lang in ('zh','kk'):
-        values=dict(fields,LANG=lang,TITLE=escape(data['lesson']['title_kk']),AUX=script_json(translations[lang]))
+    for lang in ('zh', source_language(data)):
+        values=dict(fields,LANG=lang,TITLE=escape(data['lesson']['title_kk']),
+                    AUX=script_json(translations if lang == 'zh' else {}))
         pages[lang]=re.sub(r'@@([A-Z]+)@@',lambda m:values[m[1]],html)
     return pages
 
@@ -555,8 +594,8 @@ def refresh_review(args):
         current=read(args.current_review)
         ids,_=validate_content(data)
         validate_current_review(data,ids,current)
-    pages=review_pages(data,images,{lang:edition[1] for lang,edition in editions.items()},prior,current)
-    current=all(pages[lang]==edition[0] for lang,edition in editions.items())
+    pages=review_pages(data,images,editions['zh'][1],prior,current)
+    current=pages=={lang:edition[0] for lang,edition in editions.items()}
     if current:
         action='current'
     elif args.output:
@@ -593,8 +632,9 @@ def main():
     p.add_argument('--catalog',type=Path)
     p.add_argument('--rerun',action='store_true')
     r=sub.add_parser('render',help='render three artifacts to a new staging directory from confirmed input data')
-    for name in ('content','scans','translations','output'):
+    for name in ('content','scans','output'):
         r.add_argument(f'--{name}',type=Path,required=True)
+    r.add_argument('--translations',type=Path,help='auxiliary translations for an archived package')
     r.add_argument('--prior-review',type=Path,help='unchanged submission for a revised Lesson')
     u=sub.add_parser('refresh-review',help='inspect or stage current review HTML from the archived package')
     u.add_argument('--lesson-dir',type=Path,required=True)

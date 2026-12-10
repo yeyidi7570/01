@@ -1,0 +1,47 @@
+{
+  "lesson_id": "math-2023-grade4-part4:lesson-133",
+  "data_version": "v4.1-p4-l133-base-review-1",
+  "objects": 98,
+  "instructions": 12,
+  "pending_items": 4,
+  "translation_originals_verified": 1,
+  "review_status": "pending_review",
+  "status": "passed",
+  "structure": {
+    "lesson_id": "math-2023-grade4-part4:lesson-133",
+    "objects": 98,
+    "assets": 21,
+    "notes": 0,
+    "modules": 9,
+    "ocr_suggestions": 0
+  },
+  "source_and_object_parity": {
+    "stable_content_objects": 95,
+    "matched_source_scans": 3,
+    "matched_original_crops": 18,
+    "preserved": [
+      "parent_id",
+      "type",
+      "page_refs",
+      "content_order",
+      "review_status",
+      "crop_asset_id",
+      "text_kk",
+      "translation_status",
+      "teaching_links"
+    ],
+    "status": "passed"
+  },
+  "offline_review": {
+    "languages": [
+      "zh",
+      "kk"
+    ],
+    "status": "passed",
+    "checks": [
+      "6А instruction, statement and figure order",
+      "original scans and crop loading",
+      "feedback pins the same object ID and page"
+    ]
+  }
+}

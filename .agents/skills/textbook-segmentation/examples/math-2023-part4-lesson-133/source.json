@@ -1,0 +1,274 @@
+{
+  "book_id": "math-2023-grade4-part4",
+  "translation_storage": "inline",
+  "translation_origin": "reference",
+  "base_contract_commit": "9dc64c0307f713f6ac1a25125d8d8df6a0bb9c4f",
+  "source_release": "math-2023-kk-grade4-part4-v4.1",
+  "source_archive_sha256": "339eddc5d8fb7b2c08f08fecbfbe10f8481db08dc3eeb6347ad5cd8d40e132cd",
+  "source_content": {
+    "path": "structured_textbooks/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП/01_segmentation/lesson_133/content.json",
+    "sha256": "e0f80e5bc992797a299bbfd701f4585cb998e306429593ff1769f06f4581adbf",
+    "data_version": "v4.1-p4-l133-initial"
+  },
+  "translation_originals": [
+    {
+      "path": "translations/original-zh.json",
+      "source_path": "translations/lesson_133-zh.json",
+      "sha256": "701afa17316b4f4f0d1f75fef11f05e3dde7bb0507260bbd270adea647d9ac76"
+    }
+  ],
+  "source_pages": [
+    {
+      "path": "source-pages/pdf-013.png",
+      "source_repo_path": "wiki-data/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_数据/来源/页面原图/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_页013_原图.png",
+      "sha256": "1e86a294777edd916a9d5ab0feb837a22eb5c2cf1a581dea81d3b4f61c0350f9"
+    },
+    {
+      "path": "source-pages/pdf-014.png",
+      "source_repo_path": "wiki-data/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_数据/来源/页面原图/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_页014_原图.png",
+      "sha256": "33b52401095bc98b2260f876e8a40ec7f5d48dd281d1cdaedf472bf95187c2ce"
+    },
+    {
+      "path": "source-pages/pdf-015.png",
+      "source_repo_path": "wiki-data/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_数据/来源/页面原图/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_页015_原图.png",
+      "sha256": "5b433306b57beb33adc5bb37b6b2ddf1744c03ba19865a4b97f03dfe18a39946"
+    }
+  ],
+  "crop_assets": {
+    "math-2023-grade4-part4:lesson-133:m01:answer-table:crop": {
+      "path": "assets/lesson_133/crop-001.png",
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        86,
+        804,
+        877,
+        897
+      ],
+      "sha256": "baaeb73e646e23cc78b2eb943369271020cc3aedec981df7eb3a980dbfb3eabb"
+    },
+    "math-2023-grade4-part4:lesson-133:m01:expression-cards:crop": {
+      "path": "assets/lesson_133/crop-002.png",
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        129,
+        438,
+        671,
+        789
+      ],
+      "sha256": "5091f36d2fb98ecc07fb5d8e065dcbeb884d75759770f77a795a3fab1dcc40e8"
+    },
+    "math-2023-grade4-part4:lesson-133:m01:number:crop": {
+      "path": "assets/lesson_133/crop-003.png",
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        121,
+        353,
+        146,
+        387
+      ],
+      "sha256": "f586f3d8e815152922ff4f4b1b555dd71fb9f2d89aad5f0c1c100eb25994ae89"
+    },
+    "math-2023-grade4-part4:lesson-133:m01:telescope:crop": {
+      "path": "assets/lesson_133/crop-004.png",
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        704,
+        431,
+        868,
+        785
+      ],
+      "sha256": "2a4cdc0d5a43cfcd4a153ff4721681bacfaa897b0d920c501e0c5f9b69f46ccc"
+    },
+    "math-2023-grade4-part4:lesson-133:m02:grid-number-ray:crop": {
+      "path": "assets/lesson_133/crop-005.png",
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        288,
+        1203,
+        694,
+        1298
+      ],
+      "sha256": "591b5a9eac2216b046975e5cd2342d88cdbb1853b5d0ffd2b318e5bb234d4bd1"
+    },
+    "math-2023-grade4-part4:lesson-133:m02:number:crop": {
+      "path": "assets/lesson_133/crop-006.png",
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        121,
+        966,
+        146,
+        1000
+      ],
+      "sha256": "148b75add8339c143f01e7d6e60e297200f5367092bd960c134a71911b5fd0f9"
+    },
+    "math-2023-grade4-part4:lesson-133:m03:number:crop": {
+      "path": "assets/lesson_133/crop-007.png",
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        150,
+        199,
+        175,
+        232
+      ],
+      "sha256": "8cbd1dfdd0bba44d70a8e6439bc7aabdba8b2452c053a733ee5644627835dd51"
+    },
+    "math-2023-grade4-part4:lesson-133:m04:number-ray:crop": {
+      "path": "assets/lesson_133/crop-008.png",
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        155,
+        1022,
+        873,
+        1080
+      ],
+      "sha256": "d19b1dccde7c89a7e169ba615934aa3a96903a1c973e7d336b2899295cf68a64"
+    },
+    "math-2023-grade4-part4:lesson-133:m04:number:crop": {
+      "path": "assets/lesson_133/crop-009.png",
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        150,
+        493,
+        175,
+        526
+      ],
+      "sha256": "db8ce279d1a33546b3e974c0b826d4f7b5b18bfaf30e6e0fc7370cc4fc1b875d"
+    },
+    "math-2023-grade4-part4:lesson-133:m04:planetarium:crop": {
+      "path": "assets/lesson_133/crop-010.png",
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        455,
+        841,
+        866,
+        1002
+      ],
+      "sha256": "8ebc1b026ee9a3a0e6ba11e042e039d661ed93267faed035c667ece8c84f6e23"
+    },
+    "math-2023-grade4-part4:lesson-133:m05:number:crop": {
+      "path": "assets/lesson_133/crop-011.png",
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        150,
+        1142,
+        175,
+        1175
+      ],
+      "sha256": "e9b86585305007cd5884cfa5ab5a7d75a8d68c10ebf6672db0c93b7060e3951b"
+    },
+    "math-2023-grade4-part4:lesson-133:m06:number:crop": {
+      "path": "assets/lesson_133/crop-012.png",
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        111,
+        198,
+        156,
+        233
+      ],
+      "sha256": "a25fd88099893f381ce3bb12affb5042cefb219d80482d72602a2e8edf3501e1"
+    },
+    "math-2023-grade4-part4:lesson-133:m06:sub-01:number:crop": {
+      "path": "assets/lesson_133/crop-013.png",
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        111,
+        198,
+        156,
+        233
+      ],
+      "sha256": "a25fd88099893f381ce3bb12affb5042cefb219d80482d72602a2e8edf3501e1"
+    },
+    "math-2023-grade4-part4:lesson-133:m06:sub-01:route:crop": {
+      "path": "assets/lesson_133/crop-014.png",
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        251,
+        423,
+        756,
+        549
+      ],
+      "sha256": "c88b467318311fc0877b025cc3579fcdb72da4803c2fc39080a27f7b07d7b055"
+    },
+    "math-2023-grade4-part4:lesson-133:m06:sub-02:number:crop": {
+      "path": "assets/lesson_133/crop-015.png",
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        109,
+        611,
+        158,
+        646
+      ],
+      "sha256": "fb49d4fe7134deb38b6e7371fe23c9650b4db0aa69f9c0ee1fa7f1aed89a1ff7"
+    },
+    "math-2023-grade4-part4:lesson-133:m07:number:crop": {
+      "path": "assets/lesson_133/crop-016.png",
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        121,
+        710,
+        146,
+        743
+      ],
+      "sha256": "0771e4e48be39d972539f9f06c8b8145be1340de6ccaa942142142e9551a7449"
+    },
+    "math-2023-grade4-part4:lesson-133:m08:number:crop": {
+      "path": "assets/lesson_133/crop-017.png",
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        123,
+        885,
+        144,
+        910
+      ],
+      "sha256": "090eb6e92cbaa9d4d48fd63041ac4eafef6b5ebcfd58260079dd3edb9cd9759c"
+    },
+    "math-2023-grade4-part4:lesson-133:m09:number:crop": {
+      "path": "assets/lesson_133/crop-018.png",
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        121,
+        1176,
+        146,
+        1210
+      ],
+      "sha256": "2eef38c8222a5551c2395befb0955760d299a16a42a6f844f5d058dbe466bdb2"
+    }
+  },
+  "review_status": "pending_review"
+}

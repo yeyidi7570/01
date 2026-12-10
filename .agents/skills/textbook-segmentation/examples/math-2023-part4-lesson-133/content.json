@@ -1,0 +1,3520 @@
+{
+  "schema_version": "textbook-lesson/4.0",
+  "data_version": "v4.1-p4-l133-base-review-1",
+  "review_status": "pending_review",
+  "coordinate_system": {
+    "origin": "top-left",
+    "unit": "source_scan_pixel",
+    "bbox_format": "[x0,y0,x1,y1]",
+    "page_number_base": 1
+  },
+  "book": {
+    "id": "math-2023-grade4-part4",
+    "title_kk": "Математика",
+    "grade": 4,
+    "part": 4,
+    "year": 2023,
+    "language": "kk-Cyrl",
+    "publisher_kk": "АЛМАТЫКІТАП БАСПАСЫ",
+    "authors_kk": [
+      "Ә. Б. Ақпаева",
+      "Л. А. Лебедева",
+      "М. Ж. Мыңжасарова",
+      "Т. В. Лихобабенко"
+    ]
+  },
+  "source": {
+    "repository": "yeyidi7570/01",
+    "revision": "09fee436ad226d2ac53116ee1dae149e69348a32",
+    "original_pdf": {
+      "path": "wiki-data/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_数据/来源/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП.pdf",
+      "sha256": "c75a1f3e2c07104689fe21ed0fa2fbbf240c40dd5de3d03cd496d7c53518bd84"
+    },
+    "corrected_pdf": {
+      "path": "数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_OCR.pdf",
+      "sha256": "e89514adfab2dc8836e21d45f5717720ae26c3097b31d4d6cf201dc69d5c4d43"
+    },
+    "wiki_path": "wiki-data/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_数据/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_Wiki.json",
+    "content_authority": "original_scan",
+    "transcription_method": "scan_checked_with_existing_ocr_as_evidence"
+  },
+  "schema_rules": {
+    "instructional_note_badges": [
+      "ЕСІҢДЕ САҚТА!",
+      "ОСЫЛАЙ ТАЛДА!",
+      "КАЛЬКУЛЯТОР"
+    ],
+    "teaching_link_types": [
+      "supports",
+      "uses_as_material"
+    ]
+  },
+  "lesson": {
+    "id": "math-2023-grade4-part4:lesson-133",
+    "parent_id": "math-2023-grade4-part4",
+    "number": 133,
+    "printed_label": "133",
+    "title_kk": "Қос теңсіздіктер",
+    "context_kk": "Астрономия",
+    "review_status": "pending_review",
+    "pdf_page_range": [
+      13,
+      15
+    ],
+    "printed_page_range": [
+      "13",
+      "15"
+    ],
+    "boundary_evidence": {
+      "contents": {
+        "pdf_page": 143,
+        "printed_page": "143",
+        "lesson_start": 13,
+        "next_lesson_start": 16
+      },
+      "headers": {
+        "start_page": 13,
+        "continuation_headers": [
+          14
+        ],
+        "theme_continuation_pages": [
+          15
+        ],
+        "next_lesson_number": 134,
+        "next_lesson_page": 16
+      },
+      "catalog": {
+        "contents_pdf_page": 143,
+        "opening_page": 13,
+        "opening_header_evidence": "original_scan_visually_checked"
+      }
+    },
+    "units": [
+      {
+        "id": "math-2023-grade4-part4:lesson-133:header",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "other",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 13,
+            "printed_page": "13",
+            "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+            "bbox": [
+              25,
+              51,
+              981,
+              321
+            ]
+          }
+        ],
+        "role": "lesson_header",
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:header:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:header",
+            "type": "other",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  31,
+                  70,
+                  114,
+                  140
+                ]
+              }
+            ],
+            "role": "lesson_number",
+            "ocr_evidence": [
+              {
+                "line_id": "1",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l1",
+                "raw": "133",
+                "existing_corrected": "133"
+              },
+              {
+                "line_id": "4",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l4",
+                "raw": "СAБAK",
+                "existing_corrected": "САБАҚ"
+              }
+            ],
+            "text_kk": "133 САБАҚ",
+            "text_zh": "第133课"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:header:title",
+            "parent_id": "math-2023-grade4-part4:lesson-133:header",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  137,
+                  65,
+                  372,
+                  100
+                ]
+              }
+            ],
+            "role": "lesson_title",
+            "ocr_evidence": [
+              {
+                "line_id": "2",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l2",
+                "raw": "Қос теңсіздіктер",
+                "existing_corrected": "Қос теңсіздіктер"
+              }
+            ],
+            "text_kk": "Қос теңсіздіктер",
+            "text_zh": "双重不等式"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:header:theme",
+            "parent_id": "math-2023-grade4-part4:lesson-133:header",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  135,
+                  103,
+                  264,
+                  130
+                ]
+              }
+            ],
+            "role": "theme",
+            "ocr_evidence": [
+              {
+                "line_id": "3",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l3",
+                "raw": "Астрономия",
+                "existing_corrected": "Астрономия"
+              }
+            ],
+            "text_kk": "Астрономия",
+            "text_zh": "天文学"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:header:goal-badge",
+            "parent_id": "math-2023-grade4-part4:lesson-133:header",
+            "type": "other",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  256,
+                  186,
+                  362,
+                  207
+                ]
+              }
+            ],
+            "role": "lesson_goal_label",
+            "ocr_evidence": [
+              {
+                "line_id": "6",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l6",
+                "raw": "ПЫСЫКТАУ",
+                "existing_corrected": "ПЫСЫҚТАУ"
+              }
+            ],
+            "text_kk": "ПЫСЫҚТАУ",
+            "text_zh": "巩固"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:header:goal",
+            "parent_id": "math-2023-grade4-part4:lesson-133:header",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  116,
+                  212,
+                  504,
+                  277
+                ]
+              }
+            ],
+            "role": "lesson_goal",
+            "ocr_evidence": [
+              {
+                "line_id": "8",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l8",
+                "raw": "Қос теңсіздіктердің шешімдер",
+                "existing_corrected": "Қос теңсіздіктердің шешімдер"
+              },
+              {
+                "line_id": "10",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l10",
+                "raw": "жиынын табасың.",
+                "existing_corrected": "жиынын табасың."
+              }
+            ],
+            "text_kk": "Қос теңсіздіктердің шешімдер жиынын табасың.",
+            "text_zh": "你将求出双重不等式的解集。"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:header:algorithm-caption",
+            "parent_id": "math-2023-grade4-part4:lesson-133:header",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  736,
+                  174,
+                  940,
+                  252
+                ]
+              }
+            ],
+            "role": "lesson_illustration_label",
+            "ocr_evidence": [
+              {
+                "line_id": "5",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l5",
+                "raw": "КОС ТЕҲСІЗДІК,",
+                "existing_corrected": "ҚОС ТЕҢСІЗДІК,"
+              },
+              {
+                "line_id": "7",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l7",
+                "raw": "ШЕШИМДЕР ЖИЫНЫ,",
+                "existing_corrected": "ШЕШІМДЕР ЖИЫНЫ,"
+              },
+              {
+                "line_id": "9",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l9",
+                "raw": "САН СЭУЛЕСИ",
+                "existing_corrected": "САН СӘУЛЕСІ"
+              }
+            ],
+            "text_kk": "ҚОС ТЕҢСІЗДІК, ШЕШІМДЕР ЖИЫНЫ, САН СӘУЛЕСІ",
+            "text_zh": "双重不等式、解集、数轴射线"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:header:number",
+          "math-2023-grade4-part4:lesson-133:header:title",
+          "math-2023-grade4-part4:lesson-133:header:theme",
+          "math-2023-grade4-part4:lesson-133:header:goal-badge",
+          "math-2023-grade4-part4:lesson-133:header:goal",
+          "math-2023-grade4-part4:lesson-133:header:algorithm-caption"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m01",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 13,
+            "printed_page": "13",
+            "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+            "bbox": [
+              84,
+              322,
+              881,
+              901
+            ]
+          }
+        ],
+        "module_number": 1,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m01:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m01",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  121,
+                  353,
+                  146,
+                  387
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "a0",
+                "wiki_line_id": "math-2023-grade4-part4:p013:la0",
+                "raw": null,
+                "existing_corrected": "1"
+              }
+            ],
+            "text_kk": "1",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m01:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m01:prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m01",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  174,
+                  342,
+                  834,
+                  401
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "11",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l11",
+                "raw": "Калькулятордың көмегімен есептеп, қандай сөз шығаты-",
+                "existing_corrected": "Калькулятордың көмегімен есептеп, қандай сөз шығаты-"
+              },
+              {
+                "line_id": "12",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l12",
+                "raw": "нын анықта.",
+                "existing_corrected": "нын анықта."
+              }
+            ],
+            "text_kk": "Калькулятордың көмегімен есептеп, қандай сөз шығатынын анықта.",
+            "text_zh": "用计算器计算，再找出得到的词。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m01:expression-cards",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m01",
+            "type": "informative_image",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  129,
+                  438,
+                  671,
+                  789
+                ]
+              }
+            ],
+            "structured_description": {
+              "layout": "matching_rows",
+              "description_kk": "Әріптер мен өрнектер төрт қатарға орналасқан.",
+              "rows": [
+                [
+                  {
+                    "label_kk": "Т",
+                    "quantity_kk": "6 876 · 5 768"
+                  },
+                  {
+                    "label_kk": "С",
+                    "quantity_kk": "1 103 660 : 1 588"
+                  }
+                ],
+                [
+                  {
+                    "label_kk": "К",
+                    "quantity_kk": "45 188 000 : 69 520"
+                  },
+                  {
+                    "label_kk": "Е",
+                    "quantity_kk": "9 876 · 567"
+                  }
+                ],
+                [
+                  {
+                    "label_kk": "Е",
+                    "quantity_kk": "65 009 · 54"
+                  },
+                  {
+                    "label_kk": "Л",
+                    "quantity_kk": "609 · 560 987"
+                  }
+                ],
+                [
+                  {
+                    "label_kk": "П",
+                    "quantity_kk": "1 037 232 : 10 584"
+                  },
+                  {
+                    "label_kk": "О",
+                    "quantity_kk": "8 351 304 : 9 802"
+                  }
+                ]
+              ]
+            },
+            "ocr_evidence": [
+              {
+                "line_id": "13",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l13",
+                "raw": "T",
+                "existing_corrected": "T"
+              },
+              {
+                "line_id": "14",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l14",
+                "raw": "С",
+                "existing_corrected": "С"
+              },
+              {
+                "line_id": "15",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l15",
+                "raw": "6 876 · 5 768",
+                "existing_corrected": "6 876 · 5 768"
+              },
+              {
+                "line_id": "16",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l16",
+                "raw": "1103 660:1 588",
+                "existing_corrected": "1 103 660 : 1 588"
+              },
+              {
+                "line_id": "17",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l17",
+                "raw": "к",
+                "existing_corrected": "К"
+              },
+              {
+                "line_id": "18",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l18",
+                "raw": "E",
+                "existing_corrected": "E"
+              },
+              {
+                "line_id": "19",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l19",
+                "raw": "45 188 000 : 69 520",
+                "existing_corrected": "45 188 000 : 69 520"
+              },
+              {
+                "line_id": "20",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l20",
+                "raw": "9 876 · 567",
+                "existing_corrected": "9 876 · 567"
+              },
+              {
+                "line_id": "21",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l21",
+                "raw": "E",
+                "existing_corrected": "Е"
+              },
+              {
+                "line_id": "22",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l22",
+                "raw": "л",
+                "existing_corrected": "Л"
+              },
+              {
+                "line_id": "23",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l23",
+                "raw": "65 009 · 54",
+                "existing_corrected": "65 009 · 54"
+              },
+              {
+                "line_id": "24",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l24",
+                "raw": "609 · 560 987",
+                "existing_corrected": "609 · 560 987"
+              },
+              {
+                "line_id": "25",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l25",
+                "raw": "П",
+                "existing_corrected": "П"
+              },
+              {
+                "line_id": "26",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l26",
+                "raw": "1 037 232 : 10 584",
+                "existing_corrected": "1 037 232 : 10 584"
+              },
+              {
+                "line_id": "27",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l27",
+                "raw": "8 351 304 : 9 802",
+                "existing_corrected": "8 351 304 : 9 802"
+              },
+              {
+                "line_id": "a1",
+                "wiki_line_id": "math-2023-grade4-part4:p013:la1",
+                "raw": null,
+                "existing_corrected": "О"
+              }
+            ],
+            "text_kk": "",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m01:expression-cards:crop",
+            "text_zh": "八张算式卡的字母和运算照原书。两张「Е」各自对应不同算式。"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m01:telescope",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m01",
+            "type": "informative_image",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  704,
+                  431,
+                  868,
+                  785
+                ]
+              }
+            ],
+            "structured_description": {
+              "description_kk": "Үштағандағы телескоп."
+            },
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m01:telescope:crop",
+            "text_zh": "原书中的三脚架望远镜。"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m01:answer-table",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m01",
+            "type": "table",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  86,
+                  804,
+                  877,
+                  897
+                ]
+              }
+            ],
+            "row_count": 2,
+            "column_count": 8,
+            "header_rows": [
+              0
+            ],
+            "cells": [
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r1-c1",
+                "row": 0,
+                "column": 0,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": true,
+                "text_kk": "39 660 768",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      86,
+                      804,
+                      227,
+                      854
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r1-c2",
+                "row": 0,
+                "column": 1,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": true,
+                "text_kk": "5 599 692",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      227,
+                      804,
+                      352,
+                      854
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r1-c3",
+                "row": 0,
+                "column": 2,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": true,
+                "text_kk": "341 641 083",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      352,
+                      804,
+                      508,
+                      854
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r1-c4",
+                "row": 0,
+                "column": 3,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": true,
+                "text_kk": "3 510 486",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      508,
+                      804,
+                      641,
+                      854
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r1-c5",
+                "row": 0,
+                "column": 4,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": true,
+                "text_kk": "695",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      641,
+                      804,
+                      700,
+                      854
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r1-c6",
+                "row": 0,
+                "column": 5,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": true,
+                "text_kk": "650",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      700,
+                      804,
+                      766,
+                      854
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r1-c7",
+                "row": 0,
+                "column": 6,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": true,
+                "text_kk": "852",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      766,
+                      804,
+                      824,
+                      854
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r1-c8",
+                "row": 0,
+                "column": 7,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": true,
+                "text_kk": "98",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      824,
+                      804,
+                      877,
+                      854
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r2-c1",
+                "row": 1,
+                "column": 0,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": false,
+                "text_kk": "",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      86,
+                      854,
+                      227,
+                      897
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r2-c2",
+                "row": 1,
+                "column": 1,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": false,
+                "text_kk": "",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      227,
+                      854,
+                      352,
+                      897
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r2-c3",
+                "row": 1,
+                "column": 2,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": false,
+                "text_kk": "",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      352,
+                      854,
+                      508,
+                      897
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r2-c4",
+                "row": 1,
+                "column": 3,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": false,
+                "text_kk": "",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      508,
+                      854,
+                      641,
+                      897
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r2-c5",
+                "row": 1,
+                "column": 4,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": false,
+                "text_kk": "",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      641,
+                      854,
+                      700,
+                      897
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r2-c6",
+                "row": 1,
+                "column": 5,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": false,
+                "text_kk": "",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      700,
+                      854,
+                      766,
+                      897
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r2-c7",
+                "row": 1,
+                "column": 6,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": false,
+                "text_kk": "",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      766,
+                      854,
+                      824,
+                      897
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m01:answer-table:r2-c8",
+                "row": 1,
+                "column": 7,
+                "rowspan": 1,
+                "colspan": 1,
+                "header": false,
+                "text_kk": "",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      824,
+                      854,
+                      877,
+                      897
+                    ]
+                  }
+                ]
+              }
+            ],
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m01:answer-table:crop"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m01:number",
+          "math-2023-grade4-part4:lesson-133:m01:prompt",
+          "math-2023-grade4-part4:lesson-133:m01:expression-cards",
+          "math-2023-grade4-part4:lesson-133:m01:telescope",
+          "math-2023-grade4-part4:lesson-133:m01:answer-table"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m02",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 13,
+            "printed_page": "13",
+            "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+            "bbox": [
+              84,
+              924,
+              881,
+              1307
+            ]
+          }
+        ],
+        "module_number": 2,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m02:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m02",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  121,
+                  966,
+                  146,
+                  1000
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "a2",
+                "wiki_line_id": "math-2023-grade4-part4:p013:la2",
+                "raw": null,
+                "existing_corrected": "2"
+              }
+            ],
+            "text_kk": "2",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m02:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m02:badge",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m02",
+            "type": "module_badge",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  402,
+                  923,
+                  559,
+                  947
+                ]
+              }
+            ],
+            "scope_ids": [
+              "math-2023-grade4-part4:lesson-133:m02"
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "43",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l43",
+                "raw": "ЖұПТЫқ ЖұМЫС",
+                "existing_corrected": "ЖҰПТЫҚ ЖҰМЫС"
+              }
+            ],
+            "text_kk": "ЖҰПТЫҚ ЖҰМЫС",
+            "text_zh": "两人合作"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m02:prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m02",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  175,
+                  966,
+                  692,
+                  995
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "44",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l44",
+                "raw": "Қос теңсіздікті жеке екі теңсіздікке ауыстыр.",
+                "existing_corrected": "Қос теңсіздікті жеке екі теңсіздікке ауыстыр."
+              }
+            ],
+            "text_kk": "Қос теңсіздікті жеке екі теңсіздікке ауыстыр.",
+            "text_zh": "把每个双重不等式拆成两个单独的不等式。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m02:sub-01",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m02",
+            "type": "subtask",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  213,
+                  1030,
+                  367,
+                  1065
+                ]
+              }
+            ],
+            "subtask_label": "2А",
+            "elements": [
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m02:sub-01:number",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m02:sub-01",
+                "type": "subtask_number",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      211,
+                      1028,
+                      365,
+                      1062
+                    ]
+                  }
+                ],
+                "printed_label_kk": "а)",
+                "ocr_evidence": [
+                  {
+                    "line_id": "45",
+                    "wiki_line_id": "math-2023-grade4-part4:p013:l45",
+                    "raw": "a)10 < x < 30",
+                    "existing_corrected": "а) 10 < x < 30"
+                  }
+                ],
+                "text_kk": "а)"
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m02:sub-01:inequality",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m02:sub-01",
+                "type": "formula",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      211,
+                      1028,
+                      365,
+                      1062
+                    ]
+                  }
+                ],
+                "ocr_evidence": [
+                  {
+                    "line_id": "45",
+                    "wiki_line_id": "math-2023-grade4-part4:p013:l45",
+                    "raw": "a)10 < x < 30",
+                    "existing_corrected": "а) 10 < x < 30"
+                  }
+                ],
+                "text_kk": "10 < x < 30"
+              }
+            ],
+            "content_order": [
+              "math-2023-grade4-part4:lesson-133:m02:sub-01:number",
+              "math-2023-grade4-part4:lesson-133:m02:sub-01:inequality"
+            ]
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m02:sub-02",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m02",
+            "type": "subtask",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  595,
+                  1030,
+                  757,
+                  1065
+                ]
+              }
+            ],
+            "subtask_label": "2Ә",
+            "elements": [
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m02:sub-02:number",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m02:sub-02",
+                "type": "subtask_number",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      596,
+                      1029,
+                      752,
+                      1061
+                    ]
+                  }
+                ],
+                "printed_label_kk": "ә)",
+                "ocr_evidence": [
+                  {
+                    "line_id": "46",
+                    "wiki_line_id": "math-2023-grade4-part4:p013:l46",
+                    "raw": ") 20 < X < 48",
+                    "existing_corrected": "ә) 20 < x < 48"
+                  }
+                ],
+                "text_kk": "ә)"
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m02:sub-02:inequality",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m02:sub-02",
+                "type": "formula",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 13,
+                    "printed_page": "13",
+                    "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                    "bbox": [
+                      596,
+                      1029,
+                      752,
+                      1061
+                    ]
+                  }
+                ],
+                "ocr_evidence": [
+                  {
+                    "line_id": "46",
+                    "wiki_line_id": "math-2023-grade4-part4:p013:l46",
+                    "raw": ") 20 < X < 48",
+                    "existing_corrected": "ә) 20 < x < 48"
+                  }
+                ],
+                "text_kk": "20 < x < 48"
+              }
+            ],
+            "content_order": [
+              "math-2023-grade4-part4:lesson-133:m02:sub-02:number",
+              "math-2023-grade4-part4:lesson-133:m02:sub-02:inequality"
+            ]
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m02:plot-prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m02",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  125,
+                  1067,
+                  836,
+                  1193
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "47",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l47",
+                "raw": "Дәптеріңе осындай сан сәулесін сыз және көрсетілген сан",
+                "existing_corrected": "Дәптеріңе осындай сан сәулесін сыз және көрсетілген сан"
+              },
+              {
+                "line_id": "48",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l48",
+                "raw": "аралықтарын белгіле. Теңсіздіктердің шешімдерін сәуледе қи-",
+                "existing_corrected": "аралықтарын белгіле. Теңсіздіктердің шешімдерін сәуледе қи-"
+              },
+              {
+                "line_id": "49",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l49",
+                "raw": "ғаш сызықтармен көрсет.",
+                "existing_corrected": "ғаш сызықтармен көрсет."
+              },
+              {
+                "line_id": "50",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l50",
+                "raw": "Бірлік кесінді үшін 2 төркөзді белгіле.",
+                "existing_corrected": "Бірлік кесінді үшін 2 төркөзді белгіле."
+              }
+            ],
+            "text_kk": "Дәптеріңе осындай сан сәулесін сыз және көрсетілген сан аралықтарын белгіле. Теңсіздіктердің шешімдерін сәуледе қиғаш сызықтармен көрсет. Бірлік кесінді үшін 2 төркөзді белгіле.",
+            "text_zh": "在练习本上照样画一条数轴射线，标出给定范围，用斜线标示不等式的解。以两格表示一个单位线段。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m02:grid-number-ray",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m02",
+            "type": "informative_image",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 13,
+                "printed_page": "13",
+                "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+                "bbox": [
+                  288,
+                  1203,
+                  694,
+                  1298
+                ]
+              }
+            ],
+            "structured_description": {
+              "layout": "integer_number_ray",
+              "description_kk": "Сан сәулесі. Бүтін белгілер, белгіленген нүктелер мен штрихтар түпнұсқаға сәйкес.",
+              "start_tick": 0,
+              "end_tick": 50,
+              "tick_step": 10,
+              "arrow_direction": "right",
+              "filled_points": [
+                0
+              ],
+              "open_points": [],
+              "hatching": [],
+              "grid": {
+                "columns": 14,
+                "rows": 3,
+                "ticks_every_cells": 2
+              },
+              "labeled_ticks": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50
+              ]
+            },
+            "ocr_evidence": [
+              {
+                "line_id": "52",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l52",
+                "raw": "Ф",
+                "existing_corrected": "0"
+              },
+              {
+                "line_id": "51",
+                "wiki_line_id": "math-2023-grade4-part4:p013:l51",
+                "raw": "1020304050",
+                "existing_corrected": "10 20 30 40 50"
+              }
+            ],
+            "text_kk": "",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m02:grid-number-ray:crop",
+            "text_zh": "原图采用方格背景，0处为实心起点，0、10、20、30、40、50 有数字标注，刻度间隔两格。"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m02:number",
+          "math-2023-grade4-part4:lesson-133:m02:badge",
+          "math-2023-grade4-part4:lesson-133:m02:prompt",
+          "math-2023-grade4-part4:lesson-133:m02:sub-01",
+          "math-2023-grade4-part4:lesson-133:m02:sub-02",
+          "math-2023-grade4-part4:lesson-133:m02:plot-prompt",
+          "math-2023-grade4-part4:lesson-133:m02:grid-number-ray"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:continued-14",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "other",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 14,
+            "printed_page": "14",
+            "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+            "bbox": [
+              110,
+              81,
+              462,
+              114
+            ]
+          }
+        ],
+        "role": "running_header",
+        "ocr_evidence": [
+          {
+            "line_id": "1",
+            "wiki_line_id": "math-2023-grade4-part4:p014:l1",
+            "raw": "133-сабақ • Қос теңсіздіктерді шешу",
+            "existing_corrected": "133-сабақ • Қос теңсіздіктерді шешу"
+          }
+        ],
+        "text_kk": "133-сабақ • Қос теңсіздіктерді шешу",
+        "review_flags": [
+          {
+            "code": "title-variant",
+            "description_kk": "Колонтитулда «Қос теңсіздіктерді шешу», сабақтың басында «Қос теңсіздіктер» деп басылған.",
+            "description_zh": "本页页眉印为「解双重不等式」，课首页印为「双重不等式」。两处分别照录。"
+          }
+        ],
+        "text_zh": "第 133 课 · 解双重不等式"
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m03",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 14,
+            "printed_page": "14",
+            "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+            "bbox": [
+              110,
+              154,
+              910,
+              438
+            ]
+          }
+        ],
+        "module_number": 3,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m03:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m03",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  150,
+                  199,
+                  175,
+                  232
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "a0",
+                "wiki_line_id": "math-2023-grade4-part4:p014:la0",
+                "raw": null,
+                "existing_corrected": "3"
+              }
+            ],
+            "text_kk": "3",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m03:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m03:badge",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m03",
+            "type": "module_badge",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  435,
+                  156,
+                  586,
+                  180
+                ]
+              }
+            ],
+            "scope_ids": [
+              "math-2023-grade4-part4:lesson-133:m03"
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "2",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l2",
+                "raw": "өзІНдIК ЖұМЫС",
+                "existing_corrected": "ӨЗІНДІК ЖҰМЫС"
+              }
+            ],
+            "text_kk": "ӨЗІНДІК ЖҰМЫС",
+            "text_zh": "独立练习"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m03:prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m03",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  201,
+                  184,
+                  865,
+                  278
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "3",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l3",
+                "raw": "Қос теңсіздік түрінде жаз. Қос теңсіздіктердің шешімдер",
+                "existing_corrected": "Қос теңсіздік түрінде жаз. Қос теңсіздіктердің шешімдер"
+              },
+              {
+                "line_id": "4",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l4",
+                "raw": "жиынын сан сәулесінде белгіле. Шешімдер жиынын фи-",
+                "existing_corrected": "жиынын сан сәулесінде белгіле. Шешімдер жиынын фи-"
+              },
+              {
+                "line_id": "5",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l5",
+                "raw": "гуралы жақшаның көмегімен жаз.",
+                "existing_corrected": "гуралы жақшаның көмегімен жаз."
+              }
+            ],
+            "text_kk": "Қос теңсіздік түрінде жаз. Қос теңсіздіктердің шешімдер жиынын сан сәулесінде белгіле. Шешімдер жиынын фигуралы жақшаның көмегімен жаз.",
+            "text_zh": "写成双重不等式。在数轴射线上标出解，并用花括号写出解集。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m03:given-6",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m03",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  156,
+                  297,
+                  610,
+                  327
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "6",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l6",
+                "raw": "t белгісізі 5-тен артық және 10-нан кем;",
+                "existing_corrected": "t белгісізі 5-тен артық және 10-нан кем;"
+              }
+            ],
+            "text_kk": "t белгісізі 5-тен артық және 10-нан кем;",
+            "text_zh": "未知数 t 大于5且小于10。"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m03:given-7",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m03",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  157,
+                  327,
+                  615,
+                  358
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "7",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l7",
+                "raw": "k белгісізі 6-дан артық және 17-ден кем;",
+                "existing_corrected": "k белгісізі 6-дан артық және 17-ден кем;"
+              }
+            ],
+            "text_kk": "k белгісізі 6-дан артық және 17-ден кем;",
+            "text_zh": "未知数 k 大于6且小于17。"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m03:given-8",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m03",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  157,
+                  359,
+                  633,
+                  387
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "8",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l8",
+                "raw": "т белгісізі 11-ден артық және 21-ден кем;",
+                "existing_corrected": "m белгісізі 11-ден артық және 21-ден кем;"
+              }
+            ],
+            "text_kk": "m белгісізі 11-ден артық және 21-ден кем;",
+            "text_zh": "未知数 m 大于11且小于21。"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m03:given-9",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m03",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  156,
+                  389,
+                  610,
+                  417
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "9",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l9",
+                "raw": "n белгісізі 5-тен артық және 14-тен кем.",
+                "existing_corrected": "n белгісізі 5-тен артық және 14-тен кем."
+              }
+            ],
+            "text_kk": "n белгісізі 5-тен артық және 14-тен кем.",
+            "text_zh": "未知数 n 大于5且小于14。"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m03:number",
+          "math-2023-grade4-part4:lesson-133:m03:badge",
+          "math-2023-grade4-part4:lesson-133:m03:prompt",
+          "math-2023-grade4-part4:lesson-133:m03:given-6",
+          "math-2023-grade4-part4:lesson-133:m03:given-7",
+          "math-2023-grade4-part4:lesson-133:m03:given-8",
+          "math-2023-grade4-part4:lesson-133:m03:given-9"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m04",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 14,
+            "printed_page": "14",
+            "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+            "bbox": [
+              111,
+              448,
+              908,
+              1092
+            ]
+          }
+        ],
+        "module_number": 4,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m04:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m04",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  150,
+                  493,
+                  175,
+                  526
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "a1",
+                "wiki_line_id": "math-2023-grade4-part4:p014:la1",
+                "raw": null,
+                "existing_corrected": "4"
+              }
+            ],
+            "text_kk": "4",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m04:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m04:badge",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m04",
+            "type": "module_badge",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  355,
+                  448,
+                  658,
+                  476
+                ]
+              }
+            ],
+            "scope_ids": [
+              "math-2023-grade4-part4:lesson-133:m04"
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "11",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l11",
+                "raw": "МАТЕМАТИКА КУНДЕЛІКТИ ӨМІРДЕ",
+                "existing_corrected": "МАТЕМАТИКА КҮНДЕЛІКТІ ӨМІРДЕ"
+              }
+            ],
+            "text_kk": "МАТЕМАТИКА КҮНДЕЛІКТІ ӨМІРДЕ",
+            "text_zh": "日常生活中的数学"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m04:prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m04",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  209,
+                  488,
+                  461,
+                  524
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "12",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l12",
+                "raw": "Тапсырманы орында.",
+                "existing_corrected": "Тапсырманы орында."
+              }
+            ],
+            "text_kk": "Тапсырманы орында.",
+            "text_zh": "完成任务。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m04:context",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m04",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  157,
+                  558,
+                  863,
+                  802
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "13",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l13",
+                "raw": "Шоқжұлдыздарға ежелгі заманда-ақ",
+                "existing_corrected": "Шоқжұлдыздарға ежелгі заманда-ақ"
+              },
+              {
+                "line_id": "14",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l14",
+                "raw": " атау",
+                "existing_corrected": " атау"
+              },
+              {
+                "line_id": "15",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l15",
+                "raw": "берген. Ертеде",
+                "existing_corrected": "берген. Ертеде"
+              },
+              {
+                "line_id": "16",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l16",
+                "raw": "адамдар Жердің солтүстік жартышарында басымырақ тіршілік",
+                "existing_corrected": "адамдар Жердің солтүстік жартышарында басымырақ тіршілік"
+              },
+              {
+                "line_id": "17",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l17",
+                "raw": "еткен. Олар аспан әлемінің өздеріне көрінетін  бөлігін ғана",
+                "existing_corrected": "еткен. Олар аспан әлемінің өздеріне көрінетін  бөлігін ғана"
+              },
+              {
+                "line_id": "18",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l18",
+                "raw": "бақылаған. Сондықтан шоқжұлдыздардың шамамен жарты-",
+                "existing_corrected": "бақылаған. Сондықтан шоқжұлдыздардың шамамен жарты-"
+              },
+              {
+                "line_id": "19",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l19",
+                "raw": "сына ғана (88-дің 47-сі) ежелгі мифологиялық кейіпкерлердің",
+                "existing_corrected": "сына ғана (88-дің 47-сі) ежелгі мифологиялық кейіпкерлердің"
+              },
+              {
+                "line_id": "20",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l20",
+                "raw": "атын берген. Оңтүстік жартышардан көрінетін екінші жартысы",
+                "existing_corrected": "атын берген. Оңтүстік жартышардан көрінетін екінші жартысы"
+              },
+              {
+                "line_id": "21",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l21",
+                "raw": "тек XVII ғасырда ашылған. Оларға ұлы географиялық ашылу-",
+                "existing_corrected": "тек XVII ғасырда ашылған. Оларға ұлы географиялық ашылу-"
+              },
+              {
+                "line_id": "22",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l22",
+                "raw": "лардан кейін атаулар берілген.",
+                "existing_corrected": "лардан кейін атаулар берілген."
+              }
+            ],
+            "text_kk": "Шоқжұлдыздарға ежелгі заманда-ақ атау берген. Ертеде адамдар Жердің солтүстік жартышарында басымырақ тіршілік еткен. Олар аспан әлемінің өздеріне көрінетін бөлігін ғана бақылаған. Сондықтан шоқжұлдыздардың шамамен жартысына ғана (88-дің 47-сі) ежелгі мифологиялық кейіпкерлердің атын берген. Оңтүстік жартышардан көрінетін екінші жартысы тек XVII ғасырда ашылған. Оларға ұлы географиялық ашылулардан кейін атаулар берілген.",
+            "text_zh": "远古时代就已经有人给星座命名。古时人们主要生活在地球北半球，只观察到从那里可见的一部分天空。所以，人们只给大约一半的星座（88个中的47个）取了古代神话人物的名字。南半球可见的另一部分直到17世纪才被发现，并在地理大发现之后得到命名。"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m04:questions",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m04",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  156,
+                  803,
+                  862,
+                  988
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "23",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l23",
+                "raw": "47 < х < 88 қос теңсіздігінің шешімдер жиынын сан сәулесінде",
+                "existing_corrected": "47 < х < 88 қос теңсіздігінің шешімдер жиынын сан сәулесінде"
+              },
+              {
+                "line_id": "24",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l24",
+                "raw": "белгіле. Шешімдер жиы-",
+                "existing_corrected": "белгіле. Шешімдер жиы-"
+              },
+              {
+                "line_id": "25",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l25",
+                "raw": "нындағы сандарды ата.",
+                "existing_corrected": "нындағы сандарды ата."
+              },
+              {
+                "line_id": "26",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l26",
+                "raw": "Қанша сан алынды?",
+                "existing_corrected": "Қанша сан алынды?"
+              },
+              {
+                "line_id": "27",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l27",
+                "raw": "XVII ғасырда қанша шоқ-",
+                "existing_corrected": "XVII ғасырда қанша шоқ-"
+              },
+              {
+                "line_id": "28",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l28",
+                "raw": "жұлдызға атау берілген?",
+                "existing_corrected": "жұлдызға атау берілген?"
+              }
+            ],
+            "text_kk": "47 < x < 88 қос теңсіздігінің шешімдер жиынын сан сәулесінде белгіле. Шешімдер жиынындағы сандарды ата. Қанша сан алынды? XVII ғасырда қанша шоқжұлдызға атау берілген?",
+            "review_flags": [
+              {
+                "code": "strict-endpoints",
+                "description_kk": "Мәтіндегі 88-дің 47-сі мен 47 < x < 88 қатаң шекаралары бөлек сақталды.",
+                "description_zh": "原文同时给出总数88、其中47个和严格不等式 47 < x < 88。按原书保留，最后一问与严格解集如何对应待核。"
+              },
+              {
+                "code": "mixed_instruction_body",
+                "description_kk": "Бұйрық және сұраулы сөйлемдер бір үзіндіде берілген.",
+                "description_zh": "这段同时有画数轴、列举数字两条操作指令和两句追问。本次保留整段节点，待复核拆分边界。"
+              }
+            ],
+            "text_zh": "在数轴射线上标出双重不等式 47 < x < 88 的解。说出解集里的数，一共有几个？有多少个星座是在17世纪命名的？"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m04:planetarium",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m04",
+            "type": "informative_image",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  455,
+                  841,
+                  866,
+                  1002
+                ]
+              }
+            ],
+            "structured_description": {
+              "description_kk": "Көрермендер планетарийдегі жұлдыз картасын қарап отыр."
+            },
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m04:planetarium:crop",
+            "text_zh": "观众在天文馆观看星图的插图。"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m04:number-ray",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m04",
+            "type": "informative_image",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  155,
+                  1022,
+                  873,
+                  1080
+                ]
+              }
+            ],
+            "structured_description": {
+              "layout": "integer_number_ray",
+              "description_kk": "Сан сәулесі. Бүтін белгілер, белгіленген нүктелер мен штрихтар түпнұсқаға сәйкес.",
+              "start_tick": 40,
+              "end_tick": 92,
+              "tick_step": 1,
+              "arrow_direction": "right",
+              "filled_points": [],
+              "open_points": [],
+              "hatching": [],
+              "major_tick_step": 5,
+              "labeled_ticks": [
+                40,
+                50,
+                60,
+                70,
+                80,
+                90
+              ],
+              "line_extends_left_of_first_label": true
+            },
+            "ocr_evidence": [
+              {
+                "line_id": "30",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l30",
+                "raw": "40",
+                "existing_corrected": "40"
+              },
+              {
+                "line_id": "31",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l31",
+                "raw": "50",
+                "existing_corrected": "50"
+              },
+              {
+                "line_id": "32",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l32",
+                "raw": "60",
+                "existing_corrected": "60"
+              },
+              {
+                "line_id": "33",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l33",
+                "raw": "70",
+                "existing_corrected": "70"
+              },
+              {
+                "line_id": "34",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l34",
+                "raw": "80",
+                "existing_corrected": "80"
+              },
+              {
+                "line_id": "35",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l35",
+                "raw": "90",
+                "existing_corrected": "90"
+              }
+            ],
+            "text_kk": "",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m04:number-ray:crop",
+            "text_zh": "主刻度标为40、50、60、70、80、90，小刻度间隔为1，右端有箭头。"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m04:number",
+          "math-2023-grade4-part4:lesson-133:m04:badge",
+          "math-2023-grade4-part4:lesson-133:m04:prompt",
+          "math-2023-grade4-part4:lesson-133:m04:context",
+          "math-2023-grade4-part4:lesson-133:m04:questions",
+          "math-2023-grade4-part4:lesson-133:m04:planetarium",
+          "math-2023-grade4-part4:lesson-133:m04:number-ray"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m05",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 14,
+            "printed_page": "14",
+            "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+            "bbox": [
+              112,
+              1115,
+              908,
+              1307
+            ]
+          }
+        ],
+        "module_number": 5,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m05:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m05",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  150,
+                  1142,
+                  175,
+                  1175
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "a2",
+                "wiki_line_id": "math-2023-grade4-part4:p014:la2",
+                "raw": null,
+                "existing_corrected": "5"
+              }
+            ],
+            "text_kk": "5",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m05:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m05:prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m05",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  203,
+                  1130,
+                  862,
+                  1187
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "36",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l36",
+                "raw": "Есептемей-ақ, бөліндінің мәнінде қанша цифр болаты-",
+                "existing_corrected": "Есептемей-ақ, бөліндінің мәнінде қанша цифр болаты-"
+              },
+              {
+                "line_id": "37",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l37",
+                "raw": "нын анықта.",
+                "existing_corrected": "нын анықта."
+              }
+            ],
+            "text_kk": "Есептемей-ақ, бөліндінің мәнінде қанша цифр болатынын анықта.",
+            "text_zh": "先不计算，判断商有几位数。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m05:formula-38",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m05",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  158,
+                  1220,
+                  274,
+                  1251
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "38",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l38",
+                "raw": "35 280 : 7",
+                "existing_corrected": "35 280 : 7"
+              }
+            ],
+            "text_kk": "35 280 : 7"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m05:formula-39",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m05",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  311,
+                  1220,
+                  453,
+                  1251
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "39",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l39",
+                "raw": "623 801 : 89",
+                "existing_corrected": "623 801 : 89"
+              }
+            ],
+            "text_kk": "623 801 : 89"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m05:formula-40",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m05",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  493,
+                  1221,
+                  634,
+                  1249
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "40",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l40",
+                "raw": "376 423 : 47",
+                "existing_corrected": "376 423 : 47"
+              }
+            ],
+            "text_kk": "376 423 : 47"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m05:formula-41",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m05",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  670,
+                  1218,
+                  831,
+                  1250
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "41",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l41",
+                "raw": "450 340 : 506",
+                "existing_corrected": "450 340 : 506"
+              }
+            ],
+            "text_kk": "450 340 : 506"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m05:verify",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m05",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 14,
+                "printed_page": "14",
+                "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+                "bbox": [
+                  158,
+                  1259,
+                  534,
+                  1288
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "42",
+                "wiki_line_id": "math-2023-grade4-part4:p014:l42",
+                "raw": "Амалдарды орында және тексер.",
+                "existing_corrected": "Амалдарды орында және тексер."
+              }
+            ],
+            "text_kk": "Амалдарды орында және тексер.",
+            "text_zh": "计算并验算。",
+            "role": "instruction"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m05:number",
+          "math-2023-grade4-part4:lesson-133:m05:prompt",
+          "math-2023-grade4-part4:lesson-133:m05:formula-38",
+          "math-2023-grade4-part4:lesson-133:m05:formula-39",
+          "math-2023-grade4-part4:lesson-133:m05:formula-40",
+          "math-2023-grade4-part4:lesson-133:m05:formula-41",
+          "math-2023-grade4-part4:lesson-133:m05:verify"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m06",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 15,
+            "printed_page": "15",
+            "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+            "bbox": [
+              84,
+              170,
+              881,
+              669
+            ]
+          }
+        ],
+        "module_number": 6,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m06:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m06",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  111,
+                  198,
+                  156,
+                  233
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "3",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l3",
+                "raw": "6A",
+                "existing_corrected": "6А"
+              }
+            ],
+            "text_kk": "6А",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m06:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m06:sub-01",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m06",
+            "type": "subtask",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  84,
+                  167,
+                  881,
+                  555
+                ]
+              }
+            ],
+            "subtask_label": "6А",
+            "elements": [
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m06:sub-01:number",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m06:sub-01",
+                "type": "subtask_number",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 15,
+                    "printed_page": "15",
+                    "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                    "bbox": [
+                      111,
+                      198,
+                      156,
+                      233
+                    ]
+                  }
+                ],
+                "printed_label_kk": "6А",
+                "ocr_evidence": [
+                  {
+                    "line_id": "3",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l3",
+                    "raw": "6A",
+                    "existing_corrected": "6А"
+                  }
+                ],
+                "text_kk": "6А",
+                "crop_asset_id": "math-2023-grade4-part4:lesson-133:m06:sub-01:number:crop"
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m06:sub-01:prompt",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m06:sub-01",
+                "type": "text",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 15,
+                    "printed_page": "15",
+                    "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                    "bbox": [
+                      174,
+                      185,
+                      834,
+                      249
+                    ]
+                  }
+                ],
+                "ocr_evidence": [
+                  {
+                    "line_id": "2",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l2",
+                    "raw": "Сызбаны дәптеріңе сыз және оны толықтыр. Есеп бойын-",
+                    "existing_corrected": "Сызбаны дәптеріңе сыз және оны толықтыр. Есеп бойын-"
+                  },
+                  {
+                    "line_id": "4",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l4",
+                    "raw": "ша теңдеу құр.",
+                    "existing_corrected": "ша теңдеу құр."
+                  }
+                ],
+                "text_kk": "Сызбаны дәптеріңе сыз және оны толықтыр. Есеп бойынша теңдеу құр.",
+                "text_zh": "把线段图画到练习本上并补全，再根据题意列方程。",
+                "role": "instruction"
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m06:sub-01:body",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m06:sub-01",
+                "type": "text",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 15,
+                    "printed_page": "15",
+                    "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                    "bbox": [
+                      127,
+                      268,
+                      835,
+                      421
+                    ]
+                  }
+                ],
+                "ocr_evidence": [
+                  {
+                    "line_id": "5",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l5",
+                    "raw": "Профессор үйінен шығып расытханаға бет алды. Ол 90 м/мин",
+                    "existing_corrected": "Профессор үйінен шығып расытханаға бет алды. Ол 90 м/мин"
+                  },
+                  {
+                    "line_id": "6",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l6",
+                    "raw": "жылдамдықпен  8 минут  жүрді.  Расытханаға бірнеше метр",
+                    "existing_corrected": "жылдамдықпен  8 минут  жүрді.  Расытханаға бірнеше метр"
+                  },
+                  {
+                    "line_id": "7",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l7",
+                    "raw": "қалғандаол әріптесін кездестірді.  Егер  үйінен расытханаға",
+                    "existing_corrected": "қалғанда ол әріптесін кездестірді. Егер үйінен расытханаға"
+                  },
+                  {
+                    "line_id": "8",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l8",
+                    "raw": "дейінгі арақашықтық  1 о00м  болса, профессор әріптесін",
+                    "existing_corrected": "дейінгі арақашықтық 1 000 м болса, профессор әріптесін"
+                  },
+                  {
+                    "line_id": "9",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l9",
+                    "raw": "расытханадан қанша метр қашықтықта кездестірген?",
+                    "existing_corrected": "расытханадан қанша метр қашықтықта кездестірген?"
+                  }
+                ],
+                "text_kk": "Профессор үйінен шығып расытханаға бет алды. Ол 90 м/мин жылдамдықпен  8 минут  жүрді.  Расытханаға бірнеше метр қалғанда ол әріптесін кездестірді. Егер үйінен расытханаға дейінгі арақашықтық 1 000 м болса, профессор әріптесін расытханадан қанша метр қашықтықта кездестірген?",
+                "text_zh": "一位教授从家里出发去天文台。他每分钟走90米，走了8分钟。在离天文台还有一段距离时遇到了同事。如果家到天文台相距1 000米，他在离天文台多远的地方遇到同事？"
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m06:sub-01:route",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m06:sub-01",
+                "type": "informative_image",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 15,
+                    "printed_page": "15",
+                    "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                    "bbox": [
+                      251,
+                      423,
+                      756,
+                      549
+                    ]
+                  }
+                ],
+                "structured_description": {
+                  "layout": "route_with_blanks",
+                  "description_kk": "Үй, кездесу орны және расытхана. Жылдамдық, уақыт пен үш қашықтықтың орындары бос.",
+                  "nodes_kk": [
+                    "үй",
+                    "кездесу орны",
+                    "расытхана"
+                  ],
+                  "segment_fraction": 0.69,
+                  "direction": "right",
+                  "segment_colors": [
+                    "#395372",
+                    "#a34855"
+                  ],
+                  "speed_kk": "v = □ м/мин",
+                  "time_kk": "t = □ мин",
+                  "segment_labels_kk": [
+                    "□ м",
+                    "□ м"
+                  ],
+                  "total_label_kk": "□ м"
+                },
+                "ocr_evidence": [
+                  {
+                    "line_id": "10",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l10",
+                    "raw": "t = □",
+                    "existing_corrected": "t ="
+                  },
+                  {
+                    "line_id": "11",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l11",
+                    "raw": "мин",
+                    "existing_corrected": "мин"
+                  },
+                  {
+                    "line_id": "13",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l13",
+                    "raw": "ν = □ M/мин",
+                    "existing_corrected": "v = м/мин"
+                  },
+                  {
+                    "line_id": "15",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l15",
+                    "raw": "□ м",
+                    "existing_corrected": "м"
+                  },
+                  {
+                    "line_id": "16",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l16",
+                    "raw": "M",
+                    "existing_corrected": "м"
+                  },
+                  {
+                    "line_id": "17",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l17",
+                    "raw": "□ M",
+                    "existing_corrected": "м"
+                  }
+                ],
+                "text_kk": "",
+                "crop_asset_id": "math-2023-grade4-part4:lesson-133:m06:sub-01:route:crop",
+                "text_zh": "图从左到右为家、遇到同事的位置、天文台，行进箭头向右。速度、用时、两段路程和全程都留空。"
+              }
+            ],
+            "content_order": [
+              "math-2023-grade4-part4:lesson-133:m06:sub-01:number",
+              "math-2023-grade4-part4:lesson-133:m06:sub-01:prompt",
+              "math-2023-grade4-part4:lesson-133:m06:sub-01:body",
+              "math-2023-grade4-part4:lesson-133:m06:sub-01:route"
+            ]
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m06:sub-02",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m06",
+            "type": "subtask",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  84,
+                  570,
+                  881,
+                  668
+                ]
+              }
+            ],
+            "subtask_label": "6Ә",
+            "elements": [
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m06:sub-02:number",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m06:sub-02",
+                "type": "subtask_number",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 15,
+                    "printed_page": "15",
+                    "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                    "bbox": [
+                      109,
+                      611,
+                      158,
+                      646
+                    ]
+                  }
+                ],
+                "printed_label_kk": "6ә",
+                "ocr_evidence": [
+                  {
+                    "line_id": "19",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l19",
+                    "raw": "6ә",
+                    "existing_corrected": "6ә"
+                  }
+                ],
+                "text_kk": "6ә",
+                "crop_asset_id": "math-2023-grade4-part4:lesson-133:m06:sub-02:number:crop"
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m06:sub-02:badge",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m06:sub-02",
+                "type": "module_badge",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 15,
+                    "printed_page": "15",
+                    "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                    "bbox": [
+                      362,
+                      571,
+                      599,
+                      592
+                    ]
+                  }
+                ],
+                "scope_ids": [
+                  "math-2023-grade4-part4:lesson-133:m06:sub-02"
+                ],
+                "ocr_evidence": [
+                  {
+                    "line_id": "18",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l18",
+                    "raw": "ШЫҒАРМАШЫЛЫК ЖУМЫС",
+                    "existing_corrected": "ШЫҒАРМАШЫЛЫҚ ЖҰМЫС"
+                  }
+                ],
+                "text_kk": "ШЫҒАРМАШЫЛЫҚ ЖҰМЫС",
+                "text_zh": "创造性任务"
+              },
+              {
+                "id": "math-2023-grade4-part4:lesson-133:m06:sub-02:prompt",
+                "parent_id": "math-2023-grade4-part4:lesson-133:m06:sub-02",
+                "type": "text",
+                "review_status": "pending_review",
+                "page_refs": [
+                  {
+                    "pdf_page": 15,
+                    "printed_page": "15",
+                    "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                    "bbox": [
+                      176,
+                      610,
+                      596,
+                      642
+                    ]
+                  }
+                ],
+                "ocr_evidence": [
+                  {
+                    "line_id": "20",
+                    "wiki_line_id": "math-2023-grade4-part4:p015:l20",
+                    "raw": "Осыған ұқсас есеп құрастырып көр.",
+                    "existing_corrected": "Осыған ұқсас есеп құрастырып көр."
+                  }
+                ],
+                "text_kk": "Осыған ұқсас есеп құрастырып көр.",
+                "text_zh": "试着编一道类似的题。",
+                "role": "instruction"
+              }
+            ],
+            "content_order": [
+              "math-2023-grade4-part4:lesson-133:m06:sub-02:number",
+              "math-2023-grade4-part4:lesson-133:m06:sub-02:badge",
+              "math-2023-grade4-part4:lesson-133:m06:sub-02:prompt"
+            ]
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m06:number",
+          "math-2023-grade4-part4:lesson-133:m06:sub-01",
+          "math-2023-grade4-part4:lesson-133:m06:sub-02"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m07",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 15,
+            "printed_page": "15",
+            "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+            "bbox": [
+              84,
+              679,
+              881,
+              838
+            ]
+          }
+        ],
+        "module_number": 7,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m07:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m07",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  121,
+                  710,
+                  146,
+                  743
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "a0",
+                "wiki_line_id": "math-2023-grade4-part4:p015:la0",
+                "raw": null,
+                "existing_corrected": "7"
+              }
+            ],
+            "text_kk": "7",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m07:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m07:prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m07",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  175,
+                  707,
+                  386,
+                  740
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "21",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l21",
+                "raw": "Теңдеулерді шеш.",
+                "existing_corrected": "Теңдеулерді шеш."
+              }
+            ],
+            "text_kk": "Теңдеулерді шеш.",
+            "text_zh": "解方程。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m07:equation-y",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m07",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  131,
+                  785,
+                  383,
+                  815
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "22",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l22",
+                "raw": "52 · 30 - у = 800 + 319",
+                "existing_corrected": "52 · 30 - у = 800 + 319"
+              }
+            ],
+            "text_kk": "52 · 30 − y = 800 + 319"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m07:equation-x",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m07",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  493,
+                  781,
+                  757,
+                  816
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "23",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l23",
+                "raw": "x - 1 357 : 23 = 103 695",
+                "existing_corrected": "x - 1 357 : 23 = 103 695"
+              }
+            ],
+            "text_kk": "x − 1 357 : 23 = 103 695"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m07:number",
+          "math-2023-grade4-part4:lesson-133:m07:prompt",
+          "math-2023-grade4-part4:lesson-133:m07:equation-y",
+          "math-2023-grade4-part4:lesson-133:m07:equation-x"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m08",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 15,
+            "printed_page": "15",
+            "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+            "bbox": [
+              85,
+              834,
+              880,
+              1122
+            ]
+          }
+        ],
+        "module_number": 8,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m08:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m08",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  123,
+                  885,
+                  144,
+                  910
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "25",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l25",
+                "raw": "8",
+                "existing_corrected": "8"
+              }
+            ],
+            "text_kk": "8",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m08:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m08:badge",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m08",
+            "type": "module_badge",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  391,
+                  837,
+                  570,
+                  864
+                ]
+              }
+            ],
+            "scope_ids": [
+              "math-2023-grade4-part4:lesson-133:m08"
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "24",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l24",
+                "raw": "СЕН ЗЕРТТЕУШИСИН",
+                "existing_corrected": "СЕН ЗЕРТТЕУШІСІҢ"
+              }
+            ],
+            "text_kk": "СЕН ЗЕРТТЕУШІСІҢ",
+            "text_zh": "你是探索者"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m08:prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m08",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  175,
+                  877,
+                  690,
+                  911
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "26",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l26",
+                "raw": "Есепті Эйлер дөңгелегінің көмегімен шығар.",
+                "existing_corrected": "Есепті Эйлер дөңгелегінің көмегімен шығар."
+              }
+            ],
+            "text_kk": "Есепті Эйлер дөңгелегінің көмегімен шығар.",
+            "text_zh": "用欧拉图解答应用题。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m08:body",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m08",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  128,
+                  943,
+                  834,
+                  1102
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "27",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l27",
+                "raw": "Ауладағы 29 ұлдың тек екеуі ғана спортпен айналыспайды.",
+                "existing_corrected": "Ауладағы 29 ұлдың тек екеуі ғана спортпен айналыспайды."
+              },
+              {
+                "line_id": "28",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l28",
+                "raw": "Ал қалғандары футбол немесе теннис үйірмелеріне, кейбірі",
+                "existing_corrected": "Ал қалғандары футбол немесе теннис үйірмелеріне, кейбірі"
+              },
+              {
+                "line_id": "29",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l29",
+                "raw": "екеуіне де қатысады. Футболмен 17 ұл, ал тенниспен 19 ұл",
+                "existing_corrected": "екеуіне де қатысады. Футболмен 17 ұл, ал тенниспен 19 ұл"
+              },
+              {
+                "line_id": "30",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l30",
+                "raw": "айналысады. Неше футболшы теннис ойнайды? Неше теннис-",
+                "existing_corrected": "айналысады. Неше футболшы теннис ойнайды? Неше теннис-"
+              },
+              {
+                "line_id": "31",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l31",
+                "raw": "ші футбол ойнайды?",
+                "existing_corrected": "ші футбол ойнайды?"
+              }
+            ],
+            "text_kk": "Ауладағы 29 ұлдың тек екеуі ғана спортпен айналыспайды. Ал қалғандары футбол немесе теннис үйірмелеріне, кейбірі екеуіне де қатысады. Футболмен 17 ұл, ал тенниспен 19 ұл айналысады. Неше футболшы теннис ойнайды? Неше теннисші футбол ойнайды?",
+            "text_zh": "院子里有29个男孩，只有2人不参加运动。其余人参加足球或网球兴趣小组，有些人两个组都参加。17人踢足球，19人打网球。有多少踢足球的男孩也打网球？有多少打网球的男孩也踢足球？"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m08:number",
+          "math-2023-grade4-part4:lesson-133:m08:badge",
+          "math-2023-grade4-part4:lesson-133:m08:prompt",
+          "math-2023-grade4-part4:lesson-133:m08:body"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:m09",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "module",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 15,
+            "printed_page": "15",
+            "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+            "bbox": [
+              85,
+              1131,
+              709,
+              1307
+            ]
+          }
+        ],
+        "module_number": 9,
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m09:number",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m09",
+            "type": "module_number",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  121,
+                  1176,
+                  146,
+                  1210
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "a1",
+                "wiki_line_id": "math-2023-grade4-part4:p015:la1",
+                "raw": null,
+                "existing_corrected": "9"
+              }
+            ],
+            "text_kk": "9",
+            "crop_asset_id": "math-2023-grade4-part4:lesson-133:m09:number:crop"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m09:badge",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m09",
+            "type": "module_badge",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  313,
+                  1130,
+                  477,
+                  1156
+                ]
+              }
+            ],
+            "scope_ids": [
+              "math-2023-grade4-part4:lesson-133:m09"
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "32",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l32",
+                "raw": "УЙ ТАПСЫРМАСЫ",
+                "existing_corrected": "ҮЙ ТАПСЫРМАСЫ"
+              }
+            ],
+            "text_kk": "ҮЙ ТАПСЫРМАСЫ",
+            "text_zh": "家庭作业"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m09:prompt",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m09",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  175,
+                  1164,
+                  632,
+                  1220
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "34",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l34",
+                "raw": "Қос теңсіздіктердің шешімдер жиынын",
+                "existing_corrected": "Қос теңсіздіктердің шешімдер жиынын"
+              },
+              {
+                "line_id": "37",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l37",
+                "raw": "сан сәулесіне белгілеп көрсет.",
+                "existing_corrected": "сан сәулесіне белгілеп көрсет."
+              }
+            ],
+            "text_kk": "Қос теңсіздіктердің шешімдер жиынын сан сәулесіне белгілеп көрсет.",
+            "text_zh": "在数轴射线上标出双重不等式的解集。",
+            "role": "instruction"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m09:inequality-a",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m09",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  158,
+                  1256,
+                  311,
+                  1284
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "38",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l38",
+                "raw": "526 < х < 562",
+                "existing_corrected": "526 < х < 562"
+              }
+            ],
+            "text_kk": "526 < x < 562"
+          },
+          {
+            "id": "math-2023-grade4-part4:lesson-133:m09:inequality-b",
+            "parent_id": "math-2023-grade4-part4:lesson-133:m09",
+            "type": "formula",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  457,
+                  1255,
+                  609,
+                  1283
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "39",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l39",
+                "raw": "450 < x < 452",
+                "existing_corrected": "450 < x < 452"
+              }
+            ],
+            "text_kk": "450 < x < 452"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:m09:number",
+          "math-2023-grade4-part4:lesson-133:m09:badge",
+          "math-2023-grade4-part4:lesson-133:m09:prompt",
+          "math-2023-grade4-part4:lesson-133:m09:inequality-a",
+          "math-2023-grade4-part4:lesson-133:m09:inequality-b"
+        ]
+      },
+      {
+        "id": "math-2023-grade4-part4:lesson-133:closing-prompt",
+        "parent_id": "math-2023-grade4-part4:lesson-133",
+        "type": "other",
+        "review_status": "pending_review",
+        "page_refs": [
+          {
+            "pdf_page": 15,
+            "printed_page": "15",
+            "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+            "bbox": [
+              726,
+              1150,
+              794,
+              1200
+            ]
+          }
+        ],
+        "role": "lesson_reflection",
+        "elements": [
+          {
+            "id": "math-2023-grade4-part4:lesson-133:closing-prompt:text",
+            "parent_id": "math-2023-grade4-part4:lesson-133:closing-prompt",
+            "type": "text",
+            "review_status": "pending_review",
+            "page_refs": [
+              {
+                "pdf_page": 15,
+                "printed_page": "15",
+                "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+                "bbox": [
+                  726,
+                  1150,
+                  817,
+                  1198
+                ]
+              }
+            ],
+            "ocr_evidence": [
+              {
+                "line_id": "33",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l33",
+                "raw": "ОЙЛАСТЫР",
+                "existing_corrected": "ОЙЛАСТЫР"
+              },
+              {
+                "line_id": "35",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l35",
+                "raw": "ОЙЫНМЕН БОЛИС",
+                "existing_corrected": "ОЙЫҢМЕН БӨЛІС"
+              },
+              {
+                "line_id": "36",
+                "wiki_line_id": "math-2023-grade4-part4:p015:l36",
+                "raw": "YCbH",
+                "existing_corrected": "ҰСЫН"
+              }
+            ],
+            "text_kk": "ОЙЛАСТЫР ОЙЫҢМЕН БӨЛІС ҰСЫН",
+            "review_flags": [
+              {
+                "code": "scope_unconfirmed",
+                "description_kk": "Суреттегі нұсқаудың соңғы тапсырмаға ғана қатысты екені анық емес.",
+                "description_zh": "页末提示是否只适用于最后一题，待核。"
+              }
+            ],
+            "text_zh": "想一想。分享你的想法。提出建议。"
+          }
+        ],
+        "content_order": [
+          "math-2023-grade4-part4:lesson-133:closing-prompt:text"
+        ]
+      }
+    ],
+    "content_order": [
+      "math-2023-grade4-part4:lesson-133:header",
+      "math-2023-grade4-part4:lesson-133:m01",
+      "math-2023-grade4-part4:lesson-133:m02",
+      "math-2023-grade4-part4:lesson-133:continued-14",
+      "math-2023-grade4-part4:lesson-133:m03",
+      "math-2023-grade4-part4:lesson-133:m04",
+      "math-2023-grade4-part4:lesson-133:m05",
+      "math-2023-grade4-part4:lesson-133:m06",
+      "math-2023-grade4-part4:lesson-133:m07",
+      "math-2023-grade4-part4:lesson-133:m08",
+      "math-2023-grade4-part4:lesson-133:m09",
+      "math-2023-grade4-part4:lesson-133:closing-prompt"
+    ],
+    "teaching_links": [],
+    "title_zh": "双重不等式",
+    "theme_zh": "天文学"
+  },
+  "pages": [
+    {
+      "id": "math-2023-grade4-part4:p013",
+      "pdf_page": 13,
+      "printed_page": "13",
+      "width": 992,
+      "height": 1418,
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "scan_path": "wiki-data/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_数据/来源/页面原图/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_页013_原图.png",
+      "scan_sha256": "1e86a294777edd916a9d5ab0feb837a22eb5c2cf1a581dea81d3b4f61c0350f9"
+    },
+    {
+      "id": "math-2023-grade4-part4:p014",
+      "pdf_page": 14,
+      "printed_page": "14",
+      "width": 992,
+      "height": 1418,
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "scan_path": "wiki-data/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_数据/来源/页面原图/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_页014_原图.png",
+      "scan_sha256": "33b52401095bc98b2260f876e8a40ec7f5d48dd281d1cdaedf472bf95187c2ce"
+    },
+    {
+      "id": "math-2023-grade4-part4:p015",
+      "pdf_page": 15,
+      "printed_page": "15",
+      "width": 992,
+      "height": 1418,
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "scan_path": "wiki-data/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_数据/来源/页面原图/数学2023_哈语学生_哈语教材（4-4）_АЛМАТЫКІТАП_页015_原图.png",
+      "scan_sha256": "5b433306b57beb33adc5bb37b6b2ddf1744c03ba19865a4b97f03dfe18a39946"
+    }
+  ],
+  "crop_assets": {
+    "math-2023-grade4-part4:lesson-133:m01:number:crop": {
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        121,
+        353,
+        146,
+        387
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m01:expression-cards:crop": {
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        129,
+        438,
+        671,
+        789
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m01:telescope:crop": {
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        704,
+        431,
+        868,
+        785
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m01:answer-table:crop": {
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        86,
+        804,
+        877,
+        897
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m02:number:crop": {
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        121,
+        966,
+        146,
+        1000
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m02:grid-number-ray:crop": {
+      "pdf_page": 13,
+      "printed_page": "13",
+      "scan_asset_id": "math-2023-grade4-part4:p013:scan",
+      "bbox": [
+        288,
+        1203,
+        694,
+        1298
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m03:number:crop": {
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        150,
+        199,
+        175,
+        232
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m04:number:crop": {
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        150,
+        493,
+        175,
+        526
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m04:planetarium:crop": {
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        455,
+        841,
+        866,
+        1002
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m04:number-ray:crop": {
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        155,
+        1022,
+        873,
+        1080
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m05:number:crop": {
+      "pdf_page": 14,
+      "printed_page": "14",
+      "scan_asset_id": "math-2023-grade4-part4:p014:scan",
+      "bbox": [
+        150,
+        1142,
+        175,
+        1175
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m06:number:crop": {
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        111,
+        198,
+        156,
+        233
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m06:sub-01:number:crop": {
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        111,
+        198,
+        156,
+        233
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m06:sub-01:route:crop": {
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        251,
+        423,
+        756,
+        549
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m06:sub-02:number:crop": {
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        109,
+        611,
+        158,
+        646
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m07:number:crop": {
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        121,
+        710,
+        146,
+        743
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m08:number:crop": {
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        123,
+        885,
+        144,
+        910
+      ]
+    },
+    "math-2023-grade4-part4:lesson-133:m09:number:crop": {
+      "pdf_page": 15,
+      "printed_page": "15",
+      "scan_asset_id": "math-2023-grade4-part4:p015:scan",
+      "bbox": [
+        121,
+        1176,
+        146,
+        1210
+      ]
+    }
+  },
+  "ocr_suggestions": []
+}
