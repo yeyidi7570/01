@@ -1,0 +1,275 @@
+{
+  "page": 59,
+  "pdf_page_number": 59,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        696,
+        23
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          696,
+          0
+        ],
+        [
+          696,
+          23
+        ],
+        [
+          238,
+          23
+        ]
+      ],
+      "score": 0.9756439924240112,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "5. Мен көптаңбалы сандармен берілген есептеулердің",
+      "bbox": [
+        65,
+        87,
+        796,
+        121
+      ],
+      "poly": [
+        [
+          65,
+          87
+        ],
+        [
+          796,
+          90
+        ],
+        [
+          796,
+          121
+        ],
+        [
+          65,
+          118
+        ]
+      ],
+      "score": 0.9683409333229065,
+      "raw_text": "5. Мен көптаңбалы сандармен берілген есептеулердің",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "дұрыстығын тексере аламын.",
+      "bbox": [
+        97,
+        125,
+        503,
+        155
+      ],
+      "poly": [
+        [
+          97,
+          127
+        ],
+        [
+          503,
+          125
+        ],
+        [
+          503,
+          153
+        ],
+        [
+          97,
+          155
+        ]
+      ],
+      "score": 0.9898639917373657,
+      "raw_text": "дұрыстығын тексере аламын.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "Есептеуді тексер.",
+      "bbox": [
+        93,
+        167,
+        332,
+        201
+      ],
+      "poly": [
+        [
+          93,
+          167
+        ],
+        [
+          332,
+          171
+        ],
+        [
+          331,
+          201
+        ],
+        [
+          93,
+          197
+        ]
+      ],
+      "score": 0.978213906288147,
+      "raw_text": "Есептеуді тексер.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "(10 283 + 16 789) : 9 + 5 · (47 125 + 75 055) = 613 905",
+      "bbox": [
+        92,
+        210,
+        801,
+        245
+      ],
+      "poly": [
+        [
+          92,
+          211
+        ],
+        [
+          801,
+          210
+        ],
+        [
+          801,
+          244
+        ],
+        [
+          92,
+          245
+        ]
+      ],
+      "score": 0.9417198300361633,
+      "raw_text": "(10 283 + 16 789) : 9 + 5 ·(47 125 + 75 055) = 613 905",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "57",
+      "bbox": [
+        822,
+        1106,
+        861,
+        1136
+      ],
+      "poly": [
+        [
+          822,
+          1106
+        ],
+        [
+          861,
+          1106
+        ],
+        [
+          861,
+          1136
+        ],
+        [
+          822,
+          1136
+        ]
+      ],
+      "score": 0.9996688365936279,
+      "raw_text": "57",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        226,
+        1189,
+        712,
+        1213
+      ],
+      "poly": [
+        [
+          226,
+          1189
+        ],
+        [
+          712,
+          1193
+        ],
+        [
+          712,
+          1213
+        ],
+        [
+          226,
+          1210
+        ]
+      ],
+      "score": 0.9906767010688782,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1209,
+        841,
+        1230
+      ],
+      "poly": [
+        [
+          91,
+          1210
+        ],
+        [
+          841,
+          1209
+        ],
+        [
+          841,
+          1229
+        ],
+        [
+          91,
+          1230
+        ]
+      ],
+      "score": 0.990766704082489,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex main agent",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "2f31d820bc2afd47b8338c2b7b844ab6ee3323c8b8c686b799b0841d3bdb6b5d"
+  }
+}

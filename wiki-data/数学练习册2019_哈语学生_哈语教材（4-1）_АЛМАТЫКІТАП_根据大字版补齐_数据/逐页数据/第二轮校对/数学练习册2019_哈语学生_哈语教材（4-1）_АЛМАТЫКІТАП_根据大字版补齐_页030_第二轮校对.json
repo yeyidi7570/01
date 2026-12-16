@@ -1,0 +1,54 @@
+{
+  "page": 30,
+  "corrections": {
+    "2": "",
+    "3": "",
+    "7": "",
+    "8": "WASHINGTON, D.C.",
+    "12": "",
+    "13": "",
+    "14": "LIBERTY",
+    "16": "LIBERTY",
+    "17": "UNITED STATES",
+    "18": "OF AMERICA",
+    "21": "THE UNITED",
+    "22": "STATES OF AMERICA",
+    "27": "",
+    "32": "AMERICA",
+    "35": "WASHINGTON, D.C.",
+    "36": "",
+    "38": ""
+  },
+  "additions": [
+    {
+      "bbox": [
+        76,
+        348,
+        111,
+        375
+      ],
+      "text": "4)",
+      "reason": "Бастапқы OCR өткізіп алған анық баспа мәтіні."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [
+    {
+      "bbox": [
+        50,
+        122,
+        777,
+        839
+      ],
+      "reason": "Банкноттар мен монеталардың ұсақ мәтінінің кейбір тұстары сенімді танылмайды; толықтыру жасалмады."
+    }
+  ],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      30
+    ]
+  }
+}

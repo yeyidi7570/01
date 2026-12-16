@@ -1,0 +1,31 @@
+{
+  "page": 59,
+  "corrections": {
+    "4": "(10 283 + 16 789) : 9 + 5 · (47 125 + 75 055) = 613 905"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        95,
+        213,
+        804,
+        244
+      ],
+      "transcription": "(10 283 + 16 789) : 9 + 5 · (47 125 + 75 055) = 613 905",
+      "reason": "Түпнұсқадағы формула не кесте; бос жауап ұяшықтары толтырылмады.",
+      "source_line_ids": [
+        "4"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      59
+    ]
+  }
+}

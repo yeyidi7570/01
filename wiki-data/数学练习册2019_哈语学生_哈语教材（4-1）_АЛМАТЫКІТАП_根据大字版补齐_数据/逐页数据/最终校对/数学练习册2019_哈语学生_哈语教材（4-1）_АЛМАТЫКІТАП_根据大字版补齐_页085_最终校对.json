@@ -1,0 +1,151 @@
+{
+  "page": 85,
+  "pdf_page_number": 85,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        696,
+        22
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          696,
+          0
+        ],
+        [
+          696,
+          22
+        ],
+        [
+          238,
+          22
+        ]
+      ],
+      "score": 0.9627726078033447,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "主审直接看到原图中实际存在的浅色网站/版权水印，不能当成不存在而删除。"
+    },
+    {
+      "id": "1",
+      "text": "83",
+      "bbox": [
+        793,
+        1119,
+        835,
+        1152
+      ],
+      "poly": [
+        [
+          793,
+          1119
+        ],
+        [
+          835,
+          1119
+        ],
+        [
+          835,
+          1152
+        ],
+        [
+          793,
+          1152
+        ]
+      ],
+      "score": 0.9986151456832886,
+      "raw_text": "83",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        225,
+        1190,
+        713,
+        1212
+      ],
+      "poly": [
+        [
+          225,
+          1190
+        ],
+        [
+          713,
+          1192
+        ],
+        [
+          713,
+          1212
+        ],
+        [
+          225,
+          1210
+        ]
+      ],
+      "score": 0.9923473596572876,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "主审直接看到原图中实际存在的浅色网站/版权水印，不能当成不存在而删除。"
+    },
+    {
+      "id": "3",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1210,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          91,
+          1211
+        ],
+        [
+          841,
+          1210
+        ],
+        [
+          841,
+          1228
+        ],
+        [
+          91,
+          1229
+        ]
+      ],
+      "score": 0.9901093244552612,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "主审直接看到原图中实际存在的浅色网站/版权水印，不能当成不存在而删除。"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex main agent",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "2f31d820bc2afd47b8338c2b7b844ab6ee3323c8b8c686b799b0841d3bdb6b5d"
+  }
+}
