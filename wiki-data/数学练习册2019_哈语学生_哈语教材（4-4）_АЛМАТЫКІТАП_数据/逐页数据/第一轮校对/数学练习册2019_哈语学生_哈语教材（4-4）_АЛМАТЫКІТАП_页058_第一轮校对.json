@@ -1,0 +1,49 @@
+{
+  "page": 58,
+  "corrections": {
+    "4": "C",
+    "7": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        286,
+        399,
+        306,
+        419
+      ],
+      "text": "A",
+      "reason": "Сызба белгісін OCR өткізіп алған."
+    },
+    {
+      "bbox": [
+        370,
+        258,
+        389,
+        282
+      ],
+      "text": "B",
+      "reason": "Сызба белгісін OCR өткізіп алған."
+    },
+    {
+      "bbox": [
+        458,
+        399,
+        476,
+        420
+      ],
+      "text": "O",
+      "reason": "Сызба белгісін OCR өткізіп алған."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      58
+    ]
+  }
+}

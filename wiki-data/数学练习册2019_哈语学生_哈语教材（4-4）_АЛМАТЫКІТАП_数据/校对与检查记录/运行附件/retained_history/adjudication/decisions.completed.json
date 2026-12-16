@@ -1,0 +1,2623 @@
+{
+  "input_fingerprint": "363705b8a588edebcd2b7df2af61f7f9ca417caf82de0d6e9186501ca3f2dd6b",
+  "reviewer_type": "AI",
+  "reviewer": "Codex primary source-image adjudication",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ],
+  "decisions": {
+    "R001:additions": {
+      "regions": [
+        {
+          "bbox": [
+            226,
+            1180,
+            712,
+            1201
+          ],
+          "text": "*Книга предоставлена исключительно в образовательных целях",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L006:16": {
+      "text": "0 1 2 3 4",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R006:additions": {
+      "regions": [
+        {
+          "bbox": [
+            227,
+            962,
+            437,
+            982
+          ],
+          "text": "5 6 7 8 9 10 11 12 13 14",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            95,
+            1113,
+            116,
+            1143
+          ],
+          "text": "4",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R006:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            401,
+            374,
+            592,
+            424
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "8"
+          ],
+          "text": "50 < x < 55"
+        },
+        {
+          "bbox": [
+            400,
+            625,
+            591,
+            676
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "10"
+          ],
+          "text": "10 < x < 15"
+        },
+        {
+          "bbox": [
+            396,
+            875,
+            587,
+            926
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "14"
+          ],
+          "text": "23 < x < 30"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R008:additions": {
+      "regions": [
+        {
+          "bbox": [
+            109,
+            1122,
+            133,
+            1152
+          ],
+          "text": "6",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R008:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            111,
+            359,
+            303,
+            414
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "6"
+          ],
+          "text": "18 < x < 30"
+        },
+        {
+          "bbox": [
+            111,
+            507,
+            303,
+            563
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "15"
+          ],
+          "text": "4 < x < 14"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R009:additions": {
+      "regions": [
+        {
+          "bbox": [
+            810,
+            1113,
+            833,
+            1142
+          ],
+          "text": "7",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L010:4": {
+      "text": "251 < x < 258",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L010:7": {
+      "text": "123 < x < 135",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L010:9": {
+      "text": "x = {                    }",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L010:12": {
+      "text": "x = {                    }",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R010:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            121,
+            303,
+            338,
+            353
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "4"
+          ],
+          "text": "251 < x < 258"
+        },
+        {
+          "bbox": [
+            121,
+            500,
+            339,
+            551
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "7"
+          ],
+          "text": "123 < x < 135"
+        },
+        {
+          "bbox": [
+            122,
+            721,
+            339,
+            770
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "10"
+          ],
+          "text": "251 < x < 258"
+        },
+        {
+          "bbox": [
+            107,
+            655,
+            912,
+            692
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "9"
+          ],
+          "text": "x = {                    }"
+        },
+        {
+          "bbox": [
+            107,
+            883,
+            912,
+            922
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "12"
+          ],
+          "text": "x = {                    }"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R011:additions": {
+      "regions": [
+        {
+          "bbox": [
+            822,
+            1114,
+            844,
+            1146
+          ],
+          "text": "9",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R013:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            43,
+            140,
+            376,
+            173
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "3"
+          ],
+          "text": "1 590 + 17 550 : k = 1 860"
+        },
+        {
+          "bbox": [
+            51,
+            647,
+            433,
+            676
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "6"
+          ],
+          "text": "135 789 357 – 128 765 456 ="
+        },
+        {
+          "bbox": [
+            51,
+            698,
+            437,
+            728
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "7"
+          ],
+          "text": "578 900 576 – 100 135 434 ="
+        },
+        {
+          "bbox": [
+            52,
+            751,
+            383,
+            781
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "8"
+          ],
+          "text": "17 600 065 – 7 135 940 ="
+        },
+        {
+          "bbox": [
+            49,
+            801,
+            431,
+            833
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "9"
+          ],
+          "text": "236 000 090 + 708 765 432 ="
+        },
+        {
+          "bbox": [
+            52,
+            854,
+            430,
+            883
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "10"
+          ],
+          "text": "100 135 879 + 135 056 876 ="
+        },
+        {
+          "bbox": [
+            50,
+            906,
+            400,
+            935
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "11"
+          ],
+          "text": "675 135 000 + 5 463 135 ="
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L014:10": {
+      "text": "2a – a + 7a",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L014:12": {
+      "text": "12x – 7x + 2",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R014:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            121,
+            319,
+            279,
+            350
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "6"
+          ],
+          "text": "5x + 3x + 4"
+        },
+        {
+          "bbox": [
+            519,
+            316,
+            566,
+            350
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "7"
+          ],
+          "text": "8a"
+        },
+        {
+          "bbox": [
+            118,
+            350,
+            204,
+            386
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "8"
+          ],
+          "text": "4a · 3"
+        },
+        {
+          "bbox": [
+            518,
+            347,
+            583,
+            385
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "9"
+          ],
+          "text": "12a"
+        },
+        {
+          "bbox": [
+            119,
+            384,
+            274,
+            417
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "10"
+          ],
+          "text": "2a – a + 7a"
+        },
+        {
+          "bbox": [
+            521,
+            383,
+            583,
+            418
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "11"
+          ],
+          "text": "45x"
+        },
+        {
+          "bbox": [
+            121,
+            419,
+            292,
+            450
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "12"
+          ],
+          "text": "12x – 7x + 2"
+        },
+        {
+          "bbox": [
+            522,
+            418,
+            615,
+            450
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "13"
+          ],
+          "text": "8x + 4"
+        },
+        {
+          "bbox": [
+            119,
+            450,
+            238,
+            484
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "14"
+          ],
+          "text": "4x · 6 · 2"
+        },
+        {
+          "bbox": [
+            521,
+            450,
+            615,
+            485
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "15"
+          ],
+          "text": "5x + 2"
+        },
+        {
+          "bbox": [
+            118,
+            484,
+            222,
+            519
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "16"
+          ],
+          "text": "9 · x · 5"
+        },
+        {
+          "bbox": [
+            520,
+            483,
+            591,
+            520
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "17"
+          ],
+          "text": "48 x"
+        },
+        {
+          "bbox": [
+            190,
+            812,
+            213,
+            835
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "30"
+          ],
+          "text": "a"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R016:additions": {
+      "regions": [
+        {
+          "bbox": [
+            210,
+            824,
+            243,
+            847
+          ],
+          "text": "P",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            465,
+            823,
+            497,
+            847
+          ],
+          "text": "P",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R019:additions": {
+      "regions": [
+        {
+          "bbox": [
+            211,
+            639,
+            261,
+            680
+          ],
+          "text": "10",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            210,
+            678,
+            253,
+            700
+          ],
+          "text": "EURO\nCENT",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            426,
+            624,
+            482,
+            674
+          ],
+          "text": "20",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            423,
+            674,
+            475,
+            698
+          ],
+          "text": "EURO\nCENT",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            651,
+            618,
+            713,
+            675
+          ],
+          "text": "50",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            665,
+            687,
+            707,
+            703
+          ],
+          "text": "CENT",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L021:5": {
+      "text": "1 -ін құрайды. Қоймада барлығы қанша қап",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L021:6": {
+      "text": "4",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R021:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            43,
+            417,
+            852,
+            473
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6"
+          ],
+          "text": "цементтің 1/4-ін құрайды. Қоймада барлығы қанша қап"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R022:additions": {
+      "regions": [
+        {
+          "bbox": [
+            120,
+            550,
+            151,
+            573
+          ],
+          "text": "60",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            120,
+            588,
+            151,
+            611
+          ],
+          "text": "50",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            120,
+            626,
+            151,
+            650
+          ],
+          "text": "40",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L024:5": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:7": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:8": {
+      "text": "5",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:9": {
+      "text": "КОПЕЕК",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:10": {
+      "text": "КОПЕЕК",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:11": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:13": {
+      "text": "БИЛЕТ БАНКА РОССИИ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:14": {
+      "text": "БИЛЕТ БАНКА РОССИИ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:16": {
+      "text": "БИЛЕТ БАНКА РОССИИ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:25": {
+      "text": "ПЯТЬДЕСЯТ РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:26": {
+      "text": "СТО РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:23": {
+      "text": "РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:29": {
+      "text": "БИЛЕТ БАНКА РОССИИ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:30": {
+      "text": "БИЛЕТ БАНКА РОССИИ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:27": {
+      "text": "БИЛЕТ БАНКА РОССИИ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:39": {
+      "text": "СТО РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:37": {
+      "text": "ДЕСЯТЬ РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:38": {
+      "text": "ПЯТЬДЕСЯТ РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:42": {
+      "text": "БИЛЕТ БАНКА РОССИИ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:40": {
+      "text": "500",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:41": {
+      "text": "БИЛЕТ БАНКА РОССИИ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:46": {
+      "text": "500",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:47": {
+      "text": "ПЯТЬ ТЫСЯЧ РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:49": {
+      "text": "ПЯТЬСОТ РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L024:50": {
+      "text": "ТЫСЯЧА РУБЛЕЙ",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R024:additions": {
+      "regions": [
+        {
+          "bbox": [
+            185,
+            226,
+            251,
+            267
+          ],
+          "text": "50",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            268,
+            229,
+            318,
+            267
+          ],
+          "text": "10",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            190,
+            304,
+            231,
+            332
+          ],
+          "text": "5",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            270,
+            306,
+            312,
+            336
+          ],
+          "text": "1",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            426,
+            226,
+            492,
+            267
+          ],
+          "text": "50",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            509,
+            229,
+            559,
+            267
+          ],
+          "text": "10",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            431,
+            304,
+            472,
+            332
+          ],
+          "text": "5",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            511,
+            306,
+            553,
+            336
+          ],
+          "text": "1",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            668,
+            226,
+            734,
+            267
+          ],
+          "text": "50",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            751,
+            229,
+            801,
+            267
+          ],
+          "text": "10",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            753,
+            306,
+            795,
+            336
+          ],
+          "text": "1",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            431,
+            406,
+            470,
+            431
+          ],
+          "text": "100",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            188,
+            542,
+            222,
+            566
+          ],
+          "text": "10",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            681,
+            541,
+            715,
+            567
+          ],
+          "text": "100",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            429,
+            675,
+            476,
+            698
+          ],
+          "text": "1000",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            646,
+            674,
+            692,
+            697
+          ],
+          "text": "5000",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            815,
+            674,
+            857,
+            696
+          ],
+          "text": "5000",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R025:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            174,
+            757,
+            324,
+            829
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "14",
+            "16",
+            "17",
+            "18"
+          ],
+          "text": "6/9 * 6/9 − 6/9"
+        },
+        {
+          "bbox": [
+            477,
+            756,
+            605,
+            831
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "15",
+            "19"
+          ],
+          "text": "27/70 * 35/70"
+        },
+        {
+          "bbox": [
+            174,
+            835,
+            378,
+            908
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "20",
+            "21",
+            "22",
+            "26",
+            "28",
+            "29",
+            "30"
+          ],
+          "text": "42/80 * 22/80 + 19/80"
+        },
+        {
+          "bbox": [
+            473,
+            835,
+            701,
+            908
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "23",
+            "24",
+            "25",
+            "27",
+            "31",
+            "32",
+            "33"
+          ],
+          "text": "48/100 * 30/100 + 55/100"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R026:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            86,
+            297,
+            454,
+            389
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "16",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23"
+          ],
+          "text": "60/80 + (50/80 − 15/80) * 70/80 − 15/80"
+        },
+        {
+          "bbox": [
+            510,
+            295,
+            896,
+            390
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "17",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28"
+          ],
+          "text": "90/100 − (20/100 + 4/100) * 2/100 + 60/100"
+        },
+        {
+          "bbox": [
+            86,
+            397,
+            454,
+            489
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+          ],
+          "text": "28/80 + (50/80 − 15/80) * 70/80 − 15/80"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R028:additions": {
+      "regions": [
+        {
+          "bbox": [
+            173,
+            594,
+            209,
+            633
+          ],
+          "text": "x",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            195,
+            218,
+            247,
+            235
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            462,
+            219,
+            517,
+            236
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            728,
+            217,
+            781,
+            234
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            106,
+            568,
+            151,
+            583
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            239,
+            568,
+            284,
+            583
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            372,
+            568,
+            418,
+            583
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            507,
+            568,
+            554,
+            583
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            640,
+            568,
+            686,
+            583
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            774,
+            568,
+            820,
+            583
+          ],
+          "text": "ТҰШПАРА",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L029:10": {
+      "text": "4 < x < 8",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L029:11": {
+      "text": "1 < x < 5",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R030:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            108,
+            552,
+            408,
+            633
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "11",
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "text": "2/13 + 5/13 * 11/13 − 5/13"
+        },
+        {
+          "bbox": [
+            464,
+            547,
+            846,
+            640
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "12",
+            "13",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ],
+          "text": "12/20 − 5/20 * (11/20 + 15/20) − 7/20"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L031:5": {
+      "text": "221 · 384 : (52 014 − 51 975)",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L031:6": {
+      "text": "1 508 · 214 : (48 000 − 47 884)",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R031:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            63,
+            239,
+            440,
+            290
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "5"
+          ],
+          "text": "    3       1              2\n221 · 384 : (52 014 − 51 975)"
+        },
+        {
+          "bbox": [
+            63,
+            700,
+            464,
+            754
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "6"
+          ],
+          "text": "       3      2              1\n1 508 · 214 : (48 000 − 47 884)"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R032:additions": {
+      "regions": [
+        {
+          "bbox": [
+            151,
+            467,
+            177,
+            492
+          ],
+          "text": "a",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            254,
+            520,
+            278,
+            550
+          ],
+          "text": "b",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            254,
+            718,
+            278,
+            748
+          ],
+          "text": "c",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            204,
+            765,
+            225,
+            791
+          ],
+          "text": "b",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            254,
+            917,
+            278,
+            946
+          ],
+          "text": "c",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            254,
+            973,
+            278,
+            1001
+          ],
+          "text": "b",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            142,
+            1002,
+            170,
+            1029
+          ],
+          "text": "a",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R040:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            237,
+            350,
+            350,
+            425
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "9",
+            "14"
+          ],
+          "text": "S ауда-\nны (м²)"
+        },
+        {
+          "bbox": [
+            369,
+            350,
+            498,
+            425
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "10",
+            "15"
+          ],
+          "text": "h биікті-\nгі (м)"
+        },
+        {
+          "bbox": [
+            510,
+            350,
+            640,
+            425
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "11",
+            "16"
+          ],
+          "text": "V көлем\n(м³)"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R042:additions": {
+      "regions": [
+        {
+          "bbox": [
+            785,
+            170,
+            809,
+            197
+          ],
+          "text": "4",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            144,
+            432,
+            172,
+            459
+          ],
+          "text": "V",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R042:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            440,
+            406,
+            533,
+            479
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "19",
+            "21"
+          ],
+          "text": "39 040\nдм³"
+        },
+        {
+          "bbox": [
+            590,
+            404,
+            697,
+            479
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "20",
+            "22"
+          ],
+          "text": "150 000\nм³"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L043:2": {
+      "text": "36 · 99 = 36 · 100 − 36 = 3 564",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L046:25": {
+      "text": "32",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L046:28": {
+      "text": "3",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L046:29": {
+      "text": "5",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L046:49": {
+      "text": "54 53 52 51 50 49 48 47 46 45 44 43 42 41 40 39 38 37",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R046:additions": {
+      "regions": [],
+      "reason": "Reject duplicate regions already represented by active corrected raw lines or a full mathematical replacement."
+    },
+    "R046:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            235,
+            987,
+            769,
+            1050
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "27",
+            "28",
+            "33",
+            "29",
+            "30",
+            "31",
+            "34",
+            "35",
+            "37",
+            "38",
+            "43",
+            "44",
+            "32",
+            "36",
+            "39",
+            "40",
+            "41",
+            "42"
+          ],
+          "text": "2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36\n1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 31 33 35"
+        },
+        {
+          "bbox": [
+            235,
+            1055,
+            767,
+            1084
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "49"
+          ],
+          "text": "54 53 52 51 50 49 48 47 46 45 44 43 42 41 40 39 38 37"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L047:3": {
+      "text": "рыш стансысына 1 450 кг жүк жеткізді. Оның 705 кг-ы –",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R048:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            238,
+            815,
+            758,
+            864
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "26",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "34",
+            "32",
+            "33"
+          ],
+          "text": "2 4 6 8 10 12 14 15 18 20 22 24 26 28 30 32 34 36\n1 3 5 7 9 11 13 16 17 19 21 23 25 27 29 31 33 35\n1 2 3 4 5 6 7 8 9"
+        },
+        {
+          "bbox": [
+            240,
+            968,
+            743,
+            1016
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "41",
+            "40"
+          ],
+          "text": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\n1 2 3 4 5 6 7 8 9"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L050:13": {
+      "text": "а)",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:16": {
+      "text": "c",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:18": {
+      "text": "b",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:22": {
+      "text": "ә)",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:25": {
+      "text": "84 000 см³",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:27": {
+      "text": "720 000 см³",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:29": {
+      "text": "70 см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:31": {
+      "text": "90 см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:33": {
+      "text": "20 см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:35": {
+      "text": "50 см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:37": {
+      "text": "□ см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:38": {
+      "text": "□ дм",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L050:40": {
+      "text": "□ см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R050:additions": {
+      "regions": [],
+      "reason": "Reject duplicate regions already represented by active corrected raw lines or a full mathematical replacement."
+    },
+    "R050:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            197,
+            940,
+            769,
+            1117
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "21",
+            "22",
+            "23",
+            "26",
+            "24",
+            "25",
+            "27",
+            "29",
+            "30",
+            "28",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "37",
+            "38",
+            "40",
+            "36",
+            "39"
+          ],
+          "text": "  а)  ә)  б)\nV  84 000 см³  360 дм³  720 000 см³\na  70 см  8 дм  90 см\nb  20 см  5 дм  50 см\nc  □ см  □ дм  □ см"
+        },
+        {
+          "bbox": [
+            228,
+            809,
+            389,
+            935
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "13",
+            "17"
+          ],
+          "text": "а)\nV\na b c"
+        },
+        {
+          "bbox": [
+            402,
+            812,
+            539,
+            936
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "14",
+            "18",
+            "19"
+          ],
+          "text": "ә)\nV\na b c"
+        },
+        {
+          "bbox": [
+            566,
+            724,
+            729,
+            938
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "15",
+            "16",
+            "20"
+          ],
+          "text": "б)\nV\na b c"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L052:5": {
+      "text": "8 см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L052:6": {
+      "text": "8 см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L052:7": {
+      "text": "8 см",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R052:additions": {
+      "regions": [],
+      "reason": "Reject duplicate regions already represented by active corrected raw lines or a full mathematical replacement."
+    },
+    "L055:45": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L055:65": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L055:66": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L055:100": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L055:103": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R055:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            71,
+            314,
+            434,
+            540
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "16",
+            "6",
+            "10",
+            "17",
+            "18",
+            "19",
+            "20",
+            "25",
+            "26",
+            "27",
+            "34",
+            "35",
+            "31",
+            "38",
+            "41",
+            "45",
+            "46",
+            "47",
+            "49",
+            "50",
+            "52",
+            "53",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "65"
+          ],
+          "text": "180 170 160 150 140 130 120 110 100 90 80 70 60 50 40 30 20 10 0\n0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180\n11 10 9 8 7 6 5 4 3 2 1 0"
+        },
+        {
+          "bbox": [
+            480,
+            327,
+            847,
+            541
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "15",
+            "21",
+            "11",
+            "24",
+            "28",
+            "22",
+            "14",
+            "23",
+            "29",
+            "30",
+            "32",
+            "33",
+            "37",
+            "36",
+            "40",
+            "39",
+            "44",
+            "42",
+            "43",
+            "48",
+            "51",
+            "54",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "66"
+          ],
+          "text": "180 170 160 150 140 130 120 110 100 90 80 70 60 50 40 30 20 10 0\n0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180\n11 10 9 8 7 6 5 4 3 2 1 0"
+        },
+        {
+          "bbox": [
+            287,
+            545,
+            667,
+            770
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "67",
+            "68",
+            "70",
+            "71",
+            "75",
+            "69",
+            "74",
+            "76",
+            "72",
+            "73",
+            "78",
+            "79",
+            "77",
+            "80",
+            "83",
+            "84",
+            "81",
+            "82",
+            "86",
+            "85",
+            "87",
+            "89",
+            "90",
+            "88",
+            "91",
+            "93",
+            "92",
+            "94",
+            "97",
+            "95",
+            "96",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103"
+          ],
+          "text": "180 170 160 150 140 130 120 110 100 90 80 70 60 50 40 30 20 10 0\n0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180\n11 10 9 8 7 6 5 4 3 2 1 0"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R057:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            73,
+            289,
+            624,
+            329
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "5"
+          ],
+          "text": "∠ KOB = 58°, ∠ ABC = 125°, ∠ LOC = 90°"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L058:4": {
+      "text": "C",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R058:additions": {
+      "regions": [
+        {
+          "bbox": [
+            286,
+            399,
+            306,
+            419
+          ],
+          "text": "A",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            370,
+            258,
+            389,
+            282
+          ],
+          "text": "B",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            458,
+            399,
+            476,
+            420
+          ],
+          "text": "O",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R060:additions": {
+      "regions": [
+        {
+          "bbox": [
+            296,
+            212,
+            315,
+            237
+          ],
+          "text": "c",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            399,
+            348,
+            421,
+            377
+          ],
+          "text": "b",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L061:16": {
+      "text": "4 м",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R061:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            322,
+            714,
+            347,
+            757
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "16",
+            "17"
+          ],
+          "text": "4 м"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R068:additions": {
+      "regions": [
+        {
+          "bbox": [
+            129,
+            998,
+            158,
+            1026
+          ],
+          "text": "1)",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R072:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            74,
+            288,
+            705,
+            329
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "text": "1) 24 21 19 18 15 13       7"
+        },
+        {
+          "bbox": [
+            73,
+            328,
+            781,
+            369
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ],
+          "text": "2) 1 4 9 16       49 64 81 100"
+        },
+        {
+          "bbox": [
+            73,
+            368,
+            644,
+            409
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27"
+          ],
+          "text": "3) 16 17 15 18 14 19      "
+        },
+        {
+          "bbox": [
+            73,
+            407,
+            779,
+            449
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35"
+          ],
+          "text": "4) 1 3 6 8 16 18       76 78"
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L075:3": {
+      "text": "20",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:4": {
+      "text": "300",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:6": {
+      "text": "100",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:10": {
+      "text": "100",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:12": {
+      "text": "50",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:7": {
+      "text": "400",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:8": {
+      "text": "50",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:9": {
+      "text": "10",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:11": {
+      "text": "400",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:13": {
+      "text": "SPORTS",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:14": {
+      "text": "SPORTS",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:15": {
+      "text": "0000",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:16": {
+      "text": "0000",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:19": {
+      "text": "RPM 60",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L075:18": {
+      "text": "RPM 60",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R075:additions": {
+      "regions": [
+        {
+          "bbox": [
+            303,
+            387,
+            326,
+            408
+          ],
+          "text": "30",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            351,
+            400,
+            373,
+            426
+          ],
+          "text": "40",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            251,
+            486,
+            269,
+            506
+          ],
+          "text": "0",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            602,
+            405,
+            620,
+            427
+          ],
+          "text": "20",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            682,
+            404,
+            704,
+            427
+          ],
+          "text": "40",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            593,
+            486,
+            609,
+            506
+          ],
+          "text": "0",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            278,
+            417,
+            303,
+            436
+          ],
+          "text": "200",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            631,
+            416,
+            651,
+            434
+          ],
+          "text": "200",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            667,
+            416,
+            689,
+            435
+          ],
+          "text": "300",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            619,
+            500,
+            655,
+            522
+          ],
+          "text": "km/h",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R076:additions": {
+      "regions": [
+        {
+          "bbox": [
+            109,
+            487,
+            135,
+            514
+          ],
+          "text": "O",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            606,
+            483,
+            633,
+            513
+          ],
+          "text": "N",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            668,
+            474,
+            691,
+            500
+          ],
+          "text": "F",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R077:additions": {
+      "regions": [
+        {
+          "bbox": [
+            267,
+            797,
+            300,
+            825
+          ],
+          "text": "а)",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            509,
+            797,
+            541,
+            825
+          ],
+          "text": "ә)",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        },
+        {
+          "bbox": [
+            724,
+            795,
+            758,
+            824
+          ],
+          "text": "б)",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "R079:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            134,
+            302,
+            765,
+            415
+          ],
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23"
+          ],
+          "text": "7   16   19   5   21   16   9        4\n2   4   8   10   20   22             92   94\n24   22   19   15          "
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    },
+    "L085:12": {
+      "text": "Редакторы / Редактор – Л. С. Ахметова",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:15": {
+      "text": "Суретін салғандар / Художники: Б. Б. Булатов, Е. А. Ромахова",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:57": {
+      "text": "• Иманов көшесі, 10, тел.: +7 (7172) 53 70 84, 27 29 54;",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:58": {
+      "text": "• Абай даңғылы, 35/37, тел.: +7 (727) 267 13 95,",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:59": {
+      "text": "• Б. Момышұлы даңғылы, 14, тел.: +7 (7172) 42 42 32,",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:62": {
+      "text": "• Гоголь көш., 108, тел.: +7 (727) 279 29 13, 279 27 86;",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:63": {
+      "text": "• Жеңіс даңғылы, 67, тел.: +7 (7172) 29 93 81; 29 02 12.",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:64": {
+      "text": "• Қабанбай батыр көш., 109, тел.: +7 (727) 267 54 64,",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:67": {
+      "text": "• Жандосов көшесі, 57, тел.: +7 (727) 303 72 33,",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:70": {
+      "text": "• Гагарин даңғылы, 76, тел. +7 (727) 338 50 52;",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:72": {
+      "text": "• Майлин көшесі, 224а, тел. +7 (727) 386 15 19;",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:74": {
+      "text": "• Төле би көш., 40/1, тел.: +7 (727) 273 51 38, 224 39 37.",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L085:73": {
+      "text": "Электронды оқулықтар: www.opiq.kz",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L087:1": {
+      "text": "opiq.kz",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L087:19": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "L087:23": {
+      "text": "",
+      "reason": "Primary direct source crop comparison; preserve visible printed glyphs and original mathematical context. Explicit math regions alone supersede fragments."
+    },
+    "R087:additions": {
+      "regions": [
+        {
+          "bbox": [
+            745,
+            1153,
+            896,
+            1169
+          ],
+          "text": "9 786010 138902",
+          "reason": "Primary inspected original page and local region; literal transcription with all answer spaces left blank, no solution inferred."
+        }
+      ],
+      "reason": "Explicit source visual adjudication of text and geometry; no default round selection or mathematical solving."
+    }
+  },
+  "extra_line_corrections": {},
+  "unresolved_by_page": {
+    "43": [
+      "Original PDF42 shows printed40 and PDF43 shows printed42; suspected missing printed41 and lesson149 opening. No inferred supplement; original 87-page sequence retained."
+    ],
+    "75": [
+      {
+        "bbox": [
+          241,
+          500,
+          707,
+          539
+        ],
+        "reason": "Four clear odometer zero glyphs transcribed as 0000 on each dial; adjacent tiny white glyph unresolved, retained only in source image. No reading/answer inferred."
+      }
+    ]
+  },
+  "notes": [],
+  "instructions": "Compare full original scans, then crops. Each line: {text,reason}; each region group: {regions:[{bbox,text,reason,source_line_ids?}],reason}. math_regions text is literal transcription, not inferred answers. Use empty regions to reject all proposals. Never fabricate approval."
+}

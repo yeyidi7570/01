@@ -1,0 +1,733 @@
+{
+  "recorded_at_utc": "2026-12-16T10:38:25.507784+00:00",
+  "book_id": "math-workbook-2019-kk-grade4-part4-almatykitap",
+  "processed_source_pdf_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ],
+  "source_render_scale": 2,
+  "source_file_complete_processing": true,
+  "publication_completeness": "suspected omission of printed41 in user source; not supplied or invented",
+  "inference": [
+    {
+      "record": "inference_1797416275058327936.json",
+      "kind": "layout",
+      "pages": 87,
+      "all_first_attempts_ok": true
+    },
+    {
+      "record": "inference_1797416413757123026.json",
+      "kind": "raw",
+      "pages": 87,
+      "all_first_attempts_ok": true
+    }
+  ],
+  "review": {
+    "round1": {
+      "agents": [
+        "wb19p4_a1",
+        "wb19p4_a2",
+        "wb19p4_a3",
+        "wb19p4_a4",
+        "wb19p4_a5",
+        "wb19p4_a6"
+      ],
+      "ranges": [
+        [
+          1,
+          15
+        ],
+        [
+          16,
+          30
+        ],
+        [
+          31,
+          45
+        ],
+        [
+          46,
+          59
+        ],
+        [
+          60,
+          73
+        ],
+        [
+          74,
+          87
+        ]
+      ],
+      "pages": 87
+    },
+    "round2": {
+      "fresh_context_agents": [
+        "wb19p4_b1",
+        "wb19p4_b2",
+        "wb19p4_b3",
+        "wb19p4_b4",
+        "wb19p4_b5",
+        "wb19p4_b6"
+      ],
+      "ranges": [
+        [
+          1,
+          15
+        ],
+        [
+          16,
+          30
+        ],
+        [
+          31,
+          45
+        ],
+        [
+          46,
+          59
+        ],
+        [
+          60,
+          73
+        ],
+        [
+          74,
+          87
+        ]
+      ],
+      "pages": 87,
+      "inputs": "Only source scans, raw OCR and common rules, no round1/final/primary decisions."
+    },
+    "primary_source_pages_directly_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+    ],
+    "explicit_adjudication_objects": 140,
+    "disagreement_counts": {
+      "additions": 22,
+      "line": 98,
+      "math_regions": 20
+    },
+    "human_confirmation_status": "not_recorded"
+  },
+  "pdf_validation": {
+    "pages": 87,
+    "bytes": 51192592,
+    "sha256": "9a0fd3860e9249d6c3211b7ea8c3857122a57b59409b7197e4516d6ebb0c2951",
+    "all_original_page_sizes_preserved": true,
+    "all_pages_rendered": true,
+    "copy_line_mismatches": [],
+    "unexpected_full_body_images": [],
+    "all_fonts_embedded": true,
+    "fallback_font_supports_all_requested_kazakh_letters": true,
+    "existing_kazakh_characters_copy_checked": {
+      "Ә": 27,
+      "Ғ": 3,
+      "Қ": 46,
+      "Ң": 0,
+      "Ө": 11,
+      "Ұ": 12,
+      "Ү": 12,
+      "Һ": 0,
+      "І": 12,
+      "ә": 167,
+      "ғ": 258,
+      "қ": 475,
+      "ң": 349,
+      "ө": 178,
+      "ұ": 168,
+      "ү": 134,
+      "һ": 0,
+      "і": 1040
+    }
+  },
+  "visual_validation": {
+    "all_22_full_page_contact_sheets_directly_inspected": true,
+    "localized_complex_math_and_form_graphics_preserved": true,
+    "original_blank_answer_regions_unfilled": true,
+    "multi_line_title_geometry_preserved": true,
+    "grid_recovery": "Source cyan contour widths up to16pixels including scan blur retained as centered true PDF vector strokes; heading-paper processing restricted to pages with a real wide green heading. Glyph/art exclusions retained. No grid cells or answers inferred. Old candidates retained locally; no OCR data changed."
+  },
+  "unresolved_items": [
+    {
+      "pdf_page_number": 11,
+      "items": [
+        {
+          "bbox": [
+            803,
+            83,
+            831,
+            117
+          ],
+          "reason": "Тоңазытқыштағы өте ұсақ логотип жазуы толық оқылмайды; ойдан толықтырылмады."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 16,
+      "items": [
+        {
+          "bbox": [
+            191,
+            846,
+            264,
+            933
+          ],
+          "reason": "Автоматтағы өте ұсақ жазу толық ажыратылмайды."
+        },
+        {
+          "bbox": [
+            447,
+            846,
+            518,
+            933
+          ],
+          "reason": "Автоматтағы өте ұсақ жазу толық ажыратылмайды."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 19,
+      "items": [
+        {
+          "bbox": [
+            175,
+            603,
+            727,
+            716
+          ],
+          "reason": "Мәнеттердегі қосымша ұсақ бедерлі жазу анық ажыратылмайды."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 24,
+      "items": [
+        {
+          "bbox": [
+            135,
+            220,
+            863,
+            778
+          ],
+          "reason": "Монеталар мен банкноттардағы ұсақ жазулар OCR-де бұзылған; кескін күйінде сақтау қажет."
+        },
+        {
+          "bbox": [
+            180,
+            220,
+            322,
+            356
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            422,
+            220,
+            568,
+            356
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            665,
+            220,
+            806,
+            356
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            135,
+            400,
+            363,
+            505
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            385,
+            400,
+            611,
+            505
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            637,
+            400,
+            861,
+            505
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            135,
+            536,
+            363,
+            640
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            385,
+            536,
+            611,
+            640
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            637,
+            536,
+            861,
+            640
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            135,
+            670,
+            363,
+            775
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            385,
+            670,
+            611,
+            775
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        },
+        {
+          "bbox": [
+            637,
+            670,
+            861,
+            775
+          ],
+          "reason": "Ақша суретіндегі ұсақ серия әріптері, нөмірлер мен микрожазудың бір бөлігі көмескі; олардың OCR нұсқасы толық расталмады."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 28,
+      "items": [
+        {
+          "bbox": [
+            169,
+            199,
+            799,
+            287
+          ],
+          "reason": "Қаптамалардың жоғарғы ұсақ бренд жазуы анық оқылмайды."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 35,
+      "items": [
+        {
+          "bbox": [
+            426,
+            155,
+            522,
+            295
+          ],
+          "reason": "Қаптамадағы ұсақ бренд жазулары толық оқылмайды"
+        },
+        {
+          "bbox": [
+            147,
+            153,
+            238,
+            290
+          ],
+          "reason": "Қаптамадағы ұсақ бренд жазулары толық оқылмайды"
+        },
+        {
+          "bbox": [
+            699,
+            162,
+            782,
+            287
+          ],
+          "reason": "Қаптамадағы ұсақ бренд жазулары толық оқылмайды"
+        },
+        {
+          "bbox": [
+            142,
+            151,
+            235,
+            293
+          ],
+          "reason": "Қаптамадағы ұсақ жазудың бір бөлігі анық оқылмайды."
+        },
+        {
+          "bbox": [
+            425,
+            154,
+            521,
+            295
+          ],
+          "reason": "Қаптамадағы ұсақ жазу толық анықталмайды."
+        },
+        {
+          "bbox": [
+            699,
+            159,
+            784,
+            287
+          ],
+          "reason": "Толтырма қаптамасындағы ұсақ жазу анық оқылмайды."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 38,
+      "items": [
+        {
+          "bbox": [
+            312,
+            379,
+            425,
+            467
+          ],
+          "reason": "Сүзбе қаптамасының ұсақ жазулары толық оқылмайды"
+        },
+        {
+          "bbox": [
+            678,
+            404,
+            733,
+            460
+          ],
+          "reason": "Сүт қаптамасының ұсақ жазулары анық емес, 15, 21, 23 OCR жолдары күмәнді"
+        },
+        {
+          "bbox": [
+            146,
+            350,
+            745,
+            479
+          ],
+          "reason": "Өнім қаптамаларындағы өте ұсақ жазу түгел анық оқылмайды; баға сандары суретпен тексерілді."
+        },
+        {
+          "bbox": [
+            699,
+            440,
+            721,
+            455
+          ],
+          "reason": "Сүт қаптамасындағы майлылық пайызы үлкейткенде де анық оқылмайды; бастапқы OCR 31% күмәнді."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 43,
+      "items": [
+        "Original PDF42 shows printed40 and PDF43 shows printed42; suspected missing printed41 and lesson149 opening. No inferred supplement; original 87-page sequence retained."
+      ]
+    },
+    {
+      "pdf_page_number": 46,
+      "items": [
+        {
+          "bbox": [
+            241,
+            922,
+            710,
+            940
+          ],
+          "reason": "Суреттегі өте ұсақ таңбалар анық оқылмайды; мәтін ойдан толықтырылмады."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 56,
+      "items": [
+        {
+          "bbox": [
+            413,
+            205,
+            435,
+            225
+          ],
+          "reason": "Суреттегі өте ұсақ таңбалар анық оқылмайды; мәтін ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            486,
+            378,
+            506,
+            397
+          ],
+          "reason": "Суреттегі өте ұсақ таңбалар анық оқылмайды; мәтін ойдан толықтырылмады."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 75,
+      "items": [
+        {
+          "bbox": [
+            220,
+            375,
+            750,
+            555
+          ],
+          "reason": "Спидометрдегі ұсақ шкала мен сәндік ағылшын жазуының кей таңбалары анық оқылмайды; сурет аймағы сақталсын."
+        },
+        {
+          "bbox": [
+            279,
+            483,
+            343,
+            503
+          ],
+          "reason": "Спидометрдің есептегішіндегі өте ұсақ соңғы таңба анық оқылмайды; нөлдер көрінеді."
+        },
+        {
+          "bbox": [
+            621,
+            481,
+            686,
+            504
+          ],
+          "reason": "Спидометрдің есептегішіндегі өте ұсақ соңғы таңба анық оқылмайды; нөлдер көрінеді."
+        },
+        {
+          "bbox": [
+            241,
+            500,
+            707,
+            539
+          ],
+          "reason": "Four clear odometer zero glyphs transcribed as 0000 on each dial; adjacent tiny white glyph unresolved, retained only in source image. No reading/answer inferred."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 87,
+      "items": [
+        {
+          "bbox": [
+            440,
+            781,
+            792,
+            937
+          ],
+          "reason": "Құрылғы экрандарындағы өте ұсақ мәтін оқылмайды; түпнұсқа суреті сақталсын."
+        },
+        {
+          "bbox": [
+            440,
+            784,
+            791,
+            936
+          ],
+          "reason": "Құрылғы экрандарындағы микрожазулар үлкейткенде де сенімді оқылмайды; ойдан толықтырылмады."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Two independent AI review rounds and primary AI source adjudication, not named human/teacher confirmation.",
+    "Source appears to omit printed41 between PDF42/43; original87pages retained including blankPDF2/86 and coverPDF1/87.",
+    "Complex fractions, superscripts, diagrams, selected tables/forms and labels retain exact localized source graphics plus literal searchable text, not fully structured mathematical interpretation.",
+    "Microprint on product packaging, gauges, advertising screens and publication/contact lines limited by source resolution.",
+    "Font, spacing and paper/grid texture approximations remain."
+  ],
+  "unchanged": [
+    "source PDF and full PNGs",
+    "raw OCR",
+    "both review rounds",
+    "previous book deliveries",
+    "Wiki",
+    "Base",
+    "KLP"
+  ]
+}

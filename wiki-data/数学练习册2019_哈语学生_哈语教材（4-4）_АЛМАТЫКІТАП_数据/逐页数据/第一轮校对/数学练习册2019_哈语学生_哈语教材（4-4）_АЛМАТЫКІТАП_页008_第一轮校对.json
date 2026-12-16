@@ -1,0 +1,57 @@
+{
+  "page": 8,
+  "corrections": {
+    "4": "1. Қос теңсіздіктерді шеш. Шешімдер жиынын сан сәуле-",
+    "23": "60 70",
+    "32": "60 70 80 90"
+  },
+  "additions": [
+    {
+      "bbox": [
+        109,
+        1122,
+        133,
+        1152
+      ],
+      "text": "6",
+      "reason": "OCR өткізіп алған мәтін"
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        111,
+        359,
+        303,
+        414
+      ],
+      "transcription": "18 < x < 30",
+      "reason": "Формула мен таңбаларды түпнұсқамен салыстыру",
+      "source_line_ids": [
+        "6"
+      ]
+    },
+    {
+      "bbox": [
+        111,
+        507,
+        303,
+        563
+      ],
+      "transcription": "4 < x < 14",
+      "reason": "Формула мен таңбаларды түпнұсқамен салыстыру",
+      "source_line_ids": [
+        "15"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      8
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tests": [
+    {
+      "test": "missing_image",
+      "returncode": 1,
+      "output": "ValueError: Full source PNG count/names disagree with the selected PDF scope\n"
+    },
+    {
+      "test": "bad_review_id",
+      "returncode": 1,
+      "output": "ValueError: Invalid review page/raw ID: 6, round 2\n"
+    },
+    {
+      "test": "unresolved_final",
+      "returncode": 0,
+      "output": "{\n  \"processed_pages\": [\n    6,\n    18,\n    119\n  ],\n  \"source_total_pages\": 172,\n  \"full_book\": false,\n  \"structural_checks_passed\": true,\n  \"textual_accuracy_not_proven\": true,\n  \"human_confirmation_status\": \"not_reestablished_by_replay\",\n  \"warnings\": [],\n  \"unresolved_review_items\": [\n    {\n      \"page\": 6,\n      \"stage\": \"final\",\n      \"issue\": \"SAFETY_TEST_PENDING_SENTINEL\"\n    }\n  ]\n}\n"
+    },
+    {
+      "test": "invalid_raw_immutable",
+      "returncode": 1,
+      "output": "JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\n",
+      "invalid_existing_bytes_unchanged": true
+    }
+  ],
+  "source_work_unchanged": true,
+  "note": "All faults injected in separate disposable copies, not original source/retained outputs."
+}

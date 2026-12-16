@@ -1,0 +1,453 @@
+{
+  "validation_mode": "retained three-page replay + optional isolated live inference",
+  "source_dataset": "/workspace/github-delivery-01/wiki-data/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП_数据",
+  "source_pdf_sha256": "3fa35838314afdad9cbdeeb1a2b8075011f2b7d3e9d030d1605114a83823d9af",
+  "pages": [
+    {
+      "pdf_page": 6,
+      "size": [
+        1190,
+        1684
+      ],
+      "pixels_identical": true,
+      "original_png_sha256": "99c260af86783cde915de72a47bb4e893282e84ce6ac19e50c277e1e08ec4b27",
+      "raw_lines": 69,
+      "final_line_records": 75,
+      "active_final_lines": 74
+    },
+    {
+      "pdf_page": 18,
+      "size": [
+        1190,
+        1684
+      ],
+      "pixels_identical": true,
+      "original_png_sha256": "3c72d066a3c0b8e6604647be059fe19f7aff6ea3c21bb4ea9e960b6b9fe3fedb",
+      "raw_lines": 69,
+      "final_line_records": 77,
+      "active_final_lines": 48
+    },
+    {
+      "pdf_page": 119,
+      "size": [
+        1190,
+        1684
+      ],
+      "pixels_identical": true,
+      "original_png_sha256": "f895f447775bc685e71923f9167adfde2709680508cddc8d58cdf53c24b4da9b",
+      "raw_lines": 80,
+      "final_line_records": 81,
+      "active_final_lines": 80
+    }
+  ],
+  "checks": {
+    "existing_wiki_schema": true,
+    "all_five_retained_artifact_types": true,
+    "full_source_png_pixels_identical": true,
+    "stable_raw_ids": true,
+    "source_and_image_hashes": true,
+    "duplicate_ids_rejected": true,
+    "out_of_bounds_rejected": true,
+    "export_overwrite_blocked": true,
+    "render_config_overwrite_blocked": true,
+    "identical_replay_unchanged": true,
+    "unfilled_adjudication_blocked": true,
+    "downstream_scan_and_page_contract": true
+  },
+  "live_inference": {
+    "stage": "inference",
+    "processed_pdf_pages": [
+      6
+    ],
+    "det_limit": 1800,
+    "worker_python": "/workspace/ocr_work/venv/bin/python",
+    "cache": "/workspace/ocr_work/cache",
+    "runtime": {
+      "main": {
+        "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "python": "3.12.14",
+        "packages": {
+          "PyMuPDF": "1.26.6",
+          "Pillow": "13.0.0",
+          "jsonschema": "4.26.0",
+          "paddleocr": null,
+          "paddlex": null,
+          "paddlepaddle": null,
+          "numpy": "2.3.5",
+          "opencv-python": null,
+          "opencv-contrib-python": null
+        }
+      },
+      "paddle_worker": {
+        "executable": "/workspace/ocr_work/venv/bin/python",
+        "python": "3.12.14",
+        "packages": {
+          "PyMuPDF": null,
+          "Pillow": "13.0.0",
+          "jsonschema": null,
+          "paddleocr": "3.7.0",
+          "paddlex": "3.7.2",
+          "paddlepaddle": "3.2.2",
+          "numpy": "2.3.5",
+          "opencv-python": null,
+          "opencv-contrib-python": "4.10.0.84"
+        }
+      },
+      "model_cache": [
+        {
+          "name": "PP-OCRv5_mobile_det",
+          "path": "/workspace/ocr_work/cache/official_models/PP-OCRv5_mobile_det",
+          "exists": true,
+          "files": [
+            {
+              "name": ".gitattributes",
+              "bytes": 1575,
+              "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e"
+            },
+            {
+              "name": "README.md",
+              "bytes": 16243,
+              "sha256": "4cc20ad6d41af86b3ce9885ffb0956e152574a2eb14179aeb07fd2d3956161ca"
+            },
+            {
+              "name": "config.json",
+              "bytes": 2871,
+              "sha256": "7ac1c33f377ba58561f4b89d3180b6add2b7c5c60a4edac90fa4e0ceccdc6665"
+            },
+            {
+              "name": "inference.json",
+              "bytes": 229777,
+              "sha256": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c"
+            },
+            {
+              "name": "inference.pdiparams",
+              "bytes": 4692937,
+              "sha256": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b"
+            },
+            {
+              "name": "inference.yml",
+              "bytes": 903,
+              "sha256": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+            }
+          ]
+        },
+        {
+          "name": "cyrillic_PP-OCRv5_mobile_rec",
+          "path": "/workspace/ocr_work/cache/official_models/cyrillic_PP-OCRv5_mobile_rec",
+          "exists": true,
+          "files": [
+            {
+              "name": ".gitattributes",
+              "bytes": 1575,
+              "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e"
+            },
+            {
+              "name": "README.md",
+              "bytes": 6947,
+              "sha256": "4cf17ac9ad8b912d40f539569493c7252833ff18b755193e937a502b5b6fbe06"
+            },
+            {
+              "name": "config.json",
+              "bytes": 18036,
+              "sha256": "b62d0464a75de5c367adbc13bf392a99074bf8c97f3429c4888447345528efee"
+            },
+            {
+              "name": "inference.json",
+              "bytes": 217712,
+              "sha256": "5d90f1bfca52d80c01de176c5238fae2459995a99ff1dbfe5319ab4ed1735df2"
+            },
+            {
+              "name": "inference.pdiparams",
+              "bytes": 7972691,
+              "sha256": "434dc9fa2a99fa3653e08f8cf793ae56be7dd41c35c4980e6255147cc02bbc80"
+            },
+            {
+              "name": "inference.yml",
+              "bytes": 6991,
+              "sha256": "5c76cc91fa98410178a09f498db10050d0ec1634a660053d3005ab7be581f501"
+            }
+          ]
+        },
+        {
+          "name": "PP-DocLayout-S",
+          "path": "/workspace/ocr_work/cache/official_models/PP-DocLayout-S",
+          "exists": true,
+          "files": [
+            {
+              "name": ".gitattributes",
+              "bytes": 1575,
+              "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e"
+            },
+            {
+              "name": "README.md",
+              "bytes": 7298,
+              "sha256": "d8d4f20e0d2c2e091f87adbf62b99ccbcd5230ef2239ee09dfc3056b0e0999f2"
+            },
+            {
+              "name": "config.json",
+              "bytes": 4715,
+              "sha256": "45f5757daf01694c4adba0eba7ff2854caf011f02c91bdbd2ef6eb06d7a0f488"
+            },
+            {
+              "name": "inference.json",
+              "bytes": 339876,
+              "sha256": "ac09e931895d4c442e5379ab3b7e9b583baf288e816ab7675ca519da9eb2a9d7"
+            },
+            {
+              "name": "inference.pdiparams",
+              "bytes": 4804904,
+              "sha256": "491c3382d84ca04d2033afbee0c105942ed82fea392bb4a19170646adebe088a"
+            },
+            {
+              "name": "inference.yml",
+              "bytes": 1579,
+              "sha256": "6f690098c438214c67822239a568f0bc2bbe97a8f02fba93e492d4f2c47523c3"
+            }
+          ]
+        }
+      ]
+    },
+    "timeout_seconds": 180.0,
+    "retries": 1,
+    "page_results": [
+      {
+        "page": 6,
+        "kind": "raw",
+        "status": "recognized_unreviewed",
+        "attempts": [
+          {
+            "attempt": 0,
+            "seconds": 5.6,
+            "status": "ok",
+            "log": "/workspace/textbook_ocr_skill_validation/finalrun/prepared/review/006_raw_attempt0_1796020697470883717.log"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "kind": "layout",
+        "status": "recognized_unreviewed",
+        "attempts": [
+          {
+            "attempt": 0,
+            "seconds": 2.678,
+            "status": "ok",
+            "log": "/workspace/textbook_ocr_skill_validation/finalrun/prepared/review/006_layout_attempt0_1796020703072783821.log"
+          }
+        ]
+      }
+    ]
+  },
+  "commands": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "replay",
+        "--dataset",
+        "/workspace/github-delivery-01/wiki-data/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП_数据",
+        "--pages",
+        "6,18,119",
+        "--output",
+        "/workspace/textbook_ocr_skill_validation/finalrun/replay"
+      ],
+      "returncode": 0,
+      "output": "Replayed 3 pages; no OCR or proofreading rerun\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "check",
+        "--work",
+        "/workspace/textbook_ocr_skill_validation/finalrun/replay",
+        "--require-final",
+        "--report",
+        "/workspace/textbook_ocr_skill_validation/finalrun/check.json"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"processed_pages\": [\n    6,\n    18,\n    119\n  ],\n  \"source_total_pages\": 172,\n  \"full_book\": false,\n  \"structural_checks_passed\": true,\n  \"textual_accuracy_not_proven\": true,\n  \"human_confirmation_status\": \"not_reestablished_by_replay\",\n  \"warnings\": [],\n  \"unresolved_review_items\": []\n}\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "replay",
+        "--dataset",
+        "/workspace/github-delivery-01/wiki-data/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП_数据",
+        "--pages",
+        "6,18,119",
+        "--output",
+        "/workspace/textbook_ocr_skill_validation/finalrun/replay"
+      ],
+      "returncode": 0,
+      "output": "Replayed 3 pages; no OCR or proofreading rerun\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "prepare",
+        "--pdf",
+        "/workspace/github-delivery-01/wiki-data/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП_数据/来源/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП.pdf",
+        "--book",
+        "数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП",
+        "--book-id",
+        "math-2026-grade4-part1",
+        "--language",
+        "kk-Cyrl",
+        "--pages",
+        "6,18,119",
+        "--scale",
+        "2",
+        "--output",
+        "/workspace/textbook_ocr_skill_validation/finalrun/prepared"
+      ],
+      "returncode": 0,
+      "output": "Prepared/reused 3 full-page images; PDF total 172\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "export",
+        "--work",
+        "/workspace/textbook_ocr_skill_validation/finalrun/replay",
+        "--output",
+        "/workspace/textbook_ocr_skill_validation/finalrun/export"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"processed_pages\": [\n    6,\n    18,\n    119\n  ],\n  \"source_total_pages\": 172,\n  \"full_book\": false,\n  \"structural_checks_passed\": true,\n  \"textual_accuracy_not_proven\": true,\n  \"human_confirmation_status\": \"not_reestablished_by_replay\",\n  \"warnings\": [],\n  \"unresolved_review_items\": []\n}\nEXPORTED /workspace/textbook_ocr_skill_validation/finalrun/export/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП_数据 ; no Wiki created without a real corrected_pdf\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "export",
+        "--work",
+        "/workspace/textbook_ocr_skill_validation/finalrun/replay",
+        "--output",
+        "/workspace/textbook_ocr_skill_validation/finalrun/export"
+      ],
+      "returncode": 1,
+      "output": "FileExistsError: Export destination must be new; existing datasets are immutable\n{\n  \"processed_pages\": [\n    6,\n    18,\n    119\n  ],\n  \"source_total_pages\": 172,\n  \"full_book\": false,\n  \"structural_checks_passed\": true,\n  \"textual_accuracy_not_proven\": true,\n  \"human_confirmation_status\": \"not_reestablished_by_replay\",\n  \"warnings\": [],\n  \"unresolved_review_items\": []\n}\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "handoff",
+        "--dataset",
+        "/workspace/textbook_ocr_skill_validation/finalrun/export/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП_数据",
+        "--output",
+        "/workspace/textbook_ocr_skill_validation/finalrun/handoff"
+      ],
+      "returncode": 0,
+      "output": "Downstream temporary scan manifest: /workspace/textbook_ocr_skill_validation/finalrun/handoff; 3 complete original pages; no units/modules generated\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "prepare",
+        "--pdf",
+        "/workspace/github-delivery-01/wiki-data/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП_数据/来源/数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП.pdf",
+        "--book",
+        "数学2026_哈语学生_哈语教材（4-1）_АЛМАТЫКІТАП",
+        "--book-id",
+        "math-2026-grade4-part1",
+        "--language",
+        "kk-Cyrl",
+        "--pages",
+        "6,18,119",
+        "--size",
+        "992x1418",
+        "--output",
+        "/workspace/textbook_ocr_skill_validation/finalrun/prepared"
+      ],
+      "returncode": 1,
+      "output": "FileExistsError: Conflicting retained file: /workspace/textbook_ocr_skill_validation/finalrun/prepared/source_profile.json; use a new output directory\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "infer",
+        "--work",
+        "/workspace/textbook_ocr_skill_validation/finalrun/prepared",
+        "--pages",
+        "6",
+        "--kind",
+        "both",
+        "--python",
+        "/workspace/ocr_work/venv/bin/python",
+        "--cache",
+        "/workspace/ocr_work/cache",
+        "--det-limit",
+        "1800",
+        "--timeout",
+        "180",
+        "--retries",
+        "1"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"stage\": \"inference\",\n  \"processed_pdf_pages\": [\n    6\n  ],\n  \"det_limit\": 1800,\n  \"worker_python\": \"/workspace/ocr_work/venv/bin/python\",\n  \"cache\": \"/workspace/ocr_work/cache\",\n  \"runtime\": {\n    \"main\": {\n      \"executable\": \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python\",\n      \"python\": \"3.12.14\",\n      \"packages\": {\n        \"PyMuPDF\": \"1.26.6\",\n        \"Pillow\": \"13.0.0\",\n        \"jsonschema\": \"4.26.0\",\n        \"paddleocr\": null,\n        \"paddlex\": null,\n        \"paddlepaddle\": null,\n        \"numpy\": \"2.3.5\",\n        \"opencv-python\": null,\n        \"opencv-contrib-python\": null\n      }\n    },\n    \"paddle_worker\": {\n      \"executable\": \"/workspace/ocr_work/venv/bin/python\",\n      \"python\": \"3.12.14\",\n      \"packages\": {\n        \"PyMuPDF\": null,\n        \"Pillow\": \"13.0.0\",\n        \"jsonschema\": null,\n        \"paddleocr\": \"3.7.0\",\n        \"paddlex\": \"3.7.2\",\n        \"paddlepaddle\": \"3.2.2\",\n        \"numpy\": \"2.3.5\",\n        \"opencv-python\": null,\n        \"opencv-contrib-python\": \"4.10.0.84\"\n      }\n    },\n    \"model_cache\": [\n      {\n        \"name\": \"PP-OCRv5_mobile_det\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/PP-OCRv5_mobile_det\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 16243,\n            \"sha256\": \"4cc20ad6d41af86b3ce9885ffb0956e152574a2eb14179aeb07fd2d3956161ca\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 2871,\n            \"sha256\": \"7ac1c33f377ba58561f4b89d3180b6add2b7c5c60a4edac90fa4e0ceccdc6665\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 229777,\n            \"sha256\": \"05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 4692937,\n            \"sha256\": \"afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 903,\n            \"sha256\": \"98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699\"\n          }\n        ]\n      },\n      {\n        \"name\": \"cyrillic_PP-OCRv5_mobile_rec\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/cyrillic_PP-OCRv5_mobile_rec\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 6947,\n            \"sha256\": \"4cf17ac9ad8b912d40f539569493c7252833ff18b755193e937a502b5b6fbe06\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 18036,\n            \"sha256\": \"b62d0464a75de5c367adbc13bf392a99074bf8c97f3429c4888447345528efee\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 217712,\n            \"sha256\": \"5d90f1bfca52d80c01de176c5238fae2459995a99ff1dbfe5319ab4ed1735df2\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 7972691,\n            \"sha256\": \"434dc9fa2a99fa3653e08f8cf793ae56be7dd41c35c4980e6255147cc02bbc80\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 6991,\n            \"sha256\": \"5c76cc91fa98410178a09f498db10050d0ec1634a660053d3005ab7be581f501\"\n          }\n        ]\n      },\n      {\n        \"name\": \"PP-DocLayout-S\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/PP-DocLayout-S\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 7298,\n            \"sha256\": \"d8d4f20e0d2c2e091f87adbf62b99ccbcd5230ef2239ee09dfc3056b0e0999f2\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 4715,\n            \"sha256\": \"45f5757daf01694c4adba0eba7ff2854caf011f02c91bdbd2ef6eb06d7a0f488\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 339876,\n            \"sha256\": \"ac09e931895d4c442e5379ab3b7e9b583baf288e816ab7675ca519da9eb2a9d7\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 4804904,\n            \"sha256\": \"491c3382d84ca04d2033afbee0c105942ed82fea392bb4a19170646adebe088a\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 1579,\n            \"sha256\": \"6f690098c438214c67822239a568f0bc2bbe97a8f02fba93e492d4f2c47523c3\"\n          }\n        ]\n      }\n    ]\n  },\n  \"timeout_seconds\": 180.0,\n  \"retries\": 1,\n  \"page_results\": [\n    {\n      \"page\": 6,\n      \"kind\": \"raw\",\n      \"status\": \"recognized_unreviewed\",\n      \"attempts\": [\n        {\n          \"attempt\": 0,\n          \"seconds\": 5.6,\n          \"status\": \"ok\",\n          \"log\": \"/workspace/textbook_ocr_skill_validation/finalrun/prepared/review/006_raw_attempt0_1796020697470883717.log\"\n        }\n      ]\n    },\n    {\n      \"page\": 6,\n      \"kind\": \"layout\",\n      \"status\": \"recognized_unreviewed\",\n      \"attempts\": [\n        {\n          \"attempt\": 0,\n          \"seconds\": 2.678,\n          \"status\": \"ok\",\n          \"log\": \"/workspace/textbook_ocr_skill_validation/finalrun/prepared/review/006_layout_attempt0_1796020703072783821.log\"\n        }\n      ]\n    }\n  ]\n}\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "infer",
+        "--work",
+        "/workspace/textbook_ocr_skill_validation/finalrun/prepared",
+        "--pages",
+        "6",
+        "--kind",
+        "both",
+        "--python",
+        "/workspace/ocr_work/venv/bin/python",
+        "--cache",
+        "/workspace/ocr_work/cache",
+        "--det-limit",
+        "1800",
+        "--timeout",
+        "180",
+        "--retries",
+        "1"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"stage\": \"inference\",\n  \"processed_pdf_pages\": [\n    6\n  ],\n  \"det_limit\": 1800,\n  \"worker_python\": \"/workspace/ocr_work/venv/bin/python\",\n  \"cache\": \"/workspace/ocr_work/cache\",\n  \"runtime\": {\n    \"main\": {\n      \"executable\": \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python\",\n      \"python\": \"3.12.14\",\n      \"packages\": {\n        \"PyMuPDF\": \"1.26.6\",\n        \"Pillow\": \"13.0.0\",\n        \"jsonschema\": \"4.26.0\",\n        \"paddleocr\": null,\n        \"paddlex\": null,\n        \"paddlepaddle\": null,\n        \"numpy\": \"2.3.5\",\n        \"opencv-python\": null,\n        \"opencv-contrib-python\": null\n      }\n    },\n    \"paddle_worker\": {\n      \"executable\": \"/workspace/ocr_work/venv/bin/python\",\n      \"python\": \"3.12.14\",\n      \"packages\": {\n        \"PyMuPDF\": null,\n        \"Pillow\": \"13.0.0\",\n        \"jsonschema\": null,\n        \"paddleocr\": \"3.7.0\",\n        \"paddlex\": \"3.7.2\",\n        \"paddlepaddle\": \"3.2.2\",\n        \"numpy\": \"2.3.5\",\n        \"opencv-python\": null,\n        \"opencv-contrib-python\": \"4.10.0.84\"\n      }\n    },\n    \"model_cache\": [\n      {\n        \"name\": \"PP-OCRv5_mobile_det\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/PP-OCRv5_mobile_det\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 16243,\n            \"sha256\": \"4cc20ad6d41af86b3ce9885ffb0956e152574a2eb14179aeb07fd2d3956161ca\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 2871,\n            \"sha256\": \"7ac1c33f377ba58561f4b89d3180b6add2b7c5c60a4edac90fa4e0ceccdc6665\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 229777,\n            \"sha256\": \"05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 4692937,\n            \"sha256\": \"afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 903,\n            \"sha256\": \"98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699\"\n          }\n        ]\n      },\n      {\n        \"name\": \"cyrillic_PP-OCRv5_mobile_rec\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/cyrillic_PP-OCRv5_mobile_rec\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 6947,\n            \"sha256\": \"4cf17ac9ad8b912d40f539569493c7252833ff18b755193e937a502b5b6fbe06\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 18036,\n            \"sha256\": \"b62d0464a75de5c367adbc13bf392a99074bf8c97f3429c4888447345528efee\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 217712,\n            \"sha256\": \"5d90f1bfca52d80c01de176c5238fae2459995a99ff1dbfe5319ab4ed1735df2\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 7972691,\n            \"sha256\": \"434dc9fa2a99fa3653e08f8cf793ae56be7dd41c35c4980e6255147cc02bbc80\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 6991,\n            \"sha256\": \"5c76cc91fa98410178a09f498db10050d0ec1634a660053d3005ab7be581f501\"\n          }\n        ]\n      },\n      {\n        \"name\": \"PP-DocLayout-S\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/PP-DocLayout-S\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 7298,\n            \"sha256\": \"d8d4f20e0d2c2e091f87adbf62b99ccbcd5230ef2239ee09dfc3056b0e0999f2\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 4715,\n            \"sha256\": \"45f5757daf01694c4adba0eba7ff2854caf011f02c91bdbd2ef6eb06d7a0f488\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 339876,\n            \"sha256\": \"ac09e931895d4c442e5379ab3b7e9b583baf288e816ab7675ca519da9eb2a9d7\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 4804904,\n            \"sha256\": \"491c3382d84ca04d2033afbee0c105942ed82fea392bb4a19170646adebe088a\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 1579,\n            \"sha256\": \"6f690098c438214c67822239a568f0bc2bbe97a8f02fba93e492d4f2c47523c3\"\n          }\n        ]\n      }\n    ]\n  },\n  \"timeout_seconds\": 180.0,\n  \"retries\": 1,\n  \"page_results\": [\n    {\n      \"page\": 6,\n      \"kind\": \"raw\",\n      \"status\": \"reused_valid\",\n      \"attempts\": 0\n    },\n    {\n      \"page\": 6,\n      \"kind\": \"layout\",\n      \"status\": \"reused_valid\",\n      \"attempts\": 0\n    }\n  ]\n}\n"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr.py",
+        "infer",
+        "--work",
+        "/workspace/textbook_ocr_skill_validation/finalrun/prepared",
+        "--pages",
+        "18",
+        "--kind",
+        "raw",
+        "--python",
+        "/workspace/ocr_work/venv/bin/python",
+        "--cache",
+        "/workspace/ocr_work/cache",
+        "--det-limit",
+        "1800",
+        "--timeout",
+        "0.001",
+        "--retries",
+        "1"
+      ],
+      "returncode": 1,
+      "output": "RuntimeError: Some pages failed; rerun only those page numbers in this same revision\n{\n  \"stage\": \"inference\",\n  \"processed_pdf_pages\": [\n    18\n  ],\n  \"det_limit\": 1800,\n  \"worker_python\": \"/workspace/ocr_work/venv/bin/python\",\n  \"cache\": \"/workspace/ocr_work/cache\",\n  \"runtime\": {\n    \"main\": {\n      \"executable\": \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python\",\n      \"python\": \"3.12.14\",\n      \"packages\": {\n        \"PyMuPDF\": \"1.26.6\",\n        \"Pillow\": \"13.0.0\",\n        \"jsonschema\": \"4.26.0\",\n        \"paddleocr\": null,\n        \"paddlex\": null,\n        \"paddlepaddle\": null,\n        \"numpy\": \"2.3.5\",\n        \"opencv-python\": null,\n        \"opencv-contrib-python\": null\n      }\n    },\n    \"paddle_worker\": {\n      \"executable\": \"/workspace/ocr_work/venv/bin/python\",\n      \"python\": \"3.12.14\",\n      \"packages\": {\n        \"PyMuPDF\": null,\n        \"Pillow\": \"13.0.0\",\n        \"jsonschema\": null,\n        \"paddleocr\": \"3.7.0\",\n        \"paddlex\": \"3.7.2\",\n        \"paddlepaddle\": \"3.2.2\",\n        \"numpy\": \"2.3.5\",\n        \"opencv-python\": null,\n        \"opencv-contrib-python\": \"4.10.0.84\"\n      }\n    },\n    \"model_cache\": [\n      {\n        \"name\": \"PP-OCRv5_mobile_det\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/PP-OCRv5_mobile_det\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 16243,\n            \"sha256\": \"4cc20ad6d41af86b3ce9885ffb0956e152574a2eb14179aeb07fd2d3956161ca\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 2871,\n            \"sha256\": \"7ac1c33f377ba58561f4b89d3180b6add2b7c5c60a4edac90fa4e0ceccdc6665\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 229777,\n            \"sha256\": \"05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 4692937,\n            \"sha256\": \"afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 903,\n            \"sha256\": \"98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699\"\n          }\n        ]\n      },\n      {\n        \"name\": \"cyrillic_PP-OCRv5_mobile_rec\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/cyrillic_PP-OCRv5_mobile_rec\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 6947,\n            \"sha256\": \"4cf17ac9ad8b912d40f539569493c7252833ff18b755193e937a502b5b6fbe06\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 18036,\n            \"sha256\": \"b62d0464a75de5c367adbc13bf392a99074bf8c97f3429c4888447345528efee\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 217712,\n            \"sha256\": \"5d90f1bfca52d80c01de176c5238fae2459995a99ff1dbfe5319ab4ed1735df2\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 7972691,\n            \"sha256\": \"434dc9fa2a99fa3653e08f8cf793ae56be7dd41c35c4980e6255147cc02bbc80\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 6991,\n            \"sha256\": \"5c76cc91fa98410178a09f498db10050d0ec1634a660053d3005ab7be581f501\"\n          }\n        ]\n      },\n      {\n        \"name\": \"PP-DocLayout-S\",\n        \"path\": \"/workspace/ocr_work/cache/official_models/PP-DocLayout-S\",\n        \"exists\": true,\n        \"files\": [\n          {\n            \"name\": \".gitattributes\",\n            \"bytes\": 1575,\n            \"sha256\": \"a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e\"\n          },\n          {\n            \"name\": \"README.md\",\n            \"bytes\": 7298,\n            \"sha256\": \"d8d4f20e0d2c2e091f87adbf62b99ccbcd5230ef2239ee09dfc3056b0e0999f2\"\n          },\n          {\n            \"name\": \"config.json\",\n            \"bytes\": 4715,\n            \"sha256\": \"45f5757daf01694c4adba0eba7ff2854caf011f02c91bdbd2ef6eb06d7a0f488\"\n          },\n          {\n            \"name\": \"inference.json\",\n            \"bytes\": 339876,\n            \"sha256\": \"ac09e931895d4c442e5379ab3b7e9b583baf288e816ab7675ca519da9eb2a9d7\"\n          },\n          {\n            \"name\": \"inference.pdiparams\",\n            \"bytes\": 4804904,\n            \"sha256\": \"491c3382d84ca04d2033afbee0c105942ed82fea392bb4a19170646adebe088a\"\n          },\n          {\n            \"name\": \"inference.yml\",\n            \"bytes\": 1579,\n            \"sha256\": \"6f690098c438214c67822239a568f0bc2bbe97a8f02fba93e492d4f2c47523c3\"\n          }\n        ]\n      }\n    ]\n  },\n  \"timeout_seconds\": 0.001,\n  \"retries\": 1,\n  \"page_results\": [\n    {\n      \"page\": 18,\n      \"kind\": \"raw\",\n      \"status\": \"failed\",\n      \"attempts\": [\n        {\n          \"attempt\": 0,\n          \"status\": \"failed\",\n          \"error\": \"Command '['/workspace/ocr_work/venv/bin/python', '/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr_worker.py', '--image', '/workspace/textbook_ocr_skill_validation/finalrun/prepared/original/018.png', '--page', '18', '--output', '/workspace/textbook_ocr_skill_validation/finalrun/prepared/raw/018.json.attempt0_1796020706284117623.partial', '--kind', 'raw', '--cache', '/workspace/ocr_work/cache', '--language', 'kk-Cyrl', '--det-limit', '1800']' timed out after 0.000987405001069419 seconds\",\n          \"log\": \"/workspace/textbook_ocr_skill_validation/finalrun/prepared/review/018_raw_attempt0_1796020706284127299.log\"\n        },\n        {\n          \"attempt\": 1,\n          \"status\": \"failed\",\n          \"error\": \"Command '['/workspace/ocr_work/venv/bin/python', '/workspace/github-delivery-01/.agents/skills/textbook-ocr/scripts/ocr_worker.py', '--image', '/workspace/textbook_ocr_skill_validation/finalrun/prepared/original/018.png', '--page', '18', '--output', '/workspace/textbook_ocr_skill_validation/finalrun/prepared/raw/018.json.attempt1_1796020706286849133.partial', '--kind', 'raw', '--cache', '/workspace/ocr_work/cache', '--language', 'kk-Cyrl', '--det-limit', '1800']' timed out after 0.0009948240003723186 seconds\",\n          \"log\": \"/workspace/textbook_ocr_skill_validation/finalrun/prepared/review/018_raw_attempt1_1796020706286868130.log\"\n        }\n      ]\n    }\n  ]\n}\n"
+    }
+  ],
+  "limits": [
+    "Not a fresh three-page proofreading pass; original final data reused unchanged.",
+    "No human/teacher confirmation asserted. Source images directly inspected by root Agent separately.",
+    "Structural success cannot prove absence of missed text or correct 2D mathematics.",
+    "Temporary handoff is not a complete segmentation lesson and creates no modules."
+  ]
+}

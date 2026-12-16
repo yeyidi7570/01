@@ -1,0 +1,73 @@
+{
+  "page": 42,
+  "corrections": {
+    "15": "15 см",
+    "16": "30 м",
+    "17": "3 м",
+    "18": "c",
+    "22": "м³"
+  },
+  "additions": [
+    {
+      "bbox": [
+        784,
+        165,
+        809,
+        198
+      ],
+      "text": "4",
+      "reason": "Суретте анық көрінеді, бастапқы OCR өткізіп алған."
+    },
+    {
+      "bbox": [
+        145,
+        431,
+        175,
+        462
+      ],
+      "text": "V",
+      "reason": "Суретте анық көрінеді, бастапқы OCR өткізіп алған."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        440,
+        406,
+        533,
+        479
+      ],
+      "transcription": "39 040\nдм³",
+      "reason": "Суреттегі амалдар мен орналасуын тура көшіру.",
+      "source_line_ids": [
+        "19",
+        "21"
+      ]
+    },
+    {
+      "bbox": [
+        590,
+        404,
+        697,
+        479
+      ],
+      "transcription": "150 000\nм³",
+      "reason": "Суреттегі амалдар мен орналасуын тура көшіру.",
+      "source_line_ids": [
+        "20",
+        "22"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      42
+    ],
+    "printed_page_number": 40,
+    "status": "AI ұсынысы"
+  }
+}

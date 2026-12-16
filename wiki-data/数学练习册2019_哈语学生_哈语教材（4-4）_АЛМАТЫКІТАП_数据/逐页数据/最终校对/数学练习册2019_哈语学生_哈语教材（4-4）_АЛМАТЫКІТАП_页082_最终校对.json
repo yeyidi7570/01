@@ -1,0 +1,151 @@
+{
+  "page": 82,
+  "pdf_page_number": 82,
+  "width": 936,
+  "height": 1219,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        697,
+        23
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          697,
+          0
+        ],
+        [
+          697,
+          23
+        ],
+        [
+          238,
+          23
+        ]
+      ],
+      "score": 0.9745874404907227,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "81",
+      "bbox": [
+        801,
+        1116,
+        843,
+        1150
+      ],
+      "poly": [
+        [
+          801,
+          1116
+        ],
+        [
+          843,
+          1116
+        ],
+        [
+          843,
+          1150
+        ],
+        [
+          801,
+          1150
+        ]
+      ],
+      "score": 0.9997542500495911,
+      "raw_text": "81",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        228,
+        1181,
+        712,
+        1198
+      ],
+      "poly": [
+        [
+          228,
+          1181
+        ],
+        [
+          712,
+          1181
+        ],
+        [
+          712,
+          1198
+        ],
+        [
+          228,
+          1198
+        ]
+      ],
+      "score": 0.9862961173057556,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1199,
+        841,
+        1218
+      ],
+      "poly": [
+        [
+          91,
+          1201
+        ],
+        [
+          841,
+          1199
+        ],
+        [
+          841,
+          1216
+        ],
+        [
+          91,
+          1218
+        ]
+      ],
+      "score": 0.9948576092720032,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary source-image adjudication",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "363705b8a588edebcd2b7df2af61f7f9ca417caf82de0d6e9186501ca3f2dd6b"
+  }
+}
