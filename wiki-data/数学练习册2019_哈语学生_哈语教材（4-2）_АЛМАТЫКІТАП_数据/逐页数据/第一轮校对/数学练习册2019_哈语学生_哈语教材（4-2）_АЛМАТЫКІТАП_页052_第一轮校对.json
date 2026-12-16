@@ -1,0 +1,54 @@
+{
+  "page": 52,
+  "corrections": {},
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        596,
+        324,
+        870,
+        365
+      ],
+      "transcription": "керек. v₁ + v₂ = vбірл.",
+      "reason": "Математикалық жазылымды түпнұсқаға сай сақтау",
+      "source_line_ids": [
+        "7",
+        "8"
+      ]
+    },
+    {
+      "bbox": [
+        105,
+        428,
+        461,
+        466
+      ],
+      "transcription": "ке бөлу керек. t = A : vбірл.",
+      "reason": "Математикалық жазылымды түпнұсқаға сай сақтау",
+      "source_line_ids": []
+    },
+    {
+      "bbox": [
+        105,
+        536,
+        589,
+        575
+      ],
+      "transcription": "уақытқа көбейту керек. A = vбірл. · t",
+      "reason": "Математикалық жазылымды түпнұсқаға сай сақтау",
+      "source_line_ids": [
+        "19"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      52
+    ]
+  }
+}

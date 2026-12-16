@@ -1,0 +1,44 @@
+{
+  "page": 67,
+  "corrections": {
+    "2": "Кездесу қозғалысына берілген есептерді теңдеудің",
+    "11": "",
+    "13": "x –"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        264,
+        477,
+        310,
+        509
+      ],
+      "transcription": "v₁=",
+      "reason": "Сызбадағы жылдамдық белгісін OCR өткізіп алған.",
+      "source_line_ids": []
+    },
+    {
+      "bbox": [
+        720,
+        477,
+        767,
+        509
+      ],
+      "transcription": "v₂=",
+      "reason": "Индексті белгі толық танылмаған.",
+      "source_line_ids": [
+        "11"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      67
+    ]
+  }
+}

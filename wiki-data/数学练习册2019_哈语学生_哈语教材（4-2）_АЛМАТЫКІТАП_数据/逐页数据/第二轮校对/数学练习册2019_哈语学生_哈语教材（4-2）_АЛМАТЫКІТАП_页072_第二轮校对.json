@@ -1,0 +1,40 @@
+{
+  "page": 72,
+  "corrections": {
+    "1": "2. Әлия тіктөртбұрышты 0",
+    "11": "а)",
+    "12": "ә)"
+  },
+  "additions": [
+    {
+      "bbox": [
+        502,
+        352,
+        526,
+        380
+      ],
+      "text": "0",
+      "reason": "OCR өткізіп алған анық белгі."
+    },
+    {
+      "bbox": [
+        500,
+        687,
+        526,
+        714
+      ],
+      "text": "0",
+      "reason": "OCR өткізіп алған анық белгі."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      72
+    ]
+  }
+}

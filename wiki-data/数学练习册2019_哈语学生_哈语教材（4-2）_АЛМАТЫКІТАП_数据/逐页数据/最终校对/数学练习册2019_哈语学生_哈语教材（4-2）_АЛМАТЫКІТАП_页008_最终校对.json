@@ -1,0 +1,306 @@
+{
+  "page": 8,
+  "pdf_page_number": 8,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        697,
+        24
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          697,
+          0
+        ],
+        [
+          697,
+          24
+        ],
+        [
+          238,
+          24
+        ]
+      ],
+      "score": 0.9517834782600403,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "№",
+      "bbox": [
+        54,
+        897,
+        97,
+        934
+      ],
+      "poly": [
+        [
+          54,
+          897
+        ],
+        [
+          97,
+          897
+        ],
+        [
+          97,
+          934
+        ],
+        [
+          54,
+          934
+        ]
+      ],
+      "score": 0.7836739420890808,
+      "raw_text": "№",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "Менің қолымнан келеді",
+      "bbox": [
+        324,
+        900,
+        628,
+        930
+      ],
+      "poly": [
+        [
+          324,
+          900
+        ],
+        [
+          628,
+          902
+        ],
+        [
+          628,
+          930
+        ],
+        [
+          324,
+          928
+        ]
+      ],
+      "score": 0.9688501954078674,
+      "raw_text": "Менің қолымнан келеді",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "1.",
+      "bbox": [
+        62,
+        948,
+        96,
+        981
+      ],
+      "poly": [
+        [
+          62,
+          948
+        ],
+        [
+          96,
+          948
+        ],
+        [
+          96,
+          981
+        ],
+        [
+          62,
+          981
+        ]
+      ],
+      "score": 0.9989830255508423,
+      "raw_text": "1.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "2.",
+      "bbox": [
+        60,
+        990,
+        97,
+        1029
+      ],
+      "poly": [
+        [
+          60,
+          990
+        ],
+        [
+          97,
+          990
+        ],
+        [
+          97,
+          1029
+        ],
+        [
+          60,
+          1029
+        ]
+      ],
+      "score": 0.9986597299575806,
+      "raw_text": "2.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "3.",
+      "bbox": [
+        58,
+        1036,
+        96,
+        1072
+      ],
+      "poly": [
+        [
+          58,
+          1036
+        ],
+        [
+          96,
+          1036
+        ],
+        [
+          96,
+          1072
+        ],
+        [
+          58,
+          1072
+        ]
+      ],
+      "score": 0.994612455368042,
+      "raw_text": "3.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "7",
+      "bbox": [
+        829,
+        1128,
+        839,
+        1139
+      ],
+      "poly": [
+        [
+          829,
+          1128
+        ],
+        [
+          839,
+          1128
+        ],
+        [
+          839,
+          1139
+        ],
+        [
+          829,
+          1139
+        ]
+      ],
+      "score": 0.9705646634101868,
+      "raw_text": "7",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        226,
+        1189,
+        712,
+        1213
+      ],
+      "poly": [
+        [
+          226,
+          1189
+        ],
+        [
+          712,
+          1193
+        ],
+        [
+          712,
+          1213
+        ],
+        [
+          226,
+          1210
+        ]
+      ],
+      "score": 0.9923527836799622,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "8",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        92,
+        1212,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          92,
+          1212
+        ],
+        [
+          841,
+          1212
+        ],
+        [
+          841,
+          1229
+        ],
+        [
+          92,
+          1229
+        ]
+      ],
+      "score": 0.9838471412658691,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "primary Codex agent; direct original scan comparison",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "635fa9bef0c078728ff5ca5725d59d6b3ae70871bb42ad24c2814d3726b2eab9"
+  }
+}
