@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材 PDF 与 OCR"
+  short_description: "复用完整原图，执行 PP-OCRv5、两轮独立视觉校对及下游交付"
+  default_prompt: "使用 $textbook-ocr，先盘点真实教材、既有 OCR 和页图，在指定范围内复用或完成识别、独立校对与检查；保留来源，不覆盖历史，不自动发布。"

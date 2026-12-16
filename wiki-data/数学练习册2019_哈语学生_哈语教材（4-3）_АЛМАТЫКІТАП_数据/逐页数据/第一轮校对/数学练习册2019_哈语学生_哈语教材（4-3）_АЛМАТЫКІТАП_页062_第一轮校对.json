@@ -1,0 +1,51 @@
+{
+  "page": 62,
+  "corrections": {
+    "4": "1. Теңдеулердің біреуін шеш."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        79,
+        320,
+        351,
+        385
+      ],
+      "transcription": "45/140 − x = 12/140 + 21/140",
+      "reason": "Бөлшек жазылуы мен амалдардың кеңістіктік орналасуы.",
+      "source_line_ids": [
+        "5",
+        "6",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "bbox": [
+        465,
+        321,
+        825,
+        386
+      ],
+      "transcription": "36/125 + 14/125 + y = 75/125 + 14/125",
+      "reason": "Бөлшек жазылуы мен амалдардың кеңістіктік орналасуы.",
+      "source_line_ids": [
+        "7",
+        "8",
+        "9",
+        "13"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      62
+    ]
+  }
+}

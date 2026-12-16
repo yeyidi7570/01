@@ -1,0 +1,45 @@
+{
+  "page": 61,
+  "corrections": {},
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        275,
+        108,
+        373,
+        173
+      ],
+      "transcription": "4 + 3/17",
+      "reason": "Бөлшек жазылуы мен амалдардың кеңістіктік орналасуы.",
+      "source_line_ids": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "bbox": [
+        497,
+        108,
+        622,
+        172
+      ],
+      "transcription": "18 + 27/100",
+      "reason": "Бөлшек жазылуы мен амалдардың кеңістіктік орналасуы.",
+      "source_line_ids": [
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      61
+    ]
+  }
+}

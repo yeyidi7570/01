@@ -1,0 +1,270 @@
+{
+  "recorded_at_utc": "2026-12-16T07:59:58.655896+00:00",
+  "book_id": "math-workbook-2019-kk-grade4-part3-almatykitap",
+  "source_pages": 93,
+  "source_render_scale": 2,
+  "inference": [
+    {
+      "record": "inference_1797406872023932399.json",
+      "kind": "layout",
+      "pages": 93,
+      "all_first_attempts_ok": true
+    },
+    {
+      "record": "inference_1797407028140895212.json",
+      "kind": "raw",
+      "pages": 93,
+      "all_first_attempts_ok": true
+    }
+  ],
+  "review": {
+    "round1": {
+      "agents": 6,
+      "ranges": [
+        [
+          1,
+          16
+        ],
+        [
+          17,
+          32
+        ],
+        [
+          33,
+          48
+        ],
+        [
+          49,
+          63
+        ],
+        [
+          64,
+          78
+        ],
+        [
+          79,
+          93
+        ]
+      ],
+      "pages": 93
+    },
+    "round2": {
+      "fresh_context_agents": 6,
+      "ranges": [
+        [
+          1,
+          16
+        ],
+        [
+          17,
+          32
+        ],
+        [
+          33,
+          48
+        ],
+        [
+          49,
+          63
+        ],
+        [
+          64,
+          78
+        ],
+        [
+          79,
+          93
+        ]
+      ],
+      "pages": 93,
+      "inputs": "source scans and raw OCR, no round1 output"
+    },
+    "primary_pages_directly_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "disagreement_counts": {
+      "line": 215,
+      "additions": 25,
+      "math_regions": 22
+    },
+    "explicit_adjudication_objects": 262,
+    "adjudication_file": "retained_history/adjudication/decisions.completed.json",
+    "human_confirmation_status": "not_recorded"
+  },
+  "pdf_checks": {
+    "pages": 93,
+    "page_sizes_preserved": true,
+    "all_pages_rendered": true,
+    "all_final_line_copy_checks_passed": true,
+    "all_fonts_embedded": true,
+    "unexpected_full_body_page_images": [],
+    "fallback_font_has_all_requested_kazakh_glyphs": true,
+    "character_counts_in_pdf": {
+      "Ә": 26,
+      "Ғ": 1,
+      "Қ": 66,
+      "Ң": 0,
+      "Ө": 14,
+      "Ұ": 2,
+      "Ү": 5,
+      "Һ": 0,
+      "І": 7,
+      "ә": 199,
+      "ғ": 420,
+      "қ": 659,
+      "ң": 486,
+      "ө": 247,
+      "ұ": 218,
+      "ү": 185,
+      "һ": 0,
+      "і": 1338
+    }
+  },
+  "visual_checks": {
+    "primary_inspected_all_24_full_page_contact_sheets": true,
+    "corrected_v1_findings": [
+      "PDF5 two-line title overlap: retain exact localized heading source crop with literal text",
+      "Cyan teaching-objective backgrounds: remove residual glyph smearing without changing text or source files"
+    ],
+    "reinspection": "Updated header sheets PDF1-60 plus full contacts PDF61-93; content below headers unchanged by V2 except reviewed title crop.",
+    "source_graphics_are_localized": true,
+    "empty_answers_preserved": true
+  },
+  "unresolved_original_review_notes": [
+    {
+      "page": 40,
+      "items": [
+        {
+          "bbox": [
+            225,
+            1189,
+            713,
+            1213
+          ],
+          "reason": "Төменгі сутаңбаның бірінші жолы бұл сканда анық көрінбейді; мәтін ойдан қосылмады."
+        }
+      ]
+    },
+    {
+      "page": 93,
+      "items": [
+        "Very small publication/contact print is limited by original resolution; source preserved. AI review is not named human confirmation."
+      ]
+    }
+  ],
+  "primary_resolution_notes": [
+    {
+      "page": 40,
+      "item": "round2 faint watermark uncertainty",
+      "resolution": "Primary enlarged footer040.png and read literal first watermark line; original round2 uncertainty retained as history."
+    }
+  ],
+  "limitations": [
+    "Two independent AI visual reviews and primary AI adjudication; no teacher/human confirmation.",
+    "Complex mathematical layout, graphs, selected tables/forms and labels retained as localized source graphics plus literal searchable text; not a formal equation/table parser.",
+    "Original microprint, approximate font and paper/grid texture limit perfect reproduction.",
+    "Printed incorrect exercises and unusual wording intentionally preserved."
+  ],
+  "unchanged": [
+    "source PDF",
+    "full original PNGs",
+    "raw OCR",
+    "both independent review rounds",
+    "past books",
+    "Wiki",
+    "Base",
+    "KLP"
+  ]
+}

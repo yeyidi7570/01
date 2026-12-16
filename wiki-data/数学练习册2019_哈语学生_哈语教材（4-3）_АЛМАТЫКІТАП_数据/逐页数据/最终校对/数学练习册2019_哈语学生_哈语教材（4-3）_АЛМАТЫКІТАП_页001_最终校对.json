@@ -1,0 +1,275 @@
+{
+  "page": 1,
+  "pdf_page_number": 1,
+  "width": 964,
+  "height": 1219,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        251,
+        1,
+        711,
+        25
+      ],
+      "poly": [
+        [
+          251,
+          1
+        ],
+        [
+          711,
+          1
+        ],
+        [
+          711,
+          25
+        ],
+        [
+          251,
+          25
+        ]
+      ],
+      "score": 0.8355860114097595,
+      "raw_text": "Все учебники Казахстана на ОКULУK.КZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "4",
+      "bbox": [
+        449,
+        143,
+        510,
+        216
+      ],
+      "poly": [
+        [
+          449,
+          143
+        ],
+        [
+          510,
+          143
+        ],
+        [
+          510,
+          216
+        ],
+        [
+          449,
+          216
+        ]
+      ],
+      "score": 0.9870498776435852,
+      "raw_text": "4",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "сынып",
+      "bbox": [
+        422,
+        216,
+        540,
+        248
+      ],
+      "poly": [
+        [
+          422,
+          216
+        ],
+        [
+          540,
+          216
+        ],
+        [
+          540,
+          248
+        ],
+        [
+          422,
+          248
+        ]
+      ],
+      "score": 0.5701991319656372,
+      "raw_text": "CbНbП",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "МАТЕМАТИКА",
+      "bbox": [
+        156,
+        287,
+        794,
+        385
+      ],
+      "poly": [
+        [
+          156,
+          289
+        ],
+        [
+          794,
+          287
+        ],
+        [
+          794,
+          383
+        ],
+        [
+          156,
+          385
+        ]
+      ],
+      "score": 0.5753940343856812,
+      "raw_text": "МАТЕМАТИКA",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "№3 жұмыс дәптері",
+      "bbox": [
+        278,
+        534,
+        684,
+        582
+      ],
+      "poly": [
+        [
+          278,
+          534
+        ],
+        [
+          684,
+          534
+        ],
+        [
+          684,
+          582
+        ],
+        [
+          278,
+          582
+        ]
+      ],
+      "score": 0.8581541776657104,
+      "raw_text": "№3 жумыс дәптері",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "АЛМАТЫКІТАП",
+      "bbox": [
+        389,
+        1125,
+        577,
+        1152
+      ],
+      "poly": [
+        [
+          389,
+          1127
+        ],
+        [
+          577,
+          1125
+        ],
+        [
+          577,
+          1150
+        ],
+        [
+          389,
+          1152
+        ]
+      ],
+      "score": 0.8465307354927063,
+      "raw_text": "АЛМАТЫКИТАП",
+      "review_decision": "Direct source crop comparison; retain printed glyphs, punctuation and mathematical context. Fraction fragments, where applicable, are superseded only by explicitly reviewed regions."
+    },
+    {
+      "id": "add_1",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        239,
+        1182,
+        725,
+        1201
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          239,
+          1182
+        ],
+        [
+          725,
+          1182
+        ],
+        [
+          725,
+          1201
+        ],
+        [
+          239,
+          1201
+        ]
+      ]
+    },
+    {
+      "id": "add_2",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        107,
+        1201,
+        858,
+        1219
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          107,
+          1201
+        ],
+        [
+          858,
+          1201
+        ],
+        [
+          858,
+          1219
+        ],
+        [
+          107,
+          1219
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary source-image adjudication",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "cd7105588c91e01382180a983081e9b39d17074b2c1c283e2cbb49fd1b008c09"
+  }
+}

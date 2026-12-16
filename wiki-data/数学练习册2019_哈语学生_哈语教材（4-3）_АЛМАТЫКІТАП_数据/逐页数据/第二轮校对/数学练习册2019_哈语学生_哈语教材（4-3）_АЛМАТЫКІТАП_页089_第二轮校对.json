@@ -1,0 +1,56 @@
+{
+  "page": 89,
+  "corrections": {
+    "3": "1. Теңдеулерді шеш."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        122,
+        344,
+        396,
+        403
+      ],
+      "transcription": "\\frac{25}{89} + \\frac{12}{89} - x = \\frac{9}{89}",
+      "reason": "Бөлшектер мен амалдардың орналасуын түпнұсқадан қалпына келтіру.",
+      "source_line_ids": [
+        "4",
+        "5",
+        "6",
+        "10",
+        "11",
+        "13",
+        "14"
+      ]
+    },
+    {
+      "bbox": [
+        474,
+        342,
+        747,
+        404
+      ],
+      "transcription": "\\frac{145}{320} - x = \\frac{65}{320} - \\frac{15}{320}",
+      "reason": "Бөлшектер мен амалдардың орналасуын түпнұсқадан қалпына келтіру.",
+      "source_line_ids": [
+        "7",
+        "8",
+        "9",
+        "12",
+        "15",
+        "16",
+        "17"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      89
+    ]
+  }
+}

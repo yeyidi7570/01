@@ -1,0 +1,60 @@
+{
+  "page": 73,
+  "corrections": {
+    "3": "1. Ұзындықты сантиметрмен өрнекте:"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        325,
+        296,
+        641,
+        358
+      ],
+      "transcription": "1/10 м; 1/100 м; 1/10 дм.",
+      "reason": "Түпнұсқадағы бөлшектің не формуланың орналасуын сақтау.",
+      "source_line_ids": [
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "bbox": [
+        595,
+        607,
+        628,
+        666
+      ],
+      "transcription": "2/8",
+      "reason": "Түпнұсқадағы бөлшектің не формуланың орналасуын сақтау.",
+      "source_line_ids": [
+        "8"
+      ]
+    },
+    {
+      "bbox": [
+        149,
+        659,
+        176,
+        716
+      ],
+      "transcription": "3/8",
+      "reason": "Түпнұсқадағы бөлшектің не формуланың орналасуын сақтау.",
+      "source_line_ids": [
+        "11",
+        "14"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      73
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "page": 14,
+  "corrections": {
+    "7": "S (км)",
+    "10": "300",
+    "15": "5   t (сағ)"
+  },
+  "additions": [
+    {
+      "bbox": [
+        120,
+        1059,
+        148,
+        1091
+      ],
+      "text": "0",
+      "reason": "OCR ось санын өткізіп алған"
+    },
+    {
+      "bbox": [
+        245,
+        1059,
+        268,
+        1091
+      ],
+      "text": "1",
+      "reason": "OCR ось санын өткізіп алған"
+    },
+    {
+      "bbox": [
+        615,
+        1057,
+        639,
+        1089
+      ],
+      "text": "4",
+      "reason": "OCR ось санын өткізіп алған"
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      14
+    ]
+  }
+}

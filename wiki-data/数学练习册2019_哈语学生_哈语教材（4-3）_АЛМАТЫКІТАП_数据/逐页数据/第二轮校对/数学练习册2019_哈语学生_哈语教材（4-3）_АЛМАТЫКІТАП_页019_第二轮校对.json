@@ -1,0 +1,31 @@
+{
+  "page": 19,
+  "corrections": {
+    "6": "",
+    "13": "Уақыт (мин)",
+    "14": "Марат велосипед жөндеуге шамамен қанша уақыт жұмса-",
+    "15": "ған?"
+  },
+  "additions": [
+    {
+      "bbox": [
+        265,
+        290,
+        295,
+        525
+      ],
+      "text": "Арақашықтық (км)",
+      "reason": "Түпнұсқада анық көрінеді, OCR өткізіп алған."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      19
+    ]
+  }
+}

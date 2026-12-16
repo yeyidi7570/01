@@ -1,0 +1,41 @@
+{
+  "page": 21,
+  "corrections": {
+    "4": "S (км)",
+    "5": "40 35 30 25 20",
+    "11": "0 1 2 3 4 5 6 7 8 9 10 11 t (сағ)",
+    "26": "*Книга предоставлена исключительно в образовательных целях"
+  },
+  "additions": [
+    {
+      "bbox": [
+        475,
+        361,
+        491,
+        381
+      ],
+      "text": "C",
+      "reason": "График нүктесі OCR-де жоқ."
+    },
+    {
+      "bbox": [
+        524,
+        361,
+        542,
+        381
+      ],
+      "text": "D",
+      "reason": "График нүктесі OCR-де жоқ."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      21
+    ]
+  }
+}

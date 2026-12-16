@@ -1,0 +1,51 @@
+{
+  "page": 61,
+  "corrections": {
+    "2": "",
+    "3": "",
+    "4": "",
+    "5": "",
+    "6": ""
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        274,
+        112,
+        374,
+        175
+      ],
+      "transcription": "4 + 3/17",
+      "reason": "Бөлшектер мен амалдардың бастапқы OCR құрылымы бұзылған.",
+      "source_line_ids": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "bbox": [
+        496,
+        111,
+        617,
+        175
+      ],
+      "transcription": "18 + 27/100",
+      "reason": "Бөлшектер мен амалдардың бастапқы OCR құрылымы бұзылған.",
+      "source_line_ids": [
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      61
+    ]
+  }
+}

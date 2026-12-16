@@ -1,0 +1,50 @@
+{
+  "page": 77,
+  "corrections": {
+    "3": "1. Есептің қысқаша шартын жаз және шығар.",
+    "8": "15 км-дің",
+    "0": "",
+    "14": "",
+    "15": ""
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        542,
+        267,
+        575,
+        326
+      ],
+      "transcription": "4/5",
+      "reason": "Түпнұсқадағы бөлшектің не формуланың орналасуын сақтау.",
+      "source_line_ids": [
+        "4",
+        "7"
+      ]
+    },
+    {
+      "bbox": [
+        237,
+        319,
+        274,
+        376
+      ],
+      "transcription": "1/5",
+      "reason": "Түпнұсқадағы бөлшектің не формуланың орналасуын сақтау.",
+      "source_line_ids": [
+        "9",
+        "11"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      77
+    ]
+  }
+}
