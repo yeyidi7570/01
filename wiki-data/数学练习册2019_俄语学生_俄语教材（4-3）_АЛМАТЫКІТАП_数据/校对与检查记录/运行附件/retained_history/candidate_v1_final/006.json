@@ -1,0 +1,756 @@
+{
+  "page": 6,
+  "pdf_page_number": 6,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        697,
+        23
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          697,
+          0
+        ],
+        [
+          697,
+          23
+        ],
+        [
+          238,
+          23
+        ]
+      ],
+      "score": 0.9748407006263733,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "",
+      "bbox": [
+        105,
+        88,
+        214,
+        119
+      ],
+      "poly": [
+        [
+          105,
+          88
+        ],
+        [
+          214,
+          88
+        ],
+        [
+          214,
+          119
+        ],
+        [
+          105,
+          119
+        ]
+      ],
+      "score": 0.9963869452476501,
+      "raw_text": "Фрукты",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Фрукты"
+    },
+    {
+      "id": "2",
+      "text": "",
+      "bbox": [
+        308,
+        88,
+        488,
+        122
+      ],
+      "poly": [
+        [
+          309,
+          88
+        ],
+        [
+          488,
+          93
+        ],
+        [
+          488,
+          122
+        ],
+        [
+          308,
+          116
+        ]
+      ],
+      "score": 0.941948652267456,
+      "raw_text": "Масса урожая",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Масса урожая"
+    },
+    {
+      "id": "3",
+      "text": "",
+      "bbox": [
+        42,
+        127,
+        141,
+        158
+      ],
+      "poly": [
+        [
+          43,
+          127
+        ],
+        [
+          141,
+          130
+        ],
+        [
+          141,
+          158
+        ],
+        [
+          42,
+          156
+        ]
+      ],
+      "score": 0.9501919746398926,
+      "raw_text": "Яблоки",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Яблоки"
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        39,
+        162,
+        134,
+        196
+      ],
+      "poly": [
+        [
+          40,
+          162
+        ],
+        [
+          134,
+          164
+        ],
+        [
+          134,
+          196
+        ],
+        [
+          39,
+          194
+        ]
+      ],
+      "score": 0.957689106464386,
+      "raw_text": "Груши",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Груши"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        42,
+        196,
+        130,
+        229
+      ],
+      "poly": [
+        [
+          43,
+          196
+        ],
+        [
+          130,
+          200
+        ],
+        [
+          129,
+          229
+        ],
+        [
+          42,
+          225
+        ]
+      ],
+      "score": 0.9679014086723328,
+      "raw_text": "Сливы",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Сливы"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        43,
+        235,
+        174,
+        262
+      ],
+      "poly": [
+        [
+          43,
+          235
+        ],
+        [
+          174,
+          235
+        ],
+        [
+          174,
+          262
+        ],
+        [
+          43,
+          262
+        ]
+      ],
+      "score": 0.9931573271751404,
+      "raw_text": "Абрикосы",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Абрикосы"
+    },
+    {
+      "id": "7",
+      "text": "2. Запиши решение задачи по действиям.",
+      "bbox": [
+        33,
+        458,
+        600,
+        495
+      ],
+      "poly": [
+        [
+          33,
+          458
+        ],
+        [
+          600,
+          463
+        ],
+        [
+          600,
+          495
+        ],
+        [
+          33,
+          489
+        ]
+      ],
+      "score": 0.9927029013633728,
+      "raw_text": "2. Запиши решение задачи по действиям.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "8",
+      "text": "Легковая машина проехала 500 км. Сколько литров горю-",
+      "bbox": [
+        32,
+        499,
+        834,
+        534
+      ],
+      "poly": [
+        [
+          32,
+          499
+        ],
+        [
+          834,
+          504
+        ],
+        [
+          834,
+          534
+        ],
+        [
+          32,
+          529
+        ]
+      ],
+      "score": 0.9739161133766174,
+      "raw_text": "Легковая машина проехала 500 км. Сколько литров горю-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "9",
+      "text": "чего она израсходовала, если на каждые 50 км пути расхо-",
+      "bbox": [
+        32,
+        534,
+        832,
+        566
+      ],
+      "poly": [
+        [
+          32,
+          534
+        ],
+        [
+          832,
+          538
+        ],
+        [
+          832,
+          566
+        ],
+        [
+          32,
+          562
+        ]
+      ],
+      "score": 0.9639715552330017,
+      "raw_text": "чего она израсходовала, если на каждые 50 км пути расхо-",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "10",
+      "text": "довалось 6 л бензина?",
+      "bbox": [
+        33,
+        566,
+        330,
+        597
+      ],
+      "poly": [
+        [
+          33,
+          570
+        ],
+        [
+          330,
+          566
+        ],
+        [
+          330,
+          594
+        ],
+        [
+          33,
+          597
+        ]
+      ],
+      "score": 0.9550420045852661,
+      "raw_text": "довалось 6 л бензина?",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        48,
+        863,
+        93,
+        902
+      ],
+      "poly": [
+        [
+          48,
+          863
+        ],
+        [
+          93,
+          863
+        ],
+        [
+          93,
+          902
+        ],
+        [
+          48,
+          902
+        ]
+      ],
+      "score": 0.8382826447486877,
+      "raw_text": "№",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "№"
+    },
+    {
+      "id": "12",
+      "text": "",
+      "bbox": [
+        424,
+        867,
+        521,
+        905
+      ],
+      "poly": [
+        [
+          426,
+          867
+        ],
+        [
+          521,
+          872
+        ],
+        [
+          519,
+          905
+        ],
+        [
+          424,
+          900
+        ]
+      ],
+      "score": 0.9934258460998535,
+      "raw_text": "Я могу",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Я могу"
+    },
+    {
+      "id": "13",
+      "text": "",
+      "bbox": [
+        51,
+        912,
+        85,
+        946
+      ],
+      "poly": [
+        [
+          51,
+          912
+        ],
+        [
+          85,
+          912
+        ],
+        [
+          85,
+          946
+        ],
+        [
+          51,
+          946
+        ]
+      ],
+      "score": 0.9993799924850464,
+      "raw_text": "1.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1."
+    },
+    {
+      "id": "14",
+      "text": "",
+      "bbox": [
+        50,
+        957,
+        86,
+        992
+      ],
+      "poly": [
+        [
+          50,
+          957
+        ],
+        [
+          86,
+          957
+        ],
+        [
+          86,
+          992
+        ],
+        [
+          50,
+          992
+        ]
+      ],
+      "score": 0.9988700151443481,
+      "raw_text": "2.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2."
+    },
+    {
+      "id": "15",
+      "text": "",
+      "bbox": [
+        47,
+        999,
+        86,
+        1038
+      ],
+      "poly": [
+        [
+          49,
+          999
+        ],
+        [
+          86,
+          1001
+        ],
+        [
+          84,
+          1038
+        ],
+        [
+          47,
+          1036
+        ]
+      ],
+      "score": 0.9963113069534302,
+      "raw_text": "3.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3."
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        48,
+        1046,
+        85,
+        1081
+      ],
+      "poly": [
+        [
+          51,
+          1046
+        ],
+        [
+          85,
+          1050
+        ],
+        [
+          81,
+          1081
+        ],
+        [
+          48,
+          1077
+        ]
+      ],
+      "score": 0.9968737959861755,
+      "raw_text": "4.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "4."
+    },
+    {
+      "id": "17",
+      "text": "5",
+      "bbox": [
+        811,
+        1121,
+        831,
+        1148
+      ],
+      "poly": [
+        [
+          811,
+          1121
+        ],
+        [
+          831,
+          1121
+        ],
+        [
+          831,
+          1148
+        ],
+        [
+          811,
+          1148
+        ]
+      ],
+      "score": 0.997331976890564,
+      "raw_text": "5",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "18",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        226,
+        1190,
+        713,
+        1212
+      ],
+      "poly": [
+        [
+          226,
+          1190
+        ],
+        [
+          713,
+          1192
+        ],
+        [
+          713,
+          1212
+        ],
+        [
+          226,
+          1210
+        ]
+      ],
+      "score": 0.9958460330963135,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "19",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1210,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          91,
+          1211
+        ],
+        [
+          841,
+          1210
+        ],
+        [
+          841,
+          1228
+        ],
+        [
+          91,
+          1229
+        ]
+      ],
+      "score": 0.990109384059906,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "Фрукты | Масса урожая\nЯблоки |\nГруши |\nСливы |\nАбрикосы |",
+      "bbox": [
+        38,
+        79,
+        520,
+        267
+      ],
+      "source_line_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          38,
+          79
+        ],
+        [
+          520,
+          79
+        ],
+        [
+          520,
+          267
+        ],
+        [
+          38,
+          267
+        ]
+      ]
+    },
+    {
+      "id": "math_2",
+      "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+      "bbox": [
+        33,
+        859,
+        832,
+        1091
+      ],
+      "source_line_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          33,
+          859
+        ],
+        [
+          832,
+          859
+        ],
+        [
+          832,
+          1091
+        ],
+        [
+          33,
+          1091
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        38,
+        79,
+        520,
+        267
+      ],
+      "transcription": "Фрукты | Масса урожая\nЯблоки |\nГруши |\nСливы |\nАбрикосы |",
+      "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled."
+    },
+    {
+      "bbox": [
+        33,
+        859,
+        832,
+        1091
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+      "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "primary Codex agent: source visual adjudication",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "349caeedab039615d87dee67b86aa54c66e6f7cdf71b04644a7685477dca4802"
+  }
+}

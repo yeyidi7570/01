@@ -1,0 +1,33 @@
+{
+  "page": 28,
+  "corrections": {
+    "12": "□ м/с",
+    "13": "□ м/с",
+    "14": "",
+    "15": "",
+    "16": "",
+    "17": "м"
+  },
+  "additions": [
+    {
+      "bbox": [
+        592,
+        558,
+        728,
+        595
+      ],
+      "text": "t = □□ с",
+      "reason": "Түпнұсқада бар, OCR-де жоқ."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      28
+    ]
+  }
+}

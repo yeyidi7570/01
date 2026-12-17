@@ -1,0 +1,818 @@
+{
+  "page": 17,
+  "pdf_page_number": 17,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        697,
+        24
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          697,
+          0
+        ],
+        [
+          697,
+          24
+        ],
+        [
+          238,
+          24
+        ]
+      ],
+      "score": 0.9653151631355286,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "б) Составь и реши обратную задачу.",
+      "bbox": [
+        105,
+        63,
+        570,
+        100
+      ],
+      "poly": [
+        [
+          105,
+          63
+        ],
+        [
+          570,
+          69
+        ],
+        [
+          570,
+          100
+        ],
+        [
+          105,
+          94
+        ]
+      ],
+      "score": 0.9907611608505249,
+      "raw_text": "б) Составь и реши обратную задачу.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "2. Катя была первой в велогонке. Она проехала 40 км со",
+      "bbox": [
+        101,
+        447,
+        905,
+        489
+      ],
+      "poly": [
+        [
+          101,
+          447
+        ],
+        [
+          905,
+          457
+        ],
+        [
+          904,
+          489
+        ],
+        [
+          101,
+          478
+        ]
+      ],
+      "score": 0.9767009019851685,
+      "raw_text": "2. Катя была первой в велогонке. Она проехала 40 км со",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "средней скоростью 20 км/ч. У Тани ушло на 10 минут",
+      "bbox": [
+        99,
+        483,
+        905,
+        521
+      ],
+      "poly": [
+        [
+          99,
+          483
+        ],
+        [
+          905,
+          490
+        ],
+        [
+          905,
+          521
+        ],
+        [
+          99,
+          515
+        ]
+      ],
+      "score": 0.9595089554786682,
+      "raw_text": "средней скоростью 20 км/ч. У Тани ушло на 10 минут",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "больше, чем у Кати, а у Софьи – на 15 минут больше, чем у",
+      "bbox": [
+        98,
+        516,
+        903,
+        557
+      ],
+      "poly": [
+        [
+          98,
+          516
+        ],
+        [
+          903,
+          526
+        ],
+        [
+          902,
+          557
+        ],
+        [
+          98,
+          547
+        ]
+      ],
+      "score": 0.9272999167442322,
+      "raw_text": "больше,чем у Кати, а у Софьи - на 15 минут больше, чем у",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "Кати.",
+      "bbox": [
+        96,
+        547,
+        186,
+        585
+      ],
+      "poly": [
+        [
+          98,
+          547
+        ],
+        [
+          186,
+          552
+        ],
+        [
+          184,
+          585
+        ],
+        [
+          96,
+          580
+        ]
+      ],
+      "score": 0.9664708971977234,
+      "raw_text": "Кати.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "Используй эту информацию для заполнения таблицы.",
+      "bbox": [
+        100,
+        595,
+        838,
+        634
+      ],
+      "poly": [
+        [
+          100,
+          595
+        ],
+        [
+          838,
+          603
+        ],
+        [
+          838,
+          634
+        ],
+        [
+          100,
+          626
+        ]
+      ],
+      "score": 0.9960018992424011,
+      "raw_text": "Используй эту информацию для заполнения таблицы.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        373,
+        655,
+        447,
+        692
+      ],
+      "poly": [
+        [
+          375,
+          655
+        ],
+        [
+          447,
+          659
+        ],
+        [
+          446,
+          692
+        ],
+        [
+          373,
+          688
+        ]
+      ],
+      "score": 0.9576574563980103,
+      "raw_text": "Катя",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Катя"
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        561,
+        659,
+        635,
+        692
+      ],
+      "poly": [
+        [
+          563,
+          659
+        ],
+        [
+          635,
+          662
+        ],
+        [
+          634,
+          692
+        ],
+        [
+          561,
+          690
+        ]
+      ],
+      "score": 0.9358071088790894,
+      "raw_text": "Таня",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Таня"
+    },
+    {
+      "id": "9",
+      "text": "",
+      "bbox": [
+        755,
+        660,
+        845,
+        697
+      ],
+      "poly": [
+        [
+          755,
+          660
+        ],
+        [
+          845,
+          660
+        ],
+        [
+          845,
+          697
+        ],
+        [
+          755,
+          697
+        ]
+      ],
+      "score": 0.97471684217453,
+      "raw_text": "Софья",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Софья"
+    },
+    {
+      "id": "10",
+      "text": "",
+      "bbox": [
+        104,
+        696,
+        194,
+        735
+      ],
+      "poly": [
+        [
+          106,
+          696
+        ],
+        [
+          194,
+          701
+        ],
+        [
+          192,
+          735
+        ],
+        [
+          104,
+          730
+        ]
+      ],
+      "score": 0.9640884399414062,
+      "raw_text": "Время",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Время"
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        105,
+        727,
+        225,
+        759
+      ],
+      "poly": [
+        [
+          105,
+          727
+        ],
+        [
+          225,
+          727
+        ],
+        [
+          225,
+          759
+        ],
+        [
+          105,
+          759
+        ]
+      ],
+      "score": 0.9098562002182007,
+      "raw_text": "(минуты)",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "(минуты)"
+    },
+    {
+      "id": "12",
+      "text": "",
+      "bbox": [
+        115,
+        797,
+        160,
+        837
+      ],
+      "poly": [
+        [
+          115,
+          797
+        ],
+        [
+          160,
+          797
+        ],
+        [
+          160,
+          837
+        ],
+        [
+          115,
+          837
+        ]
+      ],
+      "score": 0.7602235078811646,
+      "raw_text": "№",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "№"
+    },
+    {
+      "id": "13",
+      "text": "",
+      "bbox": [
+        493,
+        803,
+        591,
+        841
+      ],
+      "poly": [
+        [
+          494,
+          803
+        ],
+        [
+          591,
+          808
+        ],
+        [
+          589,
+          841
+        ],
+        [
+          493,
+          836
+        ]
+      ],
+      "score": 0.997431755065918,
+      "raw_text": "Я могу",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Я могу"
+    },
+    {
+      "id": "14",
+      "text": "",
+      "bbox": [
+        116,
+        845,
+        154,
+        881
+      ],
+      "poly": [
+        [
+          116,
+          845
+        ],
+        [
+          154,
+          845
+        ],
+        [
+          154,
+          881
+        ],
+        [
+          116,
+          881
+        ]
+      ],
+      "score": 0.9993507862091064,
+      "raw_text": "1.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1."
+    },
+    {
+      "id": "15",
+      "text": "",
+      "bbox": [
+        116,
+        889,
+        154,
+        927
+      ],
+      "poly": [
+        [
+          116,
+          889
+        ],
+        [
+          154,
+          889
+        ],
+        [
+          154,
+          927
+        ],
+        [
+          116,
+          927
+        ]
+      ],
+      "score": 0.9985982179641724,
+      "raw_text": "2.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2."
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        116,
+        935,
+        153,
+        971
+      ],
+      "poly": [
+        [
+          116,
+          935
+        ],
+        [
+          153,
+          935
+        ],
+        [
+          153,
+          971
+        ],
+        [
+          116,
+          971
+        ]
+      ],
+      "score": 0.9974157810211182,
+      "raw_text": "3.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3."
+    },
+    {
+      "id": "17",
+      "text": "",
+      "bbox": [
+        117,
+        982,
+        152,
+        1016
+      ],
+      "poly": [
+        [
+          117,
+          982
+        ],
+        [
+          152,
+          982
+        ],
+        [
+          152,
+          1016
+        ],
+        [
+          117,
+          1016
+        ]
+      ],
+      "score": 0.998767614364624,
+      "raw_text": "4.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "4."
+    },
+    {
+      "id": "18",
+      "text": "",
+      "bbox": [
+        115,
+        1025,
+        153,
+        1062
+      ],
+      "poly": [
+        [
+          115,
+          1025
+        ],
+        [
+          153,
+          1025
+        ],
+        [
+          153,
+          1062
+        ],
+        [
+          115,
+          1062
+        ]
+      ],
+      "score": 0.9974503517150879,
+      "raw_text": "5.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "5."
+    },
+    {
+      "id": "19",
+      "text": "16",
+      "bbox": [
+        93,
+        1102,
+        139,
+        1140
+      ],
+      "poly": [
+        [
+          93,
+          1102
+        ],
+        [
+          139,
+          1102
+        ],
+        [
+          139,
+          1140
+        ],
+        [
+          93,
+          1140
+        ]
+      ],
+      "score": 0.9998083114624023,
+      "raw_text": "16",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "20",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        226,
+        1188,
+        712,
+        1213
+      ],
+      "poly": [
+        [
+          226,
+          1188
+        ],
+        [
+          712,
+          1192
+        ],
+        [
+          712,
+          1213
+        ],
+        [
+          226,
+          1210
+        ]
+      ],
+      "score": 0.9975461363792419,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "21",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1210,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          91,
+          1211
+        ],
+        [
+          841,
+          1210
+        ],
+        [
+          841,
+          1228
+        ],
+        [
+          91,
+          1229
+        ]
+      ],
+      "score": 0.990109384059906,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": " | Катя | Таня | Софья\nВремя (минуты) | | |",
+      "bbox": [
+        102,
+        646,
+        901,
+        767
+      ],
+      "source_line_ids": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          102,
+          646
+        ],
+        [
+          901,
+          646
+        ],
+        [
+          901,
+          767
+        ],
+        [
+          102,
+          767
+        ]
+      ]
+    },
+    {
+      "id": "math_2",
+      "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+      "bbox": [
+        100,
+        792,
+        901,
+        1073
+      ],
+      "source_line_ids": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          100,
+          792
+        ],
+        [
+          901,
+          792
+        ],
+        [
+          901,
+          1073
+        ],
+        [
+          100,
+          1073
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        102,
+        646,
+        901,
+        767
+      ],
+      "transcription": " | Катя | Таня | Софья\nВремя (минуты) | | |",
+      "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled."
+    },
+    {
+      "bbox": [
+        100,
+        792,
+        901,
+        1073
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+      "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "primary Codex agent: source visual adjudication",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "349caeedab039615d87dee67b86aa54c66e6f7cdf71b04644a7685477dca4802"
+  }
+}

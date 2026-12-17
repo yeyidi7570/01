@@ -1,0 +1,55 @@
+{
+  "page": 89,
+  "corrections": {
+    "3": "1. Реши уравнения."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        128,
+        318,
+        401,
+        382
+      ],
+      "transcription": "25/89 + 12/89 − x = 9/89",
+      "reason": "Екіөлшемді орналасуды және бос ұяшықтарды сақтау.",
+      "source_line_ids": [
+        "4",
+        "5",
+        "6",
+        "10",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    {
+      "bbox": [
+        480,
+        318,
+        753,
+        383
+      ],
+      "transcription": "145/320 − x = 65/320 − 15/320",
+      "reason": "Екіөлшемді орналасуды және бос ұяшықтарды сақтау.",
+      "source_line_ids": [
+        "7",
+        "8",
+        "9",
+        "11",
+        "15",
+        "16"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      89
+    ]
+  }
+}

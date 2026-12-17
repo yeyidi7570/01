@@ -1,0 +1,45 @@
+{
+  "regions": {
+    "31": [
+      [
+        88,
+        64,
+        910,
+        246
+      ],
+      [
+        80,
+        520,
+        905,
+        662
+      ],
+      [
+        80,
+        699,
+        890,
+        750
+      ],
+      [
+        80,
+        795,
+        890,
+        847
+      ],
+      [
+        79,
+        878,
+        890,
+        930
+      ]
+    ],
+    "33": [
+      [
+        84,
+        654,
+        888,
+        839
+      ]
+    ]
+  },
+  "reason": "Direct source/render comparison: preserve justified paragraph rows and blank true/false table including faint border lines; actual Unicode text still embedded. Preserve complete original blank answer-cell rows on page31; do not leave only detached vertical grid strokes."
+}

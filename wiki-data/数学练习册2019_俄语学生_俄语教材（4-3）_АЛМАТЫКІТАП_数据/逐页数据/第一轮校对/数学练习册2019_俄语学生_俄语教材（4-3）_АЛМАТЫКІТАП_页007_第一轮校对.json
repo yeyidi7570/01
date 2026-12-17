@@ -1,0 +1,47 @@
+{
+  "page": 7,
+  "corrections": {},
+  "additions": [
+    {
+      "bbox": [
+        100,
+        1107,
+        120,
+        1135
+      ],
+      "text": "6",
+      "reason": "Бет нөмірі OCR-де жоқ."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        106,
+        459,
+        904,
+        658
+      ],
+      "transcription": " | Урожайность m | Площадь посева S | Весь урожай M\n1-й участок | | |\n2-й участок | | |",
+      "reason": "Кесте ұяшықтары мен бос жауаптар сақталды.",
+      "source_line_ids": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      7
+    ]
+  }
+}

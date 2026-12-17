@@ -1,0 +1,52 @@
+{
+  "page": 62,
+  "corrections": {
+    "4": "1. Реши одно из уравнений."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        77,
+        326,
+        341,
+        382
+      ],
+      "transcription": "45/140 − x = 12/140 + 21/140",
+      "reason": "Екіөлшемді бөлшек не кесте түпнұсқадан тікелей көшірілді.",
+      "source_line_ids": [
+        "5",
+        "6",
+        "12",
+        "11",
+        "13"
+      ]
+    },
+    {
+      "bbox": [
+        463,
+        327,
+        813,
+        385
+      ],
+      "transcription": "36/125 + 14/125 + y = 75/125 + 14/125",
+      "reason": "Екіөлшемді бөлшек не кесте түпнұсқадан тікелей көшірілді.",
+      "source_line_ids": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "14"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      62
+    ]
+  }
+}

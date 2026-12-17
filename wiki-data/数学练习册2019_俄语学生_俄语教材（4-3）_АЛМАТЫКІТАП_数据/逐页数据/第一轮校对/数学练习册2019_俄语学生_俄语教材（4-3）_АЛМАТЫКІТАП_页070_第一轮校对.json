@@ -1,0 +1,49 @@
+{
+  "page": 70,
+  "corrections": {
+    "4": "45%",
+    "9": "са представлены на кру-",
+    "16": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        414,
+        225,
+        460,
+        251
+      ],
+      "text": "10%",
+      "reason": "Диаграмма белгісі абзацтан бөлінді."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        44,
+        894,
+        845,
+        1114
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+      "reason": "Бағалау кестесінің бос ұяшықтары сақталған.",
+      "source_line_ids": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      70
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "page": 61,
+  "corrections": {
+    "10": "№"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        139,
+        110,
+        477,
+        167
+      ],
+      "transcription": "4 + 3/17        18 + 27/100",
+      "reason": "Екіөлшемді бөлшек не кесте түпнұсқадан тікелей көшірілді.",
+      "source_line_ids": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "bbox": [
+        85,
+        868,
+        887,
+        1086
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+      "reason": "Екіөлшемді бөлшек не кесте түпнұсқадан тікелей көшірілді.",
+      "source_line_ids": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      61
+    ]
+  }
+}

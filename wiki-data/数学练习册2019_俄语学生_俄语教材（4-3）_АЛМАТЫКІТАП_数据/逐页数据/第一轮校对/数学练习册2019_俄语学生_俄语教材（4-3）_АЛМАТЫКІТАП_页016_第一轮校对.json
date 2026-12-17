@@ -1,0 +1,41 @@
+{
+  "page": 16,
+  "corrections": {
+    "4": "",
+    "5": "80 м/мин",
+    "7": "",
+    "9": "– ? ч",
+    "10": "встр.",
+    "11": "100 м"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        88,
+        321,
+        772,
+        586
+      ],
+      "transcription": "80 м/мин    60 м/мин\n100 м\nt встр. – ? ч",
+      "reason": "Қозғалыс сызбасының жазулары; басылған ч бірлігі сақталды.",
+      "source_line_ids": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      16
+    ]
+  }
+}

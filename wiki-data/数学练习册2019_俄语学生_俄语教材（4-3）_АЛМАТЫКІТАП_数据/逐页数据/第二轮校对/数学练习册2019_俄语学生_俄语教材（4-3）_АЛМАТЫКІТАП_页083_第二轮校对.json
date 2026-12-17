@@ -1,0 +1,45 @@
+{
+  "page": 83,
+  "corrections": {
+    "5": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        475,
+        399,
+        501,
+        426
+      ],
+      "text": "O",
+      "reason": "Түпнұсқада бар, OCR өткізіп алған."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        101,
+        953,
+        902,
+        1093
+      ],
+      "transcription": "№ | Я могу\n1. | \n2. | ",
+      "reason": "Кеңістіктік орналасу мен бастапқы басылым дәл сақталды; жауап толтырылмады.",
+      "source_line_ids": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      83
+    ]
+  }
+}

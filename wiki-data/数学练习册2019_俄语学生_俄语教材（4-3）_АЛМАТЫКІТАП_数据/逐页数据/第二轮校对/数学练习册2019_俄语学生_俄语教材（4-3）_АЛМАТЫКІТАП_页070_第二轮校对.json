@@ -1,0 +1,49 @@
+{
+  "page": 70,
+  "corrections": {
+    "4": "45%",
+    "9": "са представлены на кру-",
+    "16": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        414,
+        226,
+        459,
+        251
+      ],
+      "text": "10%",
+      "reason": "Түпнұсқадағы OCR түсіріп кеткен мәтін."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        44,
+        894,
+        846,
+        1115
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+      "reason": "Түпнұсқаның бөлшек не кесте құрылымын сақтау; бос жауап толтырылмады.",
+      "source_line_ids": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      70
+    ]
+  }
+}

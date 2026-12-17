@@ -1,0 +1,59 @@
+{
+  "page": 14,
+  "corrections": {
+    "7": "S, км",
+    "15": "t, ч"
+  },
+  "additions": [
+    {
+      "bbox": [
+        114,
+        1055,
+        136,
+        1081
+      ],
+      "text": "0",
+      "reason": "График осінің саны OCR-де жоқ."
+    },
+    {
+      "bbox": [
+        237,
+        1055,
+        257,
+        1083
+      ],
+      "text": "1",
+      "reason": "График осінің саны OCR-де жоқ."
+    },
+    {
+      "bbox": [
+        605,
+        1058,
+        625,
+        1087
+      ],
+      "text": "4",
+      "reason": "График осінің саны OCR-де жоқ."
+    },
+    {
+      "bbox": [
+        726,
+        1059,
+        748,
+        1088
+      ],
+      "text": "5",
+      "reason": "График осінің саны OCR-де жоқ."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      14
+    ]
+  }
+}

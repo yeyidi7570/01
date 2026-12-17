@@ -1,0 +1,42 @@
+{
+  "page": 60,
+  "corrections": {
+    "3": "ные дроби, смешанные числа."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        54,
+        274,
+        664,
+        332
+      ],
+      "transcription": "тетради. Отметь дроби 1/7; 3/7; 5/7; 1 на луче.",
+      "reason": "OCR толығымен түсірген бөлшектері бар жол.",
+      "source_line_ids": []
+    },
+    {
+      "bbox": [
+        243,
+        841,
+        615,
+        909
+      ],
+      "transcription": "3 4/5, 8 7/10, 25 15/17, 26 11/14",
+      "reason": "Түпнұсқадағы математикалық аймақ пен бос орындар сақталды.",
+      "source_line_ids": [
+        "8"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      60
+    ]
+  }
+}

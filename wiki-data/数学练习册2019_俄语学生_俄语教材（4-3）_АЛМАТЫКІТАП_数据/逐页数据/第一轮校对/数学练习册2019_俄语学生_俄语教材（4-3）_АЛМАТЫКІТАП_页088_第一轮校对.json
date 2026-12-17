@@ -1,0 +1,39 @@
+{
+  "page": 88,
+  "corrections": {
+    "6": "OA – радиус.",
+    "8": "BN – диаметр."
+  },
+  "additions": [
+    {
+      "bbox": [
+        426,
+        187,
+        454,
+        215
+      ],
+      "text": "A",
+      "reason": "Түпнұсқада бар, OCR түсіріп қалдырған."
+    },
+    {
+      "bbox": [
+        321,
+        280,
+        348,
+        310
+      ],
+      "text": "O",
+      "reason": "Түпнұсқада бар, OCR түсіріп қалдырған."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      88
+    ]
+  }
+}

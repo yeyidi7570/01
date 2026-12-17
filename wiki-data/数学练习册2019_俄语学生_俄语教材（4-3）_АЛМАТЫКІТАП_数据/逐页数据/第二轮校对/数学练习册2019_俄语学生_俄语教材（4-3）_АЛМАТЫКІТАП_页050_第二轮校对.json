@@ -1,0 +1,37 @@
+{
+  "page": 50,
+  "corrections": {
+    "8": "со скоростью 60 км/ч, легковая – со скоростью 120 км/ч."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        165,
+        403,
+        704,
+        803
+      ],
+      "transcription": "S (км)\n200\n150\n100\n50\nA\n0    1    2    3    t (ч)",
+      "reason": "Түпнұсқадағы математикалық аймақ пен бос орындар сақталды.",
+      "source_line_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      50
+    ]
+  }
+}

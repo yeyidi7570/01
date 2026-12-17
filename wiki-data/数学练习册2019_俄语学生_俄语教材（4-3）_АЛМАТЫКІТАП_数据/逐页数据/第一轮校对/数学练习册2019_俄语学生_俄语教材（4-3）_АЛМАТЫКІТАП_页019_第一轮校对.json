@@ -1,0 +1,48 @@
+{
+  "page": 19,
+  "corrections": {
+    "3": "путь. Ниже изображён график движения Маши.",
+    "5": "Расстояние (км)"
+  },
+  "additions": [
+    {
+      "bbox": [
+        339,
+        402,
+        371,
+        433
+      ],
+      "text": "10",
+      "reason": "Түпнұсқада бар, OCR-де жоқ."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        100,
+        841,
+        902,
+        1075
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+      "reason": "Кесте құрылымы мен бос ұяшықтар сақталды.",
+      "source_line_ids": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      19
+    ]
+  }
+}

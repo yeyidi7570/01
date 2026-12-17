@@ -1,0 +1,4722 @@
+{
+  "input_fingerprint": "349caeedab039615d87dee67b86aa54c66e6f7cdf71b04644a7685477dca4802",
+  "reviewer_type": "AI",
+  "reviewer": "primary Codex agent: source visual adjudication",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+  ],
+  "decisions": {
+    "L001:5": {
+      "text": "АЛМАТЫКИТАП",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R001:additions": {
+      "regions": [
+        {
+          "bbox": [
+            226,
+            1190,
+            712,
+            1212
+          ],
+          "text": "*Книга предоставлена исключительно в образовательных целях",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        },
+        {
+          "bbox": [
+            91,
+            1210,
+            841,
+            1229
+          ],
+          "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L002:9": {
+      "text": "АЛМАТЫКИТАП БАСПАСЫ",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L003:7": {
+      "text": "вательной школы./А.Б. Акпаева, Л.А. Лебедева. – Алматы: АЛМАТЫКИТАП",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L003:14": {
+      "text": "© ТОО «АЛМАТЫКИТАП БАСПАСЫ», 2019",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L004:6": {
+      "text": "№",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R004:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            70,
+            389,
+            833,
+            611
+          ],
+          "text": "№ | Я могу\n1. | Записывать задачу кратко.\n2. | Решать по действиям.\n3. | Составлять выражение по задаче.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L005:15": {
+      "text": "ящиков",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R005:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            103,
+            476,
+            903,
+            646
+          ],
+          "text": " | Цена одного ящика | Кол-во ящиков | Стоимость\nПомидоры | | |\nЯблоки | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R006:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            38,
+            79,
+            520,
+            267
+          ],
+          "text": "Фрукты | Масса урожая\nЯблоки |\nГруши |\nСливы |\nАбрикосы |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "bbox": [
+            33,
+            859,
+            832,
+            1091
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R007:additions": {
+      "regions": [
+        {
+          "bbox": [
+            100,
+            1107,
+            120,
+            1135
+          ],
+          "text": "6",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R007:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            106,
+            459,
+            904,
+            658
+          ],
+          "text": " | Урожайность m | Площадь посева S | Весь урожай M\n1-й участок | | |\n2-й участок | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R008:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            41,
+            295,
+            631,
+            509
+          ],
+          "text": " | Праздники и выходные | Рабочие дни | Каникулы\nКоличество дней | | |\nКоличество месяцев | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "bbox": [
+            40,
+            812,
+            840,
+            1088
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R009:additions": {
+      "regions": [
+        {
+          "bbox": [
+            94,
+            1100,
+            115,
+            1129
+          ],
+          "text": "8",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R009:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            100,
+            417,
+            899,
+            597
+          ],
+          "text": " | Урожайность m | Площадь посева S | Весь урожай M\n1-й фермер | | |\n2-й фермер | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R010:additions": {
+      "regions": [
+        {
+          "bbox": [
+            814,
+            1117,
+            836,
+            1147
+          ],
+          "text": "9",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R010:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            44,
+            358,
+            647,
+            509
+          ],
+          "text": " | Коровы | Лошади | Кошки и собаки\nКоличество месяцев | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "bbox": [
+            43,
+            899,
+            843,
+            1084
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L011:17": {
+      "text": "S",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R011:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            97,
+            482,
+            896,
+            740
+          ],
+          "text": " | Урожайность m | Площадь посева S | Весь урожай M\nТуркестанская обл. | | |\nКостанайская обл. | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L012:14": {
+      "text": "м",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L012:25": {
+      "text": "Горная",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L012:26": {
+      "text": "Ворона",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L012:27": {
+      "text": "Архар",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L012:28": {
+      "text": "Сурок",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L012:29": {
+      "text": "Суслик",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L012:31": {
+      "text": "Орёл",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L012:30": {
+      "text": "коза",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R012:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            113,
+            528,
+            761,
+            950
+          ],
+          "text": "м\n5000\n4500\n4000\n3500\n3000\n2500\n1500\n1000\n500\n0\nГорная коза | Ворона | Орёл | Архар | Сурок | Суслик\nНазвания животных и птиц",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32"
+          ]
+        },
+        {
+          "bbox": [
+            42,
+            967,
+            842,
+            1088
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "33",
+            "34",
+            "35",
+            "36"
+          ]
+        }
+      ],
+      "reason": "Enlarged original chart inspected directly: printed axis jumps from2500 to1500; do not invent2000. Preserve all Russian animal labels and original grid.",
+      "selected_proposal": "b"
+    },
+    "L014:7": {
+      "text": "S, км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L014:15": {
+      "text": "t, ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R014:additions": {
+      "regions": [],
+      "reason": "These axis labels are already included in accepted whole-chart literal transcription; prevent duplicate text.",
+      "selected_proposal": "reject"
+    },
+    "R014:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            32,
+            515,
+            831,
+            1093
+          ],
+          "text": "S, км\n500\n400\n300\n200\n100\n0   1   2   3   4   5\nt, ч",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R015:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            100,
+            787,
+            901,
+            1068
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L016:5": {
+      "text": "80 м/мин",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L016:9": {
+      "text": "– ? ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L016:10": {
+      "text": "встр.",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L016:11": {
+      "text": "100 м",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R016:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            88,
+            321,
+            772,
+            586
+          ],
+          "text": "80 м/мин    60 м/мин\n100 м\nt встр. – ? ч",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R017:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            102,
+            646,
+            901,
+            767
+          ],
+          "text": " | Катя | Таня | Софья\nВремя (минуты) | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "bbox": [
+            100,
+            792,
+            901,
+            1073
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L018:5": {
+      "text": "V₁ = ? км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L018:6": {
+      "text": "t – 5 ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L018:7": {
+      "text": "75 км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R018:additions": {
+      "regions": [],
+      "reason": "These axis labels are already included in accepted whole-chart literal transcription; prevent duplicate text.",
+      "selected_proposal": "reject"
+    },
+    "R018:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            109,
+            351,
+            793,
+            590
+          ],
+          "text": "V₂ = 30 км/ч          V₁ = ? км/ч          t – 5 ч\n75 км",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L019:5": {
+      "text": "Расстояние (км)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R019:additions": {
+      "regions": [],
+      "reason": "These axis labels are already included in accepted whole-chart literal transcription; prevent duplicate text.",
+      "selected_proposal": "reject"
+    },
+    "R019:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            292,
+            203,
+            729,
+            620
+          ],
+          "text": "Расстояние (км)\n25\n20\n15\n10\n5\n0\n20 40 60 80 100\nВремя (мин)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "bbox": [
+            100,
+            839,
+            901,
+            1078
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | ",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L020:7": {
+      "text": "Из пунктов А и В, расстояние между которыми 50 км, одно-",
+      "reason": "Original movement diagrams use Latin point labels A/B/C/D/E; keep point references consistent with mathematical labels.",
+      "selected_proposal": "b"
+    },
+    "L020:9": {
+      "text": "и",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L020:10": {
+      "text": "со скоростью",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L020:11": {
+      "text": "и\n?",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L020:12": {
+      "text": "Через какое время",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L020:13": {
+      "text": "догонит",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L020:14": {
+      "text": "70 км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L020:15": {
+      "text": "120 км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L020:17": {
+      "text": "50 км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R020:additions": {
+      "regions": [],
+      "reason": "These axis labels are already included in accepted whole-chart literal transcription; prevent duplicate text.",
+      "selected_proposal": "reject"
+    },
+    "R020:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            47,
+            515,
+            839,
+            734
+          ],
+          "text": "120 км/ч                    70 км/ч\nA                           B\n50 км",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L021:2": {
+      "text": "пункта В в пункт Е. Ответь на вопросы, используя этот",
+      "reason": "Original movement diagrams use Latin point labels A/B/C/D/E; keep point references consistent with mathematical labels.",
+      "selected_proposal": "b"
+    },
+    "L021:4": {
+      "text": "S, км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L021:5": {
+      "text": "40\n35\n30\n25\n20\n15",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L021:10": {
+      "text": "t, ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L021:11": {
+      "text": "1. На каком расстоянии от пункта Е находится пункт",
+      "reason": "Original movement diagrams use Latin point labels A/B/C/D/E; keep point references consistent with mathematical labels.",
+      "selected_proposal": "b"
+    },
+    "L021:14": {
+      "text": "3. На каком расстоянии от пункта В он сделал привал?",
+      "reason": "Original movement diagrams use Latin point labels A/B/C/D/E; keep point references consistent with mathematical labels.",
+      "selected_proposal": "b"
+    },
+    "L021:17": {
+      "text": "в пункт Е?",
+      "reason": "Original movement diagrams use Latin point labels A/B/C/D/E; keep point references consistent with mathematical labels.",
+      "selected_proposal": "b"
+    },
+    "R021:additions": {
+      "regions": [],
+      "reason": "These axis labels are already included in accepted whole-chart literal transcription; prevent duplicate text.",
+      "selected_proposal": "reject"
+    },
+    "R021:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            280,
+            151,
+            732,
+            525
+          ],
+          "text": "S, км\n40  B\n35\n30\n25\n20       C  D\n15\n10\n5\n0 1 2 3 4 5 6 7 8 9 10 11 E\nt, ч",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "bbox": [
+            90,
+            924,
+            891,
+            1108
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | ",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L022:5": {
+      "text": "v₁ = 200 м/мин",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L022:6": {
+      "text": "S = 500 м",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L022:7": {
+      "text": "t = ? мин",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L022:8": {
+      "text": "v₂ = 300 м/мин",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R022:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            97,
+            331,
+            778,
+            506
+          ],
+          "text": "v₁ = 200 м/мин\nS = 500 м\nt = ? мин\nv₂ = 300 м/мин",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L023:8": {
+      "text": "Ответ:",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R023:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            83,
+            833,
+            885,
+            1100
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L024:10": {
+      "text": "v₁ = ? км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L024:11": {
+      "text": "S = 4 км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L024:12": {
+      "text": "t = 2 ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L024:13": {
+      "text": "",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L024:14": {
+      "text": "v₂ = 50 км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R024:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            152,
+            500,
+            821,
+            687
+          ],
+          "text": "v₁ = ? км/ч\nS = 4 км          t = 2 ч\nv₂ = 50 км/ч",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L025:4": {
+      "text": "S",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:6": {
+      "text": "а) На каких графиках объект не движется?",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:8": {
+      "text": "б) Движется со скоростью 2 м/с?",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:9": {
+      "text": "S (м)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:10": {
+      "text": "v (м/с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:11": {
+      "text": "7\n6\n5\n4\n3\n2\n1",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:12": {
+      "text": "7\n6\n5\n4\n3\n2\n1",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:14": {
+      "text": "1 2 3 4 5 6 7 8 t (с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:17": {
+      "text": "2 3 4 5 6 7 8 t (с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:18": {
+      "text": "S (м)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:19": {
+      "text": "v (м/с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:20": {
+      "text": "7\n6\n5\n4\n3\n2\n1",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:21": {
+      "text": "7\n6\n5\n4\n3\n2\n1",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:28": {
+      "text": "1 2 3 4 5 6 7 8 t (с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L025:24": {
+      "text": "2 3 4 5 6 7 8 t (с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R025:additions": {
+      "regions": [],
+      "reason": "These axis labels are already included in accepted whole-chart literal transcription; prevent duplicate text.",
+      "selected_proposal": "reject"
+    },
+    "R025:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            760,
+            70,
+            910,
+            260
+          ],
+          "text": "S\n:       :\nv · t",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "7"
+          ]
+        },
+        {
+          "bbox": [
+            87,
+            342,
+            432,
+            610
+          ],
+          "text": "1.\nS (м)\n7\n6\n5\n4\n3\n2\n1\n0 1 2 3 4 5 6 7 8\nt (с)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "9",
+            "11",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "bbox": [
+            477,
+            347,
+            838,
+            613
+          ],
+          "text": "2.\nv (м/с)\n7\n6\n5\n4\n3\n2\n1\n0 1 2 3 4 5 6 7 8\nt (с)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "10",
+            "12",
+            "15",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "bbox": [
+            84,
+            630,
+            430,
+            902
+          ],
+          "text": "3.\nS (м)\n7\n6\n5\n4\n3\n2\n1\n0 1 2 3 4 5 6 7 8\nt (с)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "18",
+            "20",
+            "22",
+            "23",
+            "24",
+            "27"
+          ]
+        },
+        {
+          "bbox": [
+            480,
+            634,
+            839,
+            905
+          ],
+          "text": "4.\nv (м/с)\n7\n6\n5\n4\n3\n2\n1\n0 1 2 3 4 5 6 7 8\nt (с)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "19",
+            "21",
+            "25",
+            "26",
+            "28"
+          ]
+        },
+        {
+          "bbox": [
+            81,
+            946,
+            883,
+            1096
+          ],
+          "text": "№ | Я могу\n1. | \n2. | ",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "29",
+            "30",
+            "31",
+            "32"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L026:4": {
+      "text": "а)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:5": {
+      "text": "б)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:6": {
+      "text": "90 км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:7": {
+      "text": "? км/ч   t = 11 ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:9": {
+      "text": "70 км/ч   t = ? ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:10": {
+      "text": "220 км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:11": {
+      "text": "220 км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:12": {
+      "text": "в)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:13": {
+      "text": "г)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:14": {
+      "text": "t = 3 ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:15": {
+      "text": "90 км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:18": {
+      "text": "90 км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:19": {
+      "text": "70 км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:16": {
+      "text": "70 км/ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:17": {
+      "text": "t = 3 ч",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:20": {
+      "text": "220 км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:21": {
+      "text": "? км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L026:22": {
+      "text": "? км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R026:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            304,
+            440,
+            461
+          ],
+          "text": "а)\n90 км/ч       ? км/ч       t = 11 ч\n220 км",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "6",
+            "7",
+            "10"
+          ]
+        },
+        {
+          "bbox": [
+            467,
+            306,
+            857,
+            463
+          ],
+          "text": "б)\n90 км/ч       70 км/ч       t = ? ч\n220 км",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "8",
+            "9",
+            "11"
+          ]
+        },
+        {
+          "bbox": [
+            47,
+            488,
+            433,
+            663
+          ],
+          "text": "в)\n90 км/ч       70 км/ч       t = 3 ч\n? км",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "12",
+            "15",
+            "16",
+            "17",
+            "21"
+          ]
+        },
+        {
+          "bbox": [
+            465,
+            491,
+            859,
+            663
+          ],
+          "text": "г)\nt = 3 ч\n90 км/ч                   70 км/ч\n220 км\n? км",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "13",
+            "14",
+            "18",
+            "19",
+            "20",
+            "22"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L027:2": {
+      "text": "Чему равна скорость движения насекомого?",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L027:4": {
+      "text": "пройденный за 9 секунд?",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L027:7": {
+      "text": "S (м)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L027:8": {
+      "text": "S (м)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L027:23": {
+      "text": "t (с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L027:30": {
+      "text": "t (с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R027:additions": {
+      "regions": [],
+      "reason": "These axis labels are already included in accepted whole-chart literal transcription; prevent duplicate text.",
+      "selected_proposal": "reject"
+    },
+    "R027:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            93,
+            226,
+            490,
+            489
+          ],
+          "text": "S (м)\n10\n8\n6\n4\n2\n0 3 6 9 12 15\nt (с)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "9",
+            "11",
+            "13",
+            "15",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23"
+          ]
+        },
+        {
+          "bbox": [
+            502,
+            235,
+            892,
+            498
+          ],
+          "text": "S (м)\n10\n8\n6\n4\n2\n0 3 6 9 12 15\nt (с)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30"
+          ]
+        },
+        {
+          "bbox": [
+            84,
+            861,
+            889,
+            1108
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | ",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L028:12": {
+      "text": "□ м/с",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L028:13": {
+      "text": "□ м/с",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L028:14": {
+      "text": "",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L028:15": {
+      "text": "",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L028:16": {
+      "text": "",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L028:17": {
+      "text": "м",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R028:additions": {
+      "regions": [],
+      "reason": "These axis labels are already included in accepted whole-chart literal transcription; prevent duplicate text.",
+      "selected_proposal": "reject"
+    },
+    "R028:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            171,
+            537,
+            732,
+            721
+          ],
+          "text": "□ м/с       □ м/с          t = □□ с\n□ м",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L029:3": {
+      "text": "S (м)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:4": {
+      "text": "50",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:5": {
+      "text": "40",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:6": {
+      "text": "30",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:8": {
+      "text": "10",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:14": {
+      "text": "15 t (с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:15": {
+      "text": "S (м)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:18": {
+      "text": "30",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:19": {
+      "text": "20",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:20": {
+      "text": "10",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L029:26": {
+      "text": "15 t (с)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R029:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            245,
+            130,
+            804,
+            499
+          ],
+          "text": "S (м)\n50\n40\n30\n20\n10\n0 3 6 9 12 15\nt (с)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "bbox": [
+            236,
+            505,
+            798,
+            878
+          ],
+          "text": "S (м)\n50\n40\n30\n20\n10\n0 3 6 9 12 15\nt (с)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+          ]
+        },
+        {
+          "bbox": [
+            82,
+            894,
+            885,
+            1098
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | ",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "27",
+            "28",
+            "29",
+            "30",
+            "31"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R030:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            48,
+            406,
+            848,
+            1104
+          ],
+          "text": "1. | Чтобы найти площадь прямоугольника, нужно ширину умножить на длину. |\n2. | Площадь квадрата со стороной 3 см равна 12 см². |\n3. | Площадь прямоугольника со сторонами 5 см и 6 см равна 30 см². |\n4. | Чтобы найти периметр квадрата, нужно длину стороны умножить на 4. |\n5. | Квадратный километр – это квадрат со стороной 1 км. |\n6. | Если площадь квадрата 25 см², значит, длина его стороны 5 см. |\n7. | Если площадь прямоугольника 45 см², а его длина 9 см, значит, ширина равна 5 см. |\n8. | Периметр квадрата со стороной 1 000 м равен 4 000 м. |\n9. | Площадь пола комнаты, ширина которого 4 м, длина – 7 м равна 24 м². |\n10. | Объём куба, ребро которого равно 7 дм равен 21 дм³. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R031:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            92,
+            251,
+            895,
+            520
+          ],
+          "text": "Малина свежезамороженная – 2 250 тг | Смородина свежезамороженная чёрная – 1 200 тг | Клубника свежезамороженная – 2 250 тг",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "bbox": [
+            81,
+            934,
+            882,
+            1087
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L033:14": {
+      "text": "76 млн. км²",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L033:16": {
+      "text": "92 млн. км²",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L033:18": {
+      "text": "14 млн. км²",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R033:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            88,
+            394,
+            888,
+            630
+          ],
+          "text": "Название океана | Приближённое значение площади океана\nТихий | 178 млн. км²\nИндийский | 76 млн. км²\nАтлантический | 92 млн. км²\nСев. Ледовитый | 14 млн. км²",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ]
+        },
+        {
+          "bbox": [
+            86,
+            855,
+            885,
+            1072
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R034:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            57,
+            948,
+            885,
+            1079
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L036:6": {
+      "text": "10 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:7": {
+      "text": "7 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:8": {
+      "text": "2 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:9": {
+      "text": "2 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:10": {
+      "text": "9 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:11": {
+      "text": "2 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:13": {
+      "text": "2 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:15": {
+      "text": "5 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:14": {
+      "text": "9 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L036:12": {
+      "text": "2 см",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R036:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            50,
+            400,
+            485,
+            695
+          ],
+          "text": "1)\n10 см\n2 см\n2 см\n2 см\n2 см",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "6",
+            "8",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "bbox": [
+            522,
+            395,
+            868,
+            696
+          ],
+          "text": "2)\n7 см\n9 см\n2 см\n9 см\n5 см",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "7",
+            "9",
+            "10",
+            "14",
+            "15"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L037:10": {
+      "text": "F I L N P T U",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L037:11": {
+      "text": "V W",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L037:13": {
+      "text": "Y Z",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R037:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            85,
+            865,
+            885,
+            1073
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R038:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            61,
+            951,
+            885,
+            1093
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R040:additions": {
+      "regions": [
+        {
+          "bbox": [
+            226,
+            1190,
+            712,
+            1212
+          ],
+          "text": "*Книга предоставлена исключительно в образовательных целях",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R040:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            57,
+            869,
+            885,
+            1090
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "6",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L041:6": {
+      "text": "А Б В Г Д Е Ж З И К",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:8": {
+      "text": "",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:9": {
+      "text": "36",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:12": {
+      "text": "B6",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:14": {
+      "text": "A6",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:11": {
+      "text": "2\n3",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:13": {
+      "text": "",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:16": {
+      "text": "A8",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:19": {
+      "text": "A10",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:21": {
+      "text": "E6",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:22": {
+      "text": "E5",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:23": {
+      "text": "56",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:20": {
+      "text": "5\n6\n7\n8\n9",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:25": {
+      "text": "*6",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:26": {
+      "text": "Б8",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:28": {
+      "text": "K7",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:29": {
+      "text": "Б7",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:30": {
+      "text": "E8",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:32": {
+      "text": "Б9",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:33": {
+      "text": "Ж8",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:35": {
+      "text": "A5",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:36": {
+      "text": "38",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:38": {
+      "text": "E9",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:39": {
+      "text": "A7",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:40": {
+      "text": "E7",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:41": {
+      "text": "Ж9",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L041:42": {
+      "text": "A9",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L041:47": {
+      "text": "выход",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R041:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            85,
+            306,
+            428,
+            665
+          ],
+          "text": " | А | Б | В | Г | Д | Е | Ж | З | И | К\n1 | | | | | | | | | |\n2 | | | | | | | | | |\n3 | | | | | | | | | |\n4 | | | | | | | | | |\n5 | | | | | | | | | |\n6 | | | | | | | | | |\n7 | | | | | | | | | |\n8 | | | | | | | | | |\n9 | | | | | | | | | |\n10 | | | | | | | | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "6",
+            "10",
+            "11",
+            "18",
+            "20",
+            "37"
+          ]
+        },
+        {
+          "bbox": [
+            561,
+            327,
+            869,
+            678
+          ],
+          "text": "Г6 | З7 | З6\nВ6 | Ж7 | А6\nД5 | Г7 | А8\nД6 | Д8 | А10\nЕ6 | Е5 | Б6\nД7 | Ж6 | Б8\nИ7 | К7 | Б7\nЕ8 | И8 | Б9\nЖ8 | Г5 | А5\nЗ8 | Е9 | А7\nЕ7 | Ж9 | А9",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "19",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42"
+          ]
+        },
+        {
+          "bbox": [
+            87,
+            953,
+            885,
+            1083
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "48",
+            "49",
+            "50",
+            "51"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L042:7": {
+      "text": "С Н",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L042:11": {
+      "text": "двузначных чисел можно составить из цифр",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L042:10": {
+      "text": "2. Сколько",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L042:13": {
+      "text": ", если цифры могут повторяться?",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L042:12": {
+      "text": "1, 2, 3, 4, 5",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L042:16": {
+      "text": "№",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R042:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            215,
+            725,
+            696,
+            932
+          ],
+          "text": "№ | 1 | 2 | 3 | 4 | 5\n1 | | | | |\n2 | | | | |\n3 | | | | |\n4 | | | | |\n5 | | | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+          ]
+        },
+        {
+          "bbox": [
+            61,
+            955,
+            885,
+            1089
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "27",
+            "28",
+            "29",
+            "30"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L043:8": {
+      "text": "• Фрукты и овощи",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L043:10": {
+      "text": "• Молочные продукты",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L043:11": {
+      "text": "• Мясо, рыба, яйца, бобовые",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L043:15": {
+      "text": "нием жира и сахара",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R043:additions": {
+      "regions": [],
+      "reason": "Reject duplicate material already represented by accepted source-reviewed regions, or blank ruled line represented graphically; no source content discarded.",
+      "selected_proposal": "reject"
+    },
+    "R043:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            82,
+            903,
+            885,
+            1076
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R044:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            56,
+            920,
+            885,
+            1090
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L045:11": {
+      "text": "М",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L045:12": {
+      "text": "Т",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L045:14": {
+      "text": "Т",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L045:13": {
+      "text": "М",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R045:additions": {
+      "regions": [],
+      "reason": "Reject duplicate material already represented by accepted source-reviewed regions, or blank ruled line represented graphically; no source content discarded.",
+      "selected_proposal": "reject"
+    },
+    "R045:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            97,
+            491,
+            328,
+            751
+          ],
+          "text": "М | Т | |\nМ | Т | |\n | | |\n | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "bbox": [
+            370,
+            496,
+            596,
+            753
+          ],
+          "text": "М | Р | |\nМ | Р | |\n | | |\n | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        },
+        {
+          "bbox": [
+            638,
+            501,
+            869,
+            757
+          ],
+          "text": "М | Л | |\nМ | Л | |\n | | |\n | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L046:1": {
+      "text": "2. Лист",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L046:2": {
+      "text": "бумаги",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L046:3": {
+      "text": "сложили и",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L046:4": {
+      "text": "обрезали,",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L046:5": {
+      "text": "как",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L046:6": {
+      "text": "показано",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L046:7": {
+      "text": "на",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L046:8": {
+      "text": "ри-",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R046:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            60,
+            871,
+            885,
+            1085
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L047:5": {
+      "text": "t = ? ч",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L047:6": {
+      "text": "v₁ = 70 км/ч",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L047:8": {
+      "text": "v₂ = 45 км/ч",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L047:7": {
+      "text": "",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L047:9": {
+      "text": "S = 100 км",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R047:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            122,
+            291,
+            812,
+            445
+          ],
+          "text": "t = ? ч\nv₁ = 70 км/ч\nv₂ = 45 км/ч\nS = 100 км",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "bbox": [
+            80,
+            938,
+            885,
+            1075
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R049:additions": {
+      "regions": [
+        {
+          "bbox": [
+            445,
+            250,
+            463,
+            282
+          ],
+          "text": "?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        },
+        {
+          "bbox": [
+            445,
+            321,
+            463,
+            353
+          ],
+          "text": "?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        },
+        {
+          "bbox": [
+            445,
+            391,
+            463,
+            423
+          ],
+          "text": "?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L050:11": {
+      "text": "S (км)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L050:17": {
+      "text": "3   t (ч)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R050:additions": {
+      "regions": [],
+      "reason": "Reject duplicate material already represented by accepted source-reviewed regions, or blank ruled line represented graphically; no source content discarded.",
+      "selected_proposal": "reject"
+    },
+    "R050:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            165,
+            403,
+            704,
+            803
+          ],
+          "text": "S (км)\n200\n150\n100\n50\nA\n0    1    2    3    t (ч)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L051:8": {
+      "text": "б) Запиши 20%, 45%, 89%, 60% в виде дробей.",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R052:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            59,
+            868,
+            860,
+            1089
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "bbox": [
+            258,
+            184,
+            656,
+            581
+          ],
+          "text": "Романы\nРассказы                 Стихи\nЭнциклопедии\nСловари\nНаучная                 Сказки\nлитература",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L053:10": {
+      "text": "2. В зимний период цены на фрукты увеличились на 10%.",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R053:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            79,
+            288,
+            875,
+            488
+          ],
+          "text": " | 1% | 3% | 9%\n500 г | | |\n1 000 тенге | | |\n2 500 км | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "bbox": [
+            79,
+            613,
+            875,
+            810
+          ],
+          "text": "Товар | Старая цена | Наценка 10% | Новая цена\nЯблоки | 300 тенге | |\nВиноград | 500 тенге | |\nГруши | 400 тенге | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "17",
+            "16",
+            "19",
+            "18",
+            "20",
+            "21"
+          ]
+        },
+        {
+          "bbox": [
+            78,
+            865,
+            878,
+            1084
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R054:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            62,
+            289,
+            857,
+            423
+          ],
+          "text": " | 1% | 5% | 15%\n600 м | | |\n300 л | | |\n2 кг | | |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "bbox": [
+            58,
+            910,
+            858,
+            1089
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R055:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            110,
+            315,
+            768,
+            451
+          ],
+          "text": "3/140 * 2/140        12/20 * 12/15        2/102 * 5/102\n50/60 * 21/60        2/90 * 2/85        15/60 * 15/68",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "19",
+            "12",
+            "13",
+            "14",
+            "16",
+            "18",
+            "20",
+            "15",
+            "17",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "28",
+            "31",
+            "34",
+            "27",
+            "29",
+            "30",
+            "32",
+            "33",
+            "35"
+          ]
+        },
+        {
+          "bbox": [
+            80,
+            539,
+            760,
+            595
+          ],
+          "text": "а) со знаменателем 12, больше 5/12 и меньше 11/12;",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "38",
+            "37",
+            "39",
+            "40",
+            "41",
+            "42"
+          ]
+        },
+        {
+          "bbox": [
+            79,
+            617,
+            722,
+            672
+          ],
+          "text": "б) со знаменателем 25, больше 17/25 и меньше 1.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "43",
+            "44",
+            "46",
+            "45"
+          ]
+        },
+        {
+          "bbox": [
+            78,
+            950,
+            882,
+            1090
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "47",
+            "48",
+            "49",
+            "50"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L056:20": {
+      "text": "составляют учебники, 7% — словари, 12% — энциклопедии,",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R056:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            54,
+            301,
+            390,
+            391
+          ],
+          "text": "103/580 + 102/580 − (152/580 − 68/580)",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "6",
+            "7",
+            "5",
+            "8",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "bbox": [
+            521,
+            307,
+            757,
+            380
+          ],
+          "text": "619/925 − 586/925 + 53/925",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "16",
+            "17",
+            "18"
+          ]
+        },
+        {
+          "bbox": [
+            55,
+            920,
+            858,
+            1100
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "24",
+            "25",
+            "26",
+            "27",
+            "28"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R057:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            79,
+            276,
+            377,
+            363
+          ],
+          "text": "305/587 − (102/587 + 90/587) =",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "9",
+            "10",
+            "8"
+          ]
+        },
+        {
+          "bbox": [
+            77,
+            369,
+            485,
+            462
+          ],
+          "text": "(322/756 + 49/756) − (100/756 − 26/756) =",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ]
+        },
+        {
+          "bbox": [
+            79,
+            469,
+            377,
+            561
+          ],
+          "text": "363/450 − (15/450 + 90/450) =",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ]
+        },
+        {
+          "bbox": [
+            82,
+            604,
+            886,
+            756
+          ],
+          "text": "В первую недели акции цены были снижены на 5/100, во вторую – ещё на 7/100, а в третью – на 8/100. На сколько всего снизились цены? Запиши в виде дробей.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "35",
+            "32",
+            "33",
+            "34",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ]
+        },
+        {
+          "bbox": [
+            84,
+            942,
+            884,
+            1085
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R058:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            83,
+            328,
+            470,
+            408
+          ],
+          "text": "1/3; 2/5; 7/4; 11/2; 1/5; 4/9; 3/3.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "6"
+          ]
+        },
+        {
+          "bbox": [
+            83,
+            411,
+            416,
+            488
+          ],
+          "text": "4/7; 5/3; 6/7; 7/5; 2/9; 6/5.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7"
+          ]
+        },
+        {
+          "bbox": [
+            83,
+            491,
+            577,
+            557
+          ],
+          "text": "17/91; 99/43; 17/15; 22/115; 425/75; 121/10; 111/927.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "bbox": [
+            133,
+            706,
+            731,
+            781
+          ],
+          "text": "0    1/7    2/7    3/7    4/7    5/7    6/7    1    8/7    9/7    10/7",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R059:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            83,
+            866,
+            884,
+            1086
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "bbox": [
+            297,
+            138,
+            688,
+            527
+          ],
+          "text": "Коммунально-\nбытовые\nнужды\n                 Промышленность\nСельское\nхозяйство",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R060:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            56,
+            241,
+            855,
+            332
+          ],
+          "text": "1. а) Начерти числовой луч. Прими за единицу 7 клеток тетради. Отметь дроби 1/7; 3/7; 5/7; 1 на луче.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4"
+          ]
+        },
+        {
+          "bbox": [
+            249,
+            845,
+            601,
+            906
+          ],
+          "text": "3 4/5, 8 7/10, 25 15/17, 26 11/14",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R061:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            134,
+            106,
+            234,
+            171
+          ],
+          "text": "4 + 3/17",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "2",
+            "4",
+            "6"
+          ]
+        },
+        {
+          "bbox": [
+            360,
+            105,
+            481,
+            171
+          ],
+          "text": "18 + 27/100",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "3",
+            "5",
+            "7"
+          ]
+        },
+        {
+          "bbox": [
+            87,
+            867,
+            887,
+            1088
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R062:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            77,
+            326,
+            341,
+            382
+          ],
+          "text": "45/140 − x = 12/140 + 21/140",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "12",
+            "11",
+            "13"
+          ]
+        },
+        {
+          "bbox": [
+            463,
+            327,
+            813,
+            385
+          ],
+          "text": "36/125 + 14/125 + y = 75/125 + 14/125",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "14"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R063:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            85,
+            866,
+            886,
+            1085
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        },
+        {
+          "bbox": [
+            85,
+            220,
+            884,
+            414
+          ],
+          "text": "понравился\nможно посмотреть\nне понравился\n       a)              b)              c)\n   30%    50%      35%    40%      10%    20%\n     20%             25%             70%",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R064:additions": {
+      "regions": [
+        {
+          "bbox": [
+            71,
+            107,
+            670,
+            144
+          ],
+          "text": "115. Задачи на нахождение части от целого",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R064:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            50,
+            294,
+            855,
+            382
+          ],
+          "text": "Автомобиль должен проехать расстояние в 480 км. 2/3 пути\nон преодолел. Какой путь ему осталось пройти?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "bbox": [
+            46,
+            983,
+            845,
+            1114
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R065:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            87,
+            275,
+            884,
+            352
+          ],
+          "text": "а) От ленты отрезали 6 м, что составило 3/5 всей её длины.\nЧему равна длина всей ленты?",
+          "reason": "Primary source render review: region contains fractional task paragraph, not preceding heading raw4. Restore raw4 independently; original source and both rounds unchanged.",
+          "source_line_ids": [
+            "5",
+            "7",
+            "6",
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R066:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            48,
+            864,
+            849,
+            1098
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L067:6": {
+      "text": "от всего расстоя-",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L067:8": {
+      "text": "ния. Чему равно всё расстояние?",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R067:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            88,
+            300,
+            887,
+            372
+          ],
+          "text": "а) Поезд проехал 420 км, это составило 6/7 от всего расстоя-\nния. Чему равно всё расстояние?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R068:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            127,
+            853,
+            220
+          ],
+          "text": "а) Масса игрушки – 8/10 кг, а масса её упаковки – 8/100 кг.\nЧему равна масса игрушки вместе с упаковкой (в граммах)?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "2",
+            "4",
+            "3",
+            "5",
+            "8",
+            "6",
+            "7",
+            "9"
+          ]
+        },
+        {
+          "bbox": [
+            46,
+            526,
+            849,
+            629
+          ],
+          "text": "Масса игрушки – □/10 кг, а масса её упаковки – □/100 кг. Чему\nравна масса игрушки вместе с упаковкой (в граммах)?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "bbox": [
+            45,
+            891,
+            845,
+            1111
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L069:7": {
+      "text": "из которых",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L069:8": {
+      "text": "она проиграла. Остальные — выиграла. Сколько игр коман-",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R069:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            90,
+            306,
+            890,
+            439
+          ],
+          "text": "а) Волейбольная команда провела 24 игры, 2/6 из которых\nона проиграла. Остальные – выиграла. Сколько игр коман-\nда выиграла?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R070:additions": {
+      "regions": [
+        {
+          "bbox": [
+            414,
+            225,
+            460,
+            251
+          ],
+          "text": "10%",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R070:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            44,
+            894,
+            845,
+            1114
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L071:5": {
+      "text": "а) В танцевальной группе – 20 человек. Из них",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L071:7": {
+      "text": "ки младших классов. Сколько учеников младших классов",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R071:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            90,
+            300,
+            890,
+            426
+          ],
+          "text": "а) В танцевальной группе – 20 человек. Из них 3/5 учени-\nки младших классов. Сколько учеников младших классов\nв группе?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L072:16": {
+      "text": "",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R072:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            452,
+            87,
+            867,
+            466
+          ],
+          "text": "Высота растения (см)\n30\n28\n26\n24\n22\n20\n18\n16\n14\n0\n1 2 3 4 5 6 7 8 9 10 11\nНедели",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "6",
+            "5",
+            "9",
+            "11",
+            "12",
+            "14",
+            "15",
+            "16",
+            "18",
+            "20",
+            "21",
+            "23",
+            "25"
+          ]
+        },
+        {
+          "bbox": [
+            43,
+            899,
+            844,
+            1105
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R073:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            353,
+            293,
+            632,
+            354
+          ],
+          "text": "1/10 м, 1/100 м, 1/10 дм",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "4",
+            "6",
+            "9",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "bbox": [
+            89,
+            600,
+            890,
+            732
+          ],
+          "text": "В первый день туристы прошли 2/8 маршрута, во второй –\n3/8 маршрута. Сколько километров они прошли, если весь\nмаршрут составил 24 км?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "bbox": [
+            93,
+            954,
+            893,
+            1092
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R074:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            114,
+            1018,
+            766,
+            1087
+          ],
+          "text": "15/25 * 6/25     6/25 * 18/25     15/20 * 15/25     6/25 * 6/40",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "12",
+            "17",
+            "14",
+            "15",
+            "16",
+            "13",
+            "19",
+            "21",
+            "18",
+            "20",
+            "22"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R075:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            345,
+            212,
+            638,
+            275
+          ],
+          "text": "130/670 – 60/670 – x = 50/670",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "9",
+            "7",
+            "8",
+            "10"
+          ]
+        },
+        {
+          "bbox": [
+            90,
+            864,
+            891,
+            938
+          ],
+          "text": "От ленты отрезали 12 м, что составило 2/3 всей длины. Чему\nравна длина всей ленты?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R076:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            457,
+            228,
+            518
+          ],
+          "text": "2/3 ч = 20 мин",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5"
+          ]
+        },
+        {
+          "bbox": [
+            267,
+            457,
+            448,
+            518
+          ],
+          "text": "2/4 сут. = 12 ч",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "6",
+            "10"
+          ]
+        },
+        {
+          "bbox": [
+            488,
+            457,
+            657,
+            518
+          ],
+          "text": "2/4 т = 500 кг",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "8"
+          ]
+        },
+        {
+          "bbox": [
+            702,
+            457,
+            847,
+            518
+          ],
+          "text": "2/5 ц = 4 кг",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "9",
+            "11"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "L077:6": {
+      "text": "от 15 км, в другой –",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L077:8": {
+      "text": "от",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R077:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            86,
+            277,
+            888,
+            372
+          ],
+          "text": "В первый день турист прошёл 4/5 от 15 км, в другой – 1/5 от\n15 км. Сколько километров он прошёл за два дня?",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "4",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R078:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            202,
+            850,
+            446
+          ],
+          "text": " | Цена | Скидка | Новая цена\nКуртка | 18 000 тенге | 20% скидка |\nСапоги зимние | 12 000 тенге | 30% скидка |\nСвитер шерстяной | 9 000 тенге | 50% скидка |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "10",
+            "8",
+            "9",
+            "11",
+            "13",
+            "14",
+            "12",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        },
+        {
+          "bbox": [
+            49,
+            949,
+            849,
+            1097
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "20",
+            "21",
+            "22",
+            "23"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R079:additions": {
+      "regions": [
+        {
+          "bbox": [
+            557,
+            351,
+            581,
+            380
+          ],
+          "text": "C",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        },
+        {
+          "bbox": [
+            554,
+            534,
+            579,
+            563
+          ],
+          "text": "D",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        },
+        {
+          "bbox": [
+            464,
+            867,
+            487,
+            895
+          ],
+          "text": "O",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L080:14": {
+      "text": "",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L080:16": {
+      "text": "16 м",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R080:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            43,
+            849,
+            842,
+            1087
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | ",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32"
+          ]
+        },
+        {
+          "bbox": [
+            431,
+            208,
+            463,
+            265
+          ],
+          "text": "16 м",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "14",
+            "16"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R081:additions": {
+      "regions": [
+        {
+          "bbox": [
+            337,
+            415,
+            363,
+            444
+          ],
+          "text": "A",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        },
+        {
+          "bbox": [
+            707,
+            416,
+            731,
+            443
+          ],
+          "text": "C",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R082:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            35,
+            884,
+            837,
+            1106
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L083:5": {
+      "text": "№",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "R083:additions": {
+      "regions": [
+        {
+          "bbox": [
+            477,
+            401,
+            500,
+            426
+          ],
+          "text": "O",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R083:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            100,
+            954,
+            902,
+            1093
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R084:additions": {
+      "regions": [
+        {
+          "bbox": [
+            183,
+            739,
+            210,
+            768
+          ],
+          "text": "A",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L085:9": {
+      "text": "Расстояние (км)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L085:11": {
+      "text": "Расстояние (км)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L085:16": {
+      "text": "",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L085:18": {
+      "text": "0 10 20 30 40 50 1 (час)",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R085:additions": {
+      "regions": [],
+      "reason": "Reject duplicate material already represented by accepted source-reviewed regions, or blank ruled line represented graphically; no source content discarded.",
+      "selected_proposal": "reject"
+    },
+    "R085:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            126,
+            208,
+            496,
+            613
+          ],
+          "text": "A\nРасстояние (км)\n4\n3\n2\n1\n0\n0 10 20 30 40 50 1 (час)\nВремя, мин",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "5",
+            "7",
+            "9",
+            "10",
+            "13",
+            "16",
+            "18",
+            "20"
+          ]
+        },
+        {
+          "bbox": [
+            517,
+            208,
+            878,
+            615
+          ],
+          "text": "B\nРасстояние (км)\n8\n7\n6\n5\n4\n3\n2\n1\n0\n0 5 10 15 20 25 30\nВремя, мин",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "6",
+            "8",
+            "11",
+            "12",
+            "14",
+            "15",
+            "17",
+            "19",
+            "21"
+          ]
+        },
+        {
+          "bbox": [
+            104,
+            891,
+            904,
+            1094
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | ",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R088:additions": {
+      "regions": [
+        {
+          "bbox": [
+            426,
+            187,
+            454,
+            215
+          ],
+          "text": "A",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        },
+        {
+          "bbox": [
+            321,
+            280,
+            348,
+            310
+          ],
+          "text": "O",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R089:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            128,
+            318,
+            401,
+            382
+          ],
+          "text": "25/89 + 12/89 − x = 9/89",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "10",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "bbox": [
+            480,
+            318,
+            753,
+            383
+          ],
+          "text": "145/320 − x = 65/320 − 15/320",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "11",
+            "15",
+            "16"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L090:28": {
+      "text": "Расстояние, км",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L090:35": {
+      "text": "В",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L090:38": {
+      "text": "Б",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R090:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            228,
+            129,
+            676,
+            378
+          ],
+          "text": "Этап | Расстояние | Время\nот А до Б | 1 км | 10 минут\nот Б до В | 2 км | 10 минут\nот В до Г | 4 км | 20 минут\nот Г до Д | 3 км | 10 минут\nот Д до Е | 2 км | 20 минут\nИтого | 12 км | 70 минут",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ]
+        },
+        {
+          "bbox": [
+            252,
+            394,
+            610,
+            920
+          ],
+          "text": "Расстояние, км\n12\n11\n10\n9\n8\n7\n6\n5\n4\n3\n2\n1\nА\nБ\nВ\n0 10 20 30 40 50 60 70\nВремя, мин",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41"
+          ]
+        },
+        {
+          "bbox": [
+            34,
+            931,
+            835,
+            1095
+          ],
+          "text": "№ | Я могу\n1. | \n2. | ",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "b"
+    },
+    "R091:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            98,
+            278,
+            900,
+            356
+          ],
+          "text": "а) В наборе из 32 чертёжных карандашей 2/8 части твёрдые.\nСколько твёрдых карандашей в наборе?",
+          "reason": "Primary enlarged original two-line paragraph after overlap validation: fraction descender overlaps question row. Retain whole two-line paragraph and every original raw ID instead of clipping or duplicating the question.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L092:3": {
+      "text": "Диаметр большого круга",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L092:4": {
+      "text": "см.",
+      "reason": "Original form shows lowercase Cyrillic см. in its own raw bbox. Keep unit separate from question fragment; do not squeeze entire label and blank into one small box.",
+      "selected_proposal": "primary_custom"
+    },
+    "L092:5": {
+      "text": "Радиус большого круга",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L092:6": {
+      "text": "см.",
+      "reason": "Original form shows lowercase Cyrillic см. in its own raw bbox. Keep unit separate from question fragment; do not squeeze entire label and blank into one small box.",
+      "selected_proposal": "primary_custom"
+    },
+    "L092:8": {
+      "text": "кругов",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L092:9": {
+      "text": "см.",
+      "reason": "Original form shows lowercase Cyrillic см. in its own raw bbox. Keep unit separate from question fragment; do not squeeze entire label and blank into one small box.",
+      "selected_proposal": "primary_custom"
+    },
+    "L092:10": {
+      "text": "Радиус маленького круга",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L092:11": {
+      "text": "см.",
+      "reason": "Original form shows lowercase Cyrillic см. in its own raw bbox. Keep unit separate from question fragment; do not squeeze entire label and blank into one small box.",
+      "selected_proposal": "primary_custom"
+    },
+    "R092:additions": {
+      "regions": [
+        {
+          "bbox": [
+            655,
+            209,
+            679,
+            234
+          ],
+          "text": "O",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": []
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "R092:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            39,
+            872,
+            840,
+            1092
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    },
+    "L093:21": {
+      "text": "Формат 70×90 1/16. Уч.-изд. л. 2,10.",
+      "reason": "Primary directly compared original source and enlarged crop; restore literal Cyrillic labels/units and original line geometry without consolidating a paragraph into one small box.",
+      "selected_proposal": "b"
+    },
+    "L093:20": {
+      "text": "Пішімі 70х90 1/16. Есептік баспа табагы 2,10.",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "L093:52": {
+      "text": "Алматы қ., Ақбұлақ ы-ауд., Шарипов к-сі, 40Б-үй",
+      "reason": "Primary directly compared original page and enlarged line crop: correct source Cyrillic spelling, case, unit or printed symbol retained.",
+      "selected_proposal": "a"
+    },
+    "R093:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            184,
+            499,
+            499,
+            522
+          ],
+          "text": "Пішімі 70×90 1/16. Есептік баспа табағы 2,10.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "20"
+          ]
+        },
+        {
+          "bbox": [
+            519,
+            499,
+            764,
+            520
+          ],
+          "text": "Формат 70×90 1/16. Уч.-изд. л. 2,10.",
+          "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled.",
+          "source_line_ids": [
+            "21"
+          ]
+        }
+      ],
+      "reason": "Source-verified explicit region selection; mathematical or chart appearance retained as local original imagery.",
+      "selected_proposal": "a"
+    }
+  },
+  "extra_line_corrections": {},
+  "unresolved_by_page": {},
+  "notes": [
+    "Original93 pages and24 contact sheets directly inspected. Primary separately inspected25 line-difference sheets across6 scoped comparisons and enlarged page12 chart.",
+    "Two fresh independent AI rounds, not human confirmation. Each proposal explicitly decided by source; no default majority choice.",
+    "Original publication inconsistencies retained: source page3 prints №1, page93 prints №2 despite volume3 cover.",
+    "Original erroneous statements, units, blank exercises and unselected circles retained; no solving.",
+    "Post-render revision restores page65 heading incorrectly listed in fractional region source IDs. Separate final_v2 preserves original final candidate."
+  ],
+  "instructions": "Compare full original scans, then crops. Each line: {text,reason}; each region group: {regions:[{bbox,text,reason,source_line_ids?}],reason}. math_regions text is literal transcription, not inferred answers. Use empty regions to reject all proposals. Never fabricate approval."
+}

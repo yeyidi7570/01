@@ -1,0 +1,35 @@
+{
+  "page": 20,
+  "corrections": {
+    "7": "Из пунктов A и B, расстояние между которыми 50 км, одно-",
+    "9": "и",
+    "11": "и\n?",
+    "13": "догонит",
+    "14": "70 км/ч",
+    "15": "120 км/ч",
+    "16": "B",
+    "17": "50 км"
+  },
+  "additions": [
+    {
+      "bbox": [
+        48,
+        629,
+        75,
+        657
+      ],
+      "text": "A",
+      "reason": "Түпнұсқада бар, OCR-де жоқ."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      20
+    ]
+  }
+}

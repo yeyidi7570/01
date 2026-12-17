@@ -1,0 +1,38 @@
+{
+  "page": 76,
+  "corrections": {
+    "2": "5. Я могу проверить правильность вычислений."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        47,
+        456,
+        847,
+        519
+      ],
+      "transcription": "2/3 ч = 20 мин     2/4 сут. = 12 ч     2/4 т = 500 кг     2/5 ц = 4 кг",
+      "reason": "Екіөлшемді бөлшек не кесте; бос орындар сақталған.",
+      "source_line_ids": [
+        "4",
+        "6",
+        "7",
+        "9",
+        "5",
+        "10",
+        "8",
+        "11"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      76
+    ]
+  }
+}

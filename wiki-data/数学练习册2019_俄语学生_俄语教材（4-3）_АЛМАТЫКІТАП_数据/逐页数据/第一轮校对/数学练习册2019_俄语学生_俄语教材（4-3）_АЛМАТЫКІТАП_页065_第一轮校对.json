@@ -1,0 +1,35 @@
+{
+  "page": 65,
+  "corrections": {
+    "4": "1. Реши задачу."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        87,
+        275,
+        884,
+        352
+      ],
+      "transcription": "а) От ленты отрезали 6 м, что составило 3/5 всей её длины.\nЧему равна длина всей ленты?",
+      "reason": "Екіөлшемді бөлшек не кесте; бос орындар сақталған.",
+      "source_line_ids": [
+        "4",
+        "5",
+        "7",
+        "6",
+        "8"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      65
+    ]
+  }
+}

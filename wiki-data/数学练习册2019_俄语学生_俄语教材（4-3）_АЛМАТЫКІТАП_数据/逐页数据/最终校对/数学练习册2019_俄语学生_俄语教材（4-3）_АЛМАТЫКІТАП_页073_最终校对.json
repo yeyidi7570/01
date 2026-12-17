@@ -1,0 +1,963 @@
+{
+  "page": 73,
+  "pdf_page_number": 73,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        697,
+        24
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          697,
+          0
+        ],
+        [
+          697,
+          24
+        ],
+        [
+          238,
+          24
+        ]
+      ],
+      "score": 0.96865314245224,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "120. Обобщение",
+      "bbox": [
+        107,
+        96,
+        331,
+        127
+      ],
+      "poly": [
+        [
+          107,
+          96
+        ],
+        [
+          331,
+          96
+        ],
+        [
+          331,
+          127
+        ],
+        [
+          107,
+          127
+        ]
+      ],
+      "score": 0.9899197816848755,
+      "raw_text": "120. Обобщение",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "Ты обобщишь знания о дробях.",
+      "bbox": [
+        118,
+        166,
+        547,
+        197
+      ],
+      "poly": [
+        [
+          118,
+          166
+        ],
+        [
+          547,
+          167
+        ],
+        [
+          547,
+          197
+        ],
+        [
+          118,
+          196
+        ]
+      ],
+      "score": 0.9798274636268616,
+      "raw_text": "Ты обобщишь знания о дробях.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "1. Вырази длину в сантиметрах.",
+      "bbox": [
+        92,
+        238,
+        529,
+        267
+      ],
+      "poly": [
+        [
+          92,
+          238
+        ],
+        [
+          529,
+          240
+        ],
+        [
+          528,
+          267
+        ],
+        [
+          92,
+          265
+        ]
+      ],
+      "score": 0.9921994805335999,
+      "raw_text": "1.Вырази длину в сантиметрах.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        548,
+        297,
+        570,
+        324
+      ],
+      "poly": [
+        [
+          548,
+          297
+        ],
+        [
+          570,
+          297
+        ],
+        [
+          570,
+          324
+        ],
+        [
+          548,
+          324
+        ]
+      ],
+      "score": 0.9997971653938293,
+      "raw_text": "1",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1"
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        497,
+        300,
+        546,
+        340
+      ],
+      "poly": [
+        [
+          497,
+          300
+        ],
+        [
+          546,
+          300
+        ],
+        [
+          546,
+          340
+        ],
+        [
+          497,
+          340
+        ]
+      ],
+      "score": 0.849006712436676,
+      "raw_text": "M",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "M"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        584,
+        304,
+        629,
+        338
+      ],
+      "poly": [
+        [
+          584,
+          304
+        ],
+        [
+          629,
+          304
+        ],
+        [
+          629,
+          338
+        ],
+        [
+          584,
+          338
+        ]
+      ],
+      "score": 0.47999143600463867,
+      "raw_text": "ДM",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "ДM"
+    },
+    {
+      "id": "9",
+      "text": "",
+      "bbox": [
+        537,
+        316,
+        578,
+        352
+      ],
+      "poly": [
+        [
+          537,
+          316
+        ],
+        [
+          578,
+          316
+        ],
+        [
+          578,
+          352
+        ],
+        [
+          537,
+          352
+        ]
+      ],
+      "score": 0.909733772277832,
+      "raw_text": "10",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "10"
+    },
+    {
+      "id": "7",
+      "text": "",
+      "bbox": [
+        397,
+        320,
+        403,
+        325
+      ],
+      "poly": [
+        [
+          397,
+          320
+        ],
+        [
+          403,
+          320
+        ],
+        [
+          403,
+          325
+        ],
+        [
+          397,
+          325
+        ]
+      ],
+      "score": 0.24464993178844452,
+      "raw_text": ".",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "."
+    },
+    {
+      "id": "8",
+      "text": "",
+      "bbox": [
+        431,
+        320,
+        497,
+        353
+      ],
+      "poly": [
+        [
+          431,
+          320
+        ],
+        [
+          497,
+          320
+        ],
+        [
+          497,
+          353
+        ],
+        [
+          431,
+          353
+        ]
+      ],
+      "score": 0.9862158894538879,
+      "raw_text": "100",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "100"
+    },
+    {
+      "id": "10",
+      "text": "2. Запиши решение задачи.",
+      "bbox": [
+        89,
+        559,
+        469,
+        594
+      ],
+      "poly": [
+        [
+          89,
+          559
+        ],
+        [
+          469,
+          564
+        ],
+        [
+          469,
+          594
+        ],
+        [
+          89,
+          590
+        ]
+      ],
+      "score": 0.9782076478004456,
+      "raw_text": "2. Запиши решение задачи.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "11",
+      "text": "",
+      "bbox": [
+        539,
+        598,
+        568,
+        661
+      ],
+      "poly": [
+        [
+          539,
+          598
+        ],
+        [
+          568,
+          598
+        ],
+        [
+          568,
+          661
+        ],
+        [
+          539,
+          661
+        ]
+      ],
+      "score": 0.7478343844413757,
+      "raw_text": "2|8",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2|8"
+    },
+    {
+      "id": "12",
+      "text": "",
+      "bbox": [
+        88,
+        609,
+        539,
+        642
+      ],
+      "poly": [
+        [
+          88,
+          609
+        ],
+        [
+          539,
+          611
+        ],
+        [
+          539,
+          642
+        ],
+        [
+          88,
+          640
+        ]
+      ],
+      "score": 0.9727501273155212,
+      "raw_text": "В первый день туристы прошли",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "В первый день туристы прошли"
+    },
+    {
+      "id": "13",
+      "text": "",
+      "bbox": [
+        569,
+        610,
+        890,
+        642
+      ],
+      "poly": [
+        [
+          569,
+          612
+        ],
+        [
+          889,
+          610
+        ],
+        [
+          890,
+          640
+        ],
+        [
+          569,
+          642
+        ]
+      ],
+      "score": 0.934279203414917,
+      "raw_text": "маршрута, во второй —",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "маршрута, во второй —"
+    },
+    {
+      "id": "14",
+      "text": "",
+      "bbox": [
+        90,
+        641,
+        115,
+        678
+      ],
+      "poly": [
+        [
+          90,
+          641
+        ],
+        [
+          115,
+          641
+        ],
+        [
+          115,
+          678
+        ],
+        [
+          90,
+          678
+        ]
+      ],
+      "score": 0.9963506460189819,
+      "raw_text": "3",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3"
+    },
+    {
+      "id": "15",
+      "text": "",
+      "bbox": [
+        116,
+        652,
+        894,
+        690
+      ],
+      "poly": [
+        [
+          116,
+          652
+        ],
+        [
+          894,
+          656
+        ],
+        [
+          894,
+          690
+        ],
+        [
+          116,
+          687
+        ]
+      ],
+      "score": 0.9790911674499512,
+      "raw_text": "маршрута. Сколько километров они прошли, если весь",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "маршрута. Сколько километров они прошли, если весь"
+    },
+    {
+      "id": "16",
+      "text": "",
+      "bbox": [
+        90,
+        672,
+        115,
+        704
+      ],
+      "poly": [
+        [
+          90,
+          672
+        ],
+        [
+          115,
+          672
+        ],
+        [
+          115,
+          704
+        ],
+        [
+          90,
+          704
+        ]
+      ],
+      "score": 0.9986215829849243,
+      "raw_text": "8",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "8"
+    },
+    {
+      "id": "17",
+      "text": "",
+      "bbox": [
+        88,
+        696,
+        442,
+        733
+      ],
+      "poly": [
+        [
+          88,
+          702
+        ],
+        [
+          441,
+          696
+        ],
+        [
+          442,
+          726
+        ],
+        [
+          88,
+          733
+        ]
+      ],
+      "score": 0.9766252636909485,
+      "raw_text": "маршрут составил 24 км?",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "маршрут составил 24 км?"
+    },
+    {
+      "id": "18",
+      "text": "",
+      "bbox": [
+        110,
+        966,
+        152,
+        1002
+      ],
+      "poly": [
+        [
+          110,
+          966
+        ],
+        [
+          152,
+          966
+        ],
+        [
+          152,
+          1002
+        ],
+        [
+          110,
+          1002
+        ]
+      ],
+      "score": 0.6056461334228516,
+      "raw_text": "№",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "№"
+    },
+    {
+      "id": "19",
+      "text": "",
+      "bbox": [
+        487,
+        967,
+        583,
+        1005
+      ],
+      "poly": [
+        [
+          488,
+          967
+        ],
+        [
+          583,
+          972
+        ],
+        [
+          582,
+          1005
+        ],
+        [
+          487,
+          1000
+        ]
+      ],
+      "score": 0.9913820624351501,
+      "raw_text": "Я могу",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Я могу"
+    },
+    {
+      "id": "20",
+      "text": "",
+      "bbox": [
+        109,
+        1015,
+        148,
+        1050
+      ],
+      "poly": [
+        [
+          109,
+          1015
+        ],
+        [
+          148,
+          1015
+        ],
+        [
+          148,
+          1050
+        ],
+        [
+          109,
+          1050
+        ]
+      ],
+      "score": 0.9995822310447693,
+      "raw_text": "1.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1."
+    },
+    {
+      "id": "21",
+      "text": "",
+      "bbox": [
+        108,
+        1054,
+        148,
+        1090
+      ],
+      "poly": [
+        [
+          108,
+          1054
+        ],
+        [
+          148,
+          1054
+        ],
+        [
+          148,
+          1090
+        ],
+        [
+          108,
+          1090
+        ]
+      ],
+      "score": 0.9987324476242065,
+      "raw_text": "2.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2."
+    },
+    {
+      "id": "22",
+      "text": "72",
+      "bbox": [
+        88,
+        1117,
+        133,
+        1155
+      ],
+      "poly": [
+        [
+          90,
+          1117
+        ],
+        [
+          133,
+          1120
+        ],
+        [
+          131,
+          1155
+        ],
+        [
+          88,
+          1153
+        ]
+      ],
+      "score": 0.998831570148468,
+      "raw_text": "72",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "23",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        226,
+        1190,
+        712,
+        1212
+      ],
+      "poly": [
+        [
+          226,
+          1190
+        ],
+        [
+          712,
+          1192
+        ],
+        [
+          712,
+          1212
+        ],
+        [
+          226,
+          1210
+        ]
+      ],
+      "score": 0.9956793785095215,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "24",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1209,
+        841,
+        1230
+      ],
+      "poly": [
+        [
+          91,
+          1210
+        ],
+        [
+          841,
+          1209
+        ],
+        [
+          841,
+          1229
+        ],
+        [
+          91,
+          1230
+        ]
+      ],
+      "score": 0.9908024072647095,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "1/10 м, 1/100 м, 1/10 дм",
+      "bbox": [
+        353,
+        293,
+        632,
+        354
+      ],
+      "source_line_ids": [
+        "5",
+        "4",
+        "6",
+        "9",
+        "7",
+        "8"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          353,
+          293
+        ],
+        [
+          632,
+          293
+        ],
+        [
+          632,
+          354
+        ],
+        [
+          353,
+          354
+        ]
+      ]
+    },
+    {
+      "id": "math_2",
+      "text": "В первый день туристы прошли 2/8 маршрута, во второй –\n3/8 маршрута. Сколько километров они прошли, если весь\nмаршрут составил 24 км?",
+      "bbox": [
+        89,
+        600,
+        890,
+        732
+      ],
+      "source_line_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          89,
+          600
+        ],
+        [
+          890,
+          600
+        ],
+        [
+          890,
+          732
+        ],
+        [
+          89,
+          732
+        ]
+      ]
+    },
+    {
+      "id": "math_3",
+      "text": "№ | Я могу\n1. |\n2. |",
+      "bbox": [
+        93,
+        954,
+        893,
+        1092
+      ],
+      "source_line_ids": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          93,
+          954
+        ],
+        [
+          893,
+          954
+        ],
+        [
+          893,
+          1092
+        ],
+        [
+          93,
+          1092
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        353,
+        293,
+        632,
+        354
+      ],
+      "transcription": "1/10 м, 1/100 м, 1/10 дм",
+      "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled."
+    },
+    {
+      "bbox": [
+        89,
+        600,
+        890,
+        732
+      ],
+      "transcription": "В первый день туристы прошли 2/8 маршрута, во второй –\n3/8 маршрута. Сколько километров они прошли, если весь\nмаршрут составил 24 км?",
+      "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled."
+    },
+    {
+      "bbox": [
+        93,
+        954,
+        893,
+        1092
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |",
+      "reason": "Primary compared complete original source: literal labels/cells retained, blank answers unfilled."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "primary Codex agent: source visual adjudication",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "349caeedab039615d87dee67b86aa54c66e6f7cdf71b04644a7685477dca4802"
+  }
+}

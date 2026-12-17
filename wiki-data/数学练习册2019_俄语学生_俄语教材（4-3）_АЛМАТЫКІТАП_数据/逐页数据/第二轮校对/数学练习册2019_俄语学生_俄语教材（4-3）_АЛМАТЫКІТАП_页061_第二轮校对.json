@@ -1,0 +1,66 @@
+{
+  "page": 61,
+  "corrections": {
+    "10": "№"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        134,
+        106,
+        234,
+        171
+      ],
+      "transcription": "4 + 3/17",
+      "reason": "Түпнұсқадағы математикалық аймақ пен бос орындар сақталды.",
+      "source_line_ids": [
+        "2",
+        "4",
+        "6"
+      ]
+    },
+    {
+      "bbox": [
+        360,
+        105,
+        481,
+        171
+      ],
+      "transcription": "18 + 27/100",
+      "reason": "Түпнұсқадағы математикалық аймақ пен бос орындар сақталды.",
+      "source_line_ids": [
+        "3",
+        "5",
+        "7"
+      ]
+    },
+    {
+      "bbox": [
+        87,
+        867,
+        887,
+        1088
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+      "reason": "Түпнұсқадағы математикалық аймақ пен бос орындар сақталды.",
+      "source_line_ids": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      61
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "page": 24,
+  "corrections": {
+    "4": "1. Реши задачу с помощью уравнения.",
+    "8": "один из грузовиков, если скорость второго – 50 км/ч (и она"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        152,
+        500,
+        821,
+        687
+      ],
+      "transcription": "v₁ = ? км/ч\nS = 4 км          t = 2 ч\nv₂ = 50 км/ч",
+      "reason": "Түпнұсқадағы аймақтың орналасуы мен бос орындары сақталған транскрипция.",
+      "source_line_ids": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      24
+    ]
+  }
+}

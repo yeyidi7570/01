@@ -1,0 +1,38 @@
+{
+  "page": 5,
+  "corrections": {
+    "15": "ящиков",
+    "19": "б) Реши задачу, используя заготовку для диаграммы."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        103,
+        476,
+        903,
+        646
+      ],
+      "transcription": " | Цена одного ящика | Кол-во ящиков | Стоимость\nПомидоры | | |\nЯблоки | | |",
+      "reason": "Кесте ұяшықтары мен бос жауаптар сақталды.",
+      "source_line_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      5
+    ]
+  }
+}

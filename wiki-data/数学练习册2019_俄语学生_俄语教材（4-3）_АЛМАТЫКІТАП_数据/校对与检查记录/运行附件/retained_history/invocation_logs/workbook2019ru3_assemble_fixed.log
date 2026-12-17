@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/ocr_restore/used_skill/scripts/review.py", line 182, in <module>
+    a=p.parse_args();a.fn(a)
+                     ^^^^^^^
+  File "/workspace/ocr_restore/used_skill/scripts/review.py", line 172, in assemble
+    put(dest.parent / (dest.name+'_adjudication.json'),decisions)
+  File "/workspace/ocr_restore/used_skill/scripts/ocr.py", line 42, in put
+    raise FileExistsError(f'Conflicting retained file: {p}; use a new output directory')
+FileExistsError: Conflicting retained file: /workspace/workbook2019ru3_ocr_work/final_adjudication.json; use a new output directory

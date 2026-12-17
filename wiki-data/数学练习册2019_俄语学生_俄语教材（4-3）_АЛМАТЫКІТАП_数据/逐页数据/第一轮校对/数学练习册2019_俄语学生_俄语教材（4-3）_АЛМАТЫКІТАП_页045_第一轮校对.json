@@ -1,0 +1,56 @@
+{
+  "page": 45,
+  "corrections": {
+    "5": "1. Реши задачу способом перебора."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        98,
+        492,
+        326,
+        747
+      ],
+      "transcription": "М | Т | |\nМ | Т | |\n | | |\n | | |",
+      "reason": "Кесте не сызба түпнұсқадан тікелей тексерілді.",
+      "source_line_ids": [
+        "11",
+        "12",
+        "14",
+        "13"
+      ]
+    },
+    {
+      "bbox": [
+        370,
+        495,
+        597,
+        753
+      ],
+      "transcription": "М | Р | |\nМ | Р | |\n | | |\n | | |",
+      "reason": "Кесте не сызба түпнұсқадан тікелей тексерілді.",
+      "source_line_ids": []
+    },
+    {
+      "bbox": [
+        641,
+        501,
+        869,
+        757
+      ],
+      "transcription": "М | Л | |\nМ | Л | |\n | | |\n | | |",
+      "reason": "Кесте не сызба түпнұсқадан тікелей тексерілді.",
+      "source_line_ids": []
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      45
+    ]
+  }
+}
