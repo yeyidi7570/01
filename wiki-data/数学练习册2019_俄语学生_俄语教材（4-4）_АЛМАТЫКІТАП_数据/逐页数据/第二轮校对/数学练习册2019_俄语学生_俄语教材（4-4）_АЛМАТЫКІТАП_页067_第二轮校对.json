@@ -1,0 +1,47 @@
+{
+  "page": 67,
+  "corrections": {
+    "3": "а)",
+    "6": "в)",
+    "8": "г)"
+  },
+  "additions": [
+    {
+      "bbox": [
+        548,
+        336,
+        578,
+        366
+      ],
+      "text": "б)",
+      "reason": "Түпнұсқадағы OCR өткізіп алған белгі."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        86,
+        943,
+        889,
+        1091
+      ],
+      "transcription": "№ | Я могу\n1. | \n2. | ",
+      "reason": "Кестенің ұяшық құрылымы мен бос жауап орындары сақталды.",
+      "source_line_ids": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      67
+    ]
+  }
+}

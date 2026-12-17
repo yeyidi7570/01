@@ -1,0 +1,44 @@
+{
+  "page": 30,
+  "corrections": {
+    "4": "в выражениях. Исправь и вычисли значение выражений."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        57,
+        230,
+        435,
+        280
+      ],
+      "transcription": "  3     1              2\n221 · 384 : (52 014 – 51 975)",
+      "reason": "Екіөлшемді құрылымды сақтау.",
+      "source_line_ids": [
+        "5"
+      ]
+    },
+    {
+      "bbox": [
+        58,
+        699,
+        458,
+        754
+      ],
+      "transcription": "     3       2           1\n1 508 · 214 : (48 000 – 47 884)",
+      "reason": "Екіөлшемді құрылымды сақтау.",
+      "source_line_ids": [
+        "6"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      30
+    ]
+  }
+}

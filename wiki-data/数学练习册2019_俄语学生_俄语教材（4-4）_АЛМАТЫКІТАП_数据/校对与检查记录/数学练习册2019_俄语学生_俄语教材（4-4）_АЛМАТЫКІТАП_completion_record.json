@@ -1,0 +1,528 @@
+{
+  "recorded_at_utc": "2026-12-17T04:59:00.913516+00:00",
+  "book_id": "math-workbook-2019-ru-grade4-part4-almatykitap",
+  "processed_source_pdf_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "source_render_scale": 2,
+  "source_file_complete_processing": true,
+  "publication_completeness": "All85 supplied pages retained; printed3–83 visually continuous; preliminaries and colophon retained; no supplement invented.",
+  "inference": [
+    {
+      "record": "inference_1797482638439339744.json",
+      "kind": "layout",
+      "pages": 85,
+      "all_first_attempts_ok": true
+    },
+    {
+      "record": "inference_1797482855451132896.json",
+      "kind": "raw",
+      "pages": 85,
+      "all_first_attempts_ok": true
+    }
+  ],
+  "review": {
+    "round1": {
+      "agents": [
+        "wb19ru4_a1",
+        "wb19ru4_a2",
+        "wb19ru4_a3",
+        "wb19ru4_a4",
+        "wb19ru4_a5",
+        "wb19ru4_a6"
+      ],
+      "ranges": [
+        [
+          1,
+          15
+        ],
+        [
+          16,
+          29
+        ],
+        [
+          30,
+          43
+        ],
+        [
+          44,
+          57
+        ],
+        [
+          58,
+          71
+        ],
+        [
+          72,
+          85
+        ]
+      ],
+      "pages": 85
+    },
+    "round2": {
+      "fresh_context_agents": [
+        "wb19ru4_b1",
+        "wb19ru4_b2",
+        "wb19ru4_b3",
+        "wb19ru4_b4",
+        "wb19ru4_b5",
+        "wb19ru4_b6"
+      ],
+      "ranges": [
+        [
+          1,
+          15
+        ],
+        [
+          16,
+          29
+        ],
+        [
+          30,
+          43
+        ],
+        [
+          44,
+          57
+        ],
+        [
+          58,
+          71
+        ],
+        [
+          72,
+          85
+        ]
+      ],
+      "pages": 85,
+      "inputs": "Only source scans, raw OCR and common rules. No round1/final/adjudication."
+    },
+    "primary_source_pages_directly_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "explicit_adjudication_objects": 139,
+    "disagreement_counts": {
+      "additions": 17,
+      "line": 69,
+      "math_regions": 53
+    },
+    "human_confirmation_status": "not_recorded"
+  },
+  "pdf_validation": {
+    "pages": 85,
+    "bytes": 75351158,
+    "sha256": "2a0230b8f20b3e187aab42de7fa6a89c6cee197a5a46763a88a2d35d85d1dbde",
+    "all_original_page_sizes_preserved": true,
+    "all_pages_rendered": true,
+    "copy_line_mismatches": [],
+    "unexpected_full_page_body_images": [],
+    "all_fonts_embedded": true
+  },
+  "visual_validation": {
+    "all22_source_and_final_contacts_directly_inspected": true,
+    "local_complex_math_tables_forms_and_illustrations_retained": true,
+    "original_blank_answer_regions_unfilled": true,
+    "multi_line_title_geometry_preserved": true,
+    "grid_lines": "Source cyan and dark lines vectorized where reliable; original local graphics retained for complex content."
+  },
+  "unresolved_items": [
+    {
+      "pdf_page_number": 18,
+      "items": [
+        {
+          "bbox": [
+            175,
+            590,
+            721,
+            707
+          ],
+          "reason": "Монеталардың өте ұсақ бедерлі жазуы графикада сақталады; raw үзінділері бұрмаланған."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 23,
+      "items": [
+        {
+          "bbox": [
+            136,
+            390,
+            851,
+            768
+          ],
+          "reason": "Купюралардың ұсақ серия нөмірлері мен сәндік мәтіні толық анық оқылмайды; графикалық түпнұсқаны сақтау қажет."
+        },
+        {
+          "bbox": [
+            137,
+            390,
+            357,
+            498
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            386,
+            389,
+            606,
+            497
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            635,
+            387,
+            853,
+            495
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            137,
+            528,
+            357,
+            636
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            386,
+            527,
+            606,
+            635
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            635,
+            525,
+            853,
+            635
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            137,
+            663,
+            357,
+            766
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            386,
+            661,
+            606,
+            766
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        },
+        {
+          "bbox": [
+            635,
+            660,
+            853,
+            765
+          ],
+          "reason": "Купюраның ұсақ сериялық таңбалары көмескі; ойдан толықтырылмады."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 37,
+      "items": [
+        {
+          "bbox": [
+            265,
+            345,
+            380,
+            418
+          ],
+          "reason": "Original packaging stylized lower small word not reliably readable. Do not infer it from task prose. Original image retained; only Творог and 9% transcribed."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 59,
+      "items": [
+        {
+          "bbox": [
+            85,
+            73,
+            885,
+            130
+          ],
+          "reason": "Жасыл тақырып астындағы әлсіз сутаңбаның толық мәтіні анық оқылмайды; негізгі тақырып анық."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 75,
+      "items": [
+        {
+          "bbox": [
+            272,
+            480,
+            341,
+            507
+          ],
+          "reason": "Спидометр санауышының соңғы ұсақ таңбасы анық оқылмайды; графиканы сақтау керек."
+        },
+        {
+          "bbox": [
+            616,
+            484,
+            681,
+            511
+          ],
+          "reason": "Спидометр санауышының соңғы ұсақ таңбасы анық оқылмайды; графиканы сақтау керек."
+        },
+        {
+          "bbox": [
+            217,
+            380,
+            397,
+            555
+          ],
+          "reason": "Одометрдің оң жақ шеткі дөңгелегіндегі ұсақ белгі анық оқылмайды; түпнұсқа суретін сақтау қажет."
+        },
+        {
+          "bbox": [
+            557,
+            382,
+            738,
+            558
+          ],
+          "reason": "Одометрдің оң жақ шеткі дөңгелегіндегі ұсақ белгі анық оқылмайды; түпнұсқа суретін сақтау қажет."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Two independent AI visual review rounds and primary AI source adjudication; no named human confirmation recorded.",
+    "Complex fractions, superscripts, diagrams, selected tables/forms, labels and a few faint/overlapping source text rows retain localized source graphics and literal searchable text; not fully interpreted two-dimensional mathematics.",
+    "Tiny text on banknotes, packaging and publication/contact lines is limited by source resolution; unresolved text not invented.",
+    "Font metrics, spacing and scanned paper/grid texture remain approximate."
+  ],
+  "unchanged": [
+    "original PDF and full PNGs",
+    "raw OCR",
+    "both independent review rounds",
+    "previous book deliveries",
+    "Wiki",
+    "Base",
+    "KLP"
+  ],
+  "active_candidate": {
+    "active_final_directory": "final_v2",
+    "retained_previous_directory": "final",
+    "changed_pages": [
+      37
+    ],
+    "change": "Removed unconfirmed stylized packaging word сладкий on PDF37; retained source image and review issue. No raw or independent review modified.",
+    "export_compatibility_view": "/workspace/workbook2019ru4_ocr_work/active_export_view",
+    "rebuilt_pages_need_refresh": [
+      37
+    ]
+  },
+  "visual_repairs": {
+    "changed_pages": [
+      24,
+      53,
+      77
+    ],
+    "preserved_initial_pdf": "/workspace/workbook2019ru4_ocr_work/candidate_v2/数学练习册2019_俄语学生_俄语教材（4-4）_АЛМАТЫКІТАП_OCR.pdf",
+    "reason_by_page": {
+      "24": "Blurb middle line clipped by reconstruction masking.",
+      "53": "латинского алфавита. line clipped by neighboring masks.",
+      "77": "Adjacent original line fragments overlap when fitted separately."
+    },
+    "repair": "Source-aligned local paragraph graphics with literal searchable text, final_v2 OCR unchanged.",
+    "originals_unchanged": true
+  },
+  "answer_line_validation": {
+    "source_horizontal_rules_checked": 289,
+    "low_coverage_candidates": [],
+    "note": "Heuristic source-render rule continuity test; flagged segments require original visual inspection, never automatic content additions."
+  },
+  "source_geometry_validation": {
+    "source_id_associations": 694,
+    "low_overlap_associations": [],
+    "criterion": "At least half original text bbox lies in replacement region; flags need direct source adjudication, never automatic deletion."
+  }
+}

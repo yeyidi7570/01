@@ -1,0 +1,48 @@
+{
+  "page": 67,
+  "corrections": {
+    "3": "а)",
+    "6": "в)",
+    "8": "г)",
+    "9": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        547,
+        335,
+        576,
+        362
+      ],
+      "text": "б)",
+      "reason": "OCR түсіріп кеткен баспа белгісі."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        86,
+        942,
+        888,
+        1093
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |",
+      "reason": "Өзін бағалау кестесі; жауап ұяшықтары бос.",
+      "source_line_ids": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      67
+    ]
+  }
+}

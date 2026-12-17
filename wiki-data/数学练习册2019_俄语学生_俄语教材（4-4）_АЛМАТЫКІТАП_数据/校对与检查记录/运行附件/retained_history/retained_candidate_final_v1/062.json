@@ -1,0 +1,275 @@
+{
+  "page": 62,
+  "pdf_page_number": 62,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        698,
+        24
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          698,
+          0
+        ],
+        [
+          698,
+          24
+        ],
+        [
+          238,
+          24
+        ]
+      ],
+      "score": 0.9554293155670166,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "159. Симметричные фигуры",
+      "bbox": [
+        68,
+        100,
+        454,
+        135
+      ],
+      "poly": [
+        [
+          68,
+          100
+        ],
+        [
+          454,
+          100
+        ],
+        [
+          454,
+          135
+        ],
+        [
+          68,
+          135
+        ]
+      ],
+      "score": 0.9972724914550781,
+      "raw_text": "159. Симметричные фигуры",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "Ты научишься различать симметричные фигуры,",
+      "bbox": [
+        79,
+        148,
+        753,
+        183
+      ],
+      "poly": [
+        [
+          79,
+          148
+        ],
+        [
+          753,
+          150
+        ],
+        [
+          753,
+          183
+        ],
+        [
+          79,
+          181
+        ]
+      ],
+      "score": 0.977694571018219,
+      "raw_text": "Ты научишься различать симметричные фигуры,",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "дополнять построение симметричных фигур.",
+      "bbox": [
+        78,
+        184,
+        693,
+        216
+      ],
+      "poly": [
+        [
+          78,
+          185
+        ],
+        [
+          693,
+          184
+        ],
+        [
+          693,
+          215
+        ],
+        [
+          78,
+          216
+        ]
+      ],
+      "score": 0.9850263595581055,
+      "raw_text": "дополнять построение симметричных фигур.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "1. Построй симметричные фигуры. Придумай свою.",
+      "bbox": [
+        51,
+        260,
+        756,
+        289
+      ],
+      "poly": [
+        [
+          51,
+          260
+        ],
+        [
+          756,
+          261
+        ],
+        [
+          756,
+          289
+        ],
+        [
+          51,
+          288
+        ]
+      ],
+      "score": 0.986730694770813,
+      "raw_text": "1.Построй симметричные фигуры. Придумай свою.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "61",
+      "bbox": [
+        814,
+        1119,
+        852,
+        1149
+      ],
+      "poly": [
+        [
+          814,
+          1119
+        ],
+        [
+          852,
+          1119
+        ],
+        [
+          852,
+          1149
+        ],
+        [
+          814,
+          1149
+        ]
+      ],
+      "score": 0.9996623992919922,
+      "raw_text": "61",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        226,
+        1189,
+        712,
+        1213
+      ],
+      "poly": [
+        [
+          226,
+          1189
+        ],
+        [
+          712,
+          1193
+        ],
+        [
+          712,
+          1213
+        ],
+        [
+          226,
+          1210
+        ]
+      ],
+      "score": 0.9923528432846069,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        92,
+        1212,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          92,
+          1212
+        ],
+        [
+          841,
+          1212
+        ],
+        [
+          841,
+          1229
+        ],
+        [
+          92,
+          1229
+        ]
+      ],
+      "score": 0.9838471412658691,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary source-scan reviewer",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "3a6f82c0df941fdf286f5446eeb2a79357bac852aba22f0a6d77065871cc319b"
+  }
+}

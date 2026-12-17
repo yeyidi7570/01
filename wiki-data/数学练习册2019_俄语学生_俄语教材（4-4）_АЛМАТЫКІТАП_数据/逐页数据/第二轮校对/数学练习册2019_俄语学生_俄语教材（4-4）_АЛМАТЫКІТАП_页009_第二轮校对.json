@@ -1,0 +1,40 @@
+{
+  "page": 9,
+  "corrections": {
+    "4": "1. а) Замени двойное неравенство двумя неравенствами.",
+    "5": "251 < x < 258",
+    "8": "ных скобок."
+  },
+  "additions": [
+    {
+      "bbox": [
+        880,
+        694,
+        896,
+        725
+      ],
+      "text": "}",
+      "reason": "Түпнұсқада бар, OCR түсіріп кеткен."
+    },
+    {
+      "bbox": [
+        880,
+        918,
+        897,
+        949
+      ],
+      "text": "}",
+      "reason": "Түпнұсқада бар, OCR түсіріп кеткен."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      9
+    ]
+  }
+}

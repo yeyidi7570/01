@@ -1,0 +1,48 @@
+{
+  "page": 10,
+  "corrections": {
+    "14": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        819,
+        1117,
+        843,
+        1145
+      ],
+      "text": "9",
+      "reason": "Түпнұсқада бар, OCR түсіріп кеткен."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        43,
+        806,
+        842,
+        1083
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+      "source_line_ids": [
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "reason": "Кесте не сандық шкала құрылымы түпнұсқа бойынша сақталды."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      10
+    ]
+  }
+}

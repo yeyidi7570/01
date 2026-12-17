@@ -1,0 +1,3007 @@
+{
+  "input_fingerprint": "3a6f82c0df941fdf286f5446eeb2a79357bac852aba22f0a6d77065871cc319b",
+  "reviewer_type": "AI",
+  "reviewer": "Codex primary source-scan reviewer",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "decisions": {
+    "L003:7": {
+      "text": "вательной школы./А.Б. Акпаева, Л.А. Лебедева. – Алматы: АЛМАТЫКІТАП",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L003:14": {
+      "text": "© ТОО «АЛМАТЫКІТАП БАСПАСЫ», 2019",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L013:11": {
+      "text": "2a – a + 7a",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L013:13": {
+      "text": "12x – 7x + 2",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L013:15": {
+      "text": "4x · 6 · 2",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L004:7": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L005:18": {
+      "text": "",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L007:16": {
+      "text": "",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L009:11": {
+      "text": "x = {",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L009:14": {
+      "text": "x = {",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L013:27": {
+      "text": "В 3 раза больше, чем",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L014:6": {
+      "text": "а) Сумма трёх слагаемых — 97 089. Первое слагаемое — 5 674,",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "R001:additions": {
+      "regions": [
+        {
+          "bbox": [
+            225,
+            1190,
+            713,
+            1211
+          ],
+          "text": "*Книга предоставлена исключительно в образовательных целях",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            91,
+            1211,
+            843,
+            1230
+          ],
+          "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R007:additions": {
+      "regions": [
+        {
+          "bbox": [
+            104,
+            1123,
+            125,
+            1149
+          ],
+          "text": "6",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R008:additions": {
+      "regions": [
+        {
+          "bbox": [
+            820,
+            1112,
+            838,
+            1138
+          ],
+          "text": "7",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R009:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            94,
+            1029,
+            899,
+            1101
+          ],
+          "text": "Семья решила купить новый большой холодильник,\nстоимость которого 275 000 тенге. Родители посчитали,",
+          "source_line_ids": [
+            "18",
+            "19",
+            "16",
+            "17",
+            "20"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R010:additions": {
+      "regions": [
+        {
+          "bbox": [
+            821,
+            1116,
+            842,
+            1143
+          ],
+          "text": "9",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R004:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            72,
+            409,
+            840,
+            636
+          ],
+          "text": "№ | Я могу\n1. | Записывать задачу кратко.\n2. | Решать по действиям.\n3. | Составлять выражение по задаче.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R005:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            98,
+            469,
+            897,
+            518
+          ],
+          "text": "0 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90",
+          "source_line_ids": [
+            "9"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            99,
+            699,
+            905,
+            760
+          ],
+          "text": "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            101,
+            946,
+            902,
+            996
+          ],
+          "text": "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33",
+          "source_line_ids": [
+            "19",
+            "20",
+            "21",
+            "22"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R006:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            35,
+            801,
+            836,
+            1097
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R007:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            99,
+            572,
+            906,
+            638
+          ],
+          "text": "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+          "source_line_ids": [
+            "17",
+            "18"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            102,
+            730,
+            794,
+            798
+          ],
+          "text": "10 20 30 40 50 60 70 80 90 100",
+          "source_line_ids": [
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            103,
+            918,
+            798,
+            986
+          ],
+          "text": "10 20 30 40 50 60 70 80 90 100",
+          "source_line_ids": [
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R008:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            40,
+            798,
+            839,
+            1091
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R009:additions": {
+      "regions": [
+        {
+          "bbox": [
+            880,
+            694,
+            896,
+            725
+          ],
+          "text": "}",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            880,
+            918,
+            897,
+            949
+          ],
+          "text": "}",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R010:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            43,
+            806,
+            842,
+            1083
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R012:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            45,
+            975,
+            845,
+            1099
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R013:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            93,
+            691,
+            890,
+            859
+          ],
+          "text": "1 корзина | 2 корзина | 3 корзина\nЯблок | В 3 раза больше, чем в 1 корзине | В 4 раза больше, чем в 1 корзине\na | |",
+          "source_line_ids": [
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            93,
+            973,
+            895,
+            1108
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "32",
+            "33",
+            "34",
+            "35"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "L018:10": {
+      "text": "",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L018:8": {
+      "text": "",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L018:9": {
+      "text": "",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L020:2": {
+      "text": "г) За день со склада продали х мешков цемента, что",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L029:1": {
+      "text": "258 x + 2 x − 80 = 700",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "R016:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            847,
+            849,
+            1095
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R017:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            91,
+            457,
+            888,
+            505
+          ],
+          "text": "a = 3 | b = 2 | c = 4 | d = 5",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R020:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            44,
+            360,
+            851,
+            479
+          ],
+          "text": "г) За день со склада продали x мешков цемента, что\nсоставляет 1/4 часть всех имеющихся. Сколько мешков\nцемента было на складе?",
+          "source_line_ids": [
+            "2",
+            "4",
+            "5",
+            "3",
+            "6",
+            "7"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            49,
+            890,
+            847,
+            1093
+          ],
+          "text": "Вид транспортного средства | Количество\nЛегковые машины | 60\nВелосипеды | 30\nАвтобусы | 10\nГрузовики | 20",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R018:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            177,
+            607,
+            270,
+            698
+          ],
+          "text": "10 EURO CENT",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            386,
+            598,
+            493,
+            704
+          ],
+          "text": "20 EURO CENT",
+          "source_line_ids": [
+            "8"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            602,
+            588,
+            721,
+            704
+          ],
+          "text": "50 EURO CENT",
+          "source_line_ids": [
+            "9",
+            "10"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            50,
+            907,
+            850,
+            1110
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R021:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            82,
+            854,
+            886,
+            1108
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "source_line_ids": [
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R022:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            48,
+            438,
+            846,
+            540
+          ],
+          "text": " | Цена | Кол-во | Стоимость\nКапуста | одина- | 4 кг | ? руб.\nКартофель | ковая | 9 кг | ?, на 150 руб. больше\n} ? руб.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R023:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            136,
+            212,
+            851,
+            768
+          ],
+          "text": "50 копеек | 10 копеек | 50 копеек | 10 копеек | 50 копеек | 10 копеек\n5 копеек | 1 копейка | 5 копеек | 1 копейка | 5 копеек | 1 копейка\n50\nБИЛЕТ БАНКА РОССИИ\nПЯТЬДЕСЯТ РУБЛЕЙ\n100\nБИЛЕТ БАНКА РОССИИ\nСТО РУБЛЕЙ\n100\nБИЛЕТ БАНКА РОССИИ\nСТО РУБЛЕЙ\n10\nБИЛЕТ БАНКА РОССИИ\nДЕСЯТЬ РУБЛЕЙ\n50\nБИЛЕТ БАНКА РОССИИ\nПЯТЬДЕСЯТ РУБЛЕЙ\n100\nБИЛЕТ БАНКА РОССИИ\nСТО РУБЛЕЙ\n500\nБИЛЕТ БАНКА РОССИИ\nПЯТЬСОТ РУБЛЕЙ\n1000\nБИЛЕТ БАНКА РОССИИ\nТЫСЯЧА РУБЛЕЙ\n5000\nПЯТЬ ТЫСЯЧ РУБЛЕЙ",
+          "source_line_ids": [
+            "7",
+            "4",
+            "5",
+            "6",
+            "10",
+            "9",
+            "8",
+            "14",
+            "15",
+            "16",
+            "11",
+            "12",
+            "13",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "24",
+            "23",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "31",
+            "32",
+            "30",
+            "35",
+            "33",
+            "34",
+            "36",
+            "37",
+            "40",
+            "38",
+            "39",
+            "42",
+            "44",
+            "41",
+            "43",
+            "47",
+            "48",
+            "45",
+            "46",
+            "49",
+            "51",
+            "50",
+            "52",
+            "53"
+          ],
+          "reason": "Primary magnified original coin: 1 копейка, not 1 рубль. Preserve all currency pictures and only legible note inscriptions; serial microtext uncertain."
+        },
+        {
+          "bbox": [
+            90,
+            797,
+            891,
+            1098
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |",
+          "source_line_ids": [
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "primary_combination_corrected_from_source"
+    },
+    "R024:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            162,
+            768,
+            310,
+            839
+          ],
+          "text": "6/9 * 6/9 − 6/9",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12",
+            "16",
+            "17",
+            "18"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            463,
+            764,
+            590,
+            843
+          ],
+          "text": "27/70 * 35/70",
+          "source_line_ids": [
+            "13",
+            "14",
+            "15"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            160,
+            845,
+            364,
+            917
+          ],
+          "text": "42/80 * 22/80 + 19/80",
+          "source_line_ids": [
+            "19",
+            "20",
+            "21",
+            "25",
+            "26",
+            "27",
+            "29"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            456,
+            843,
+            680,
+            919
+          ],
+          "text": "48/100 * 30/100 + 55/100",
+          "source_line_ids": [
+            "22",
+            "23",
+            "24",
+            "28",
+            "30",
+            "31",
+            "32"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            47,
+            932,
+            846,
+            1099
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "33",
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R025:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            83,
+            350,
+            455,
+            449
+          ],
+          "text": "60/80 + (50/80 − 15/80) * 70/80 − 15/80",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            508,
+            350,
+            895,
+            448
+          ],
+          "text": "90/100 − (20/100 + 4/100) * 2/100 + 60/100",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "24",
+            "25",
+            "26"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            83,
+            465,
+            455,
+            558
+          ],
+          "text": "28/80 + (50/80 − 15/80) * 70/80 − 15/80",
+          "source_line_ids": [
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            91,
+            940,
+            895,
+            1110
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "43",
+            "44",
+            "45",
+            "46",
+            "47"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R026:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            446,
+            849,
+            591
+          ],
+          "text": " | Масса 1 мешка | Количество мешков | Общая масса\n1-й участок | | |\n2-й участок | | |",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R027:additions": {
+      "regions": [
+        {
+          "bbox": [
+            177,
+            575,
+            211,
+            614
+          ],
+          "text": "x",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            704,
+            571,
+            740,
+            612
+          ],
+          "text": "x",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            197,
+            208,
+            244,
+            221
+          ],
+          "text": "ВАРЕНИКИ",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            460,
+            206,
+            510,
+            219
+          ],
+          "text": "ВАРЕНИКИ",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            726,
+            205,
+            776,
+            218
+          ],
+          "text": "ВАРЕНИКИ",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            111,
+            568,
+            158,
+            582
+          ],
+          "text": "Вареники",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            244,
+            568,
+            291,
+            582
+          ],
+          "text": "Вареники",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            377,
+            568,
+            424,
+            582
+          ],
+          "text": "Вареники",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            510,
+            568,
+            557,
+            582
+          ],
+          "text": "Вареники",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            642,
+            568,
+            689,
+            582
+          ],
+          "text": "Вареники",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            775,
+            568,
+            822,
+            582
+          ],
+          "text": "Вареники",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R027:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            92,
+            897,
+            896,
+            1100
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R029:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            119,
+            592,
+            416,
+            672
+          ],
+          "text": "2/13 + 5/13 * 11/13 − 5/13",
+          "source_line_ids": [
+            "5",
+            "6",
+            "12",
+            "13",
+            "17",
+            "18",
+            "19",
+            "20"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            473,
+            583,
+            851,
+            680
+          ],
+          "text": "12/20 − 5/20 * (11/20 + 15/20) − 7/20",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "14",
+            "15",
+            "16",
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "L034:1": {
+      "text": "Корм №1. 350 г",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L034:2": {
+      "text": "Корм №2. 85 г",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L034:9": {
+      "text": "5 л",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L034:8": {
+      "text": "для котят",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L034:10": {
+      "text": "557 тг",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L034:11": {
+      "text": "134 тг",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L034:12": {
+      "text": "2 923 тг",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L038:18": {
+      "text": "",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L037:15": {
+      "text": "333",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L043:2": {
+      "text": "36 · 99 = 36 · 100 − 36 = 3564",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "R030:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            57,
+            232,
+            434,
+            280
+          ],
+          "text": "   3       1             2\n221 · 384 : (52 014 − 51 975)",
+          "source_line_ids": [
+            "5"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            58,
+            699,
+            458,
+            754
+          ],
+          "text": "      3       2              1\n1 508 · 214 : (48 000 − 47 884)",
+          "source_line_ids": [
+            "6"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R031:additions": {
+      "regions": [
+        {
+          "bbox": [
+            264,
+            716,
+            281,
+            739
+          ],
+          "text": "c",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            265,
+            915,
+            282,
+            935
+          ],
+          "text": "c",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            264,
+            962,
+            282,
+            988
+          ],
+          "text": "b",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            153,
+            994,
+            173,
+            1017
+          ],
+          "text": "a",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R032:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            55,
+            877,
+            854,
+            1108
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R034:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            53,
+            74,
+            850,
+            373
+          ],
+          "text": "Корм №1. 350 г\nПодушечки с неж-\nным паштетом | Корм №2. 85 г\nЖеле с телятиной\nдля котят | Наполнитель гигие-\nнический для кошек,\n5 л\n557 тг | 134 тг | 2 923 тг",
+          "source_line_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            55,
+            964,
+            853,
+            1085
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R037:additions": {
+      "regions": [
+        {
+          "bbox": [
+            291,
+            359,
+            348,
+            391
+          ],
+          "text": "Творог",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            350,
+            352,
+            367,
+            367
+          ],
+          "text": "9%",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Primary further enlarged original packaging: Творог and 9% legible, stylized lower word not independently resolvable. Remove unsupported сладкий proposal; retain original graphic and uncertainty. Raw and both independent rounds unchanged.",
+      "selected_proposal": "b"
+    },
+    "R037:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            86,
+            922,
+            884,
+            1094
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R038:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            73,
+            913,
+            118,
+            1072
+          ],
+          "text": "а)\n\nб)\n\nв)",
+          "source_line_ids": [
+            "18"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R039:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            84,
+            389,
+            881,
+            569
+          ],
+          "text": " | S пло-\nщадь, м² | h высо-\nта, м | V объём,\nм³ | Количество\nсекций в бата-\nрее, шт.\n1 | 20 | 3 | |\n2 | 30 | 3 | |",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            85,
+            960,
+            884,
+            1099
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "25",
+            "26",
+            "27",
+            "28"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R040:additions": {
+      "regions": [
+        {
+          "bbox": [
+            253,
+            535,
+            280,
+            561
+          ],
+          "text": "1.",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            428,
+            535,
+            454,
+            561
+          ],
+          "text": "2.",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R041:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            82,
+            152,
+            881,
+            488
+          ],
+          "text": " | 1 | 2 | 3 | 4\na | 17 см | 61 дм | 250 м | 280 м\nb | 8 см | 20 дм | | 23 м\nc | 15 см | | 30 м | 3 м\nV | | 39 040 дм³ | 150 000 м³ |",
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            82,
+            947,
+            881,
+            1087
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R043:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            80,
+            915,
+            881,
+            1100
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R038:additions": {
+      "regions": [],
+      "reason": "Duplicate content already retained in accepted source-reviewed region, or non-text graphical stroke retained visually.",
+      "selected_proposal": "reject"
+    },
+    "L045:6": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L047:6": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L049:8": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L054:8": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "R046:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            47,
+            970,
+            868,
+            1097
+          ],
+          "text": "2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36\n1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 31 33 35\nWC WC\n54 53 52 51 50 49 48 47 46 45 44 43 42 41 40 39 38 37",
+          "source_line_ids": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "21",
+            "28",
+            "20",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "30",
+            "31",
+            "32",
+            "33",
+            "29",
+            "34",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "35",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "49",
+            "51",
+            "48",
+            "50",
+            "52",
+            "53"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R048:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            61,
+            803,
+            854,
+            915
+          ],
+          "text": "2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36\n1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 31 33 35\n1 2 3 4 5 6 7 8 9",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            60,
+            960,
+            854,
+            1072
+          ],
+          "text": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\n1 2 3 4 5 6 7 8 9",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R052:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            165,
+            643,
+            747,
+            857
+          ],
+          "text": "8 см; 9 см; 5 см\n8 см; 7 см; 5 см\n8 см; 2 см; 5 см\nV=?",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "8",
+            "7",
+            "10",
+            "11",
+            "13",
+            "9",
+            "12",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R055:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            89,
+            304,
+            451,
+            532
+          ],
+          "text": "180 170 160 150 140 130 120 110 100 90 80 70 60 50 40 30 20 10 0\n0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180\n11 10 9 8 7 6 5 4 3 2 1 0",
+          "source_line_ids": [
+            "6",
+            "7",
+            "10",
+            "9",
+            "13",
+            "11",
+            "18",
+            "12",
+            "8",
+            "19",
+            "21",
+            "22",
+            "23",
+            "25",
+            "36",
+            "30",
+            "31",
+            "38",
+            "37",
+            "39",
+            "42",
+            "43",
+            "44",
+            "46",
+            "51",
+            "50",
+            "53",
+            "57",
+            "58",
+            "60",
+            "64",
+            "65",
+            "66",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80",
+            "81",
+            "84"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            497,
+            317,
+            867,
+            538
+          ],
+          "text": "180 170 160 150 140 130 120 110 100 90 80 70 60 50 40 30 20 10 0\n0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180\n11 10 9 8 7 6 5 4 3 2 1 0",
+          "source_line_ids": [
+            "16",
+            "14",
+            "15",
+            "17",
+            "20",
+            "24",
+            "27",
+            "29",
+            "26",
+            "32",
+            "28",
+            "35",
+            "34",
+            "33",
+            "40",
+            "41",
+            "45",
+            "47",
+            "49",
+            "48",
+            "52",
+            "54",
+            "55",
+            "56",
+            "59",
+            "61",
+            "62",
+            "63",
+            "67",
+            "68",
+            "69",
+            "82",
+            "83",
+            "85",
+            "86",
+            "87",
+            "88",
+            "89",
+            "90",
+            "91",
+            "92",
+            "93",
+            "94"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            301,
+            539,
+            685,
+            766
+          ],
+          "text": "180 170 160 150 140 130 120 110 100 90 80 70 60 50 40 30 20 10 0\n0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180\n11 10 9 8 7 6 5 4 3 2 1 0",
+          "source_line_ids": [
+            "96",
+            "98",
+            "95",
+            "99",
+            "102",
+            "100",
+            "101",
+            "97",
+            "103",
+            "104",
+            "106",
+            "107",
+            "108",
+            "105",
+            "110",
+            "112",
+            "109",
+            "111",
+            "114",
+            "115",
+            "116",
+            "113",
+            "118",
+            "119",
+            "117",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125",
+            "126",
+            "127",
+            "128",
+            "129",
+            "130",
+            "131",
+            "132",
+            "134",
+            "135",
+            "136",
+            "137",
+            "138",
+            "133"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R045:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            77,
+            903,
+            877,
+            1078
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R047:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            78,
+            937,
+            877,
+            1080
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R049:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            79,
+            895,
+            878,
+            1086
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R050:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            198,
+            918,
+            763,
+            1089
+          ],
+          "text": " | а) | б) | в)\nV | 84 000 см³ | 360 дм³ | 720 000 см³\na | 70 см | 8 дм | 90 см\nb | 20 см | 5 дм | 50 см\nc | □ см | □ дм | □ см",
+          "source_line_ids": [
+            "20",
+            "19",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "32",
+            "33",
+            "30",
+            "31",
+            "36",
+            "34",
+            "35",
+            "37"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            207,
+            776,
+            387,
+            912
+          ],
+          "text": "а)\nV\na b c",
+          "source_line_ids": [
+            "11",
+            "14",
+            "15"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            407,
+            782,
+            553,
+            914
+          ],
+          "text": "б)\nV\na b c",
+          "source_line_ids": [
+            "12",
+            "17",
+            "16"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            588,
+            680,
+            765,
+            915
+          ],
+          "text": "в)\nV\na b c",
+          "source_line_ids": [
+            "13",
+            "18"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R054:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            53,
+            910,
+            851,
+            1097
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R056:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            947,
+            850,
+            1092
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "L060:8": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L063:8": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L065:2": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L067:9": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L071:4": {
+      "text": "№",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L060:3": {
+      "text": "1. Угол a = .",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L060:4": {
+      "text": "2. Угол b = .",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L060:5": {
+      "text": "3. Угол c = .",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L060:6": {
+      "text": "4. Сумма трёх углов .",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:5": {
+      "text": "9 см",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:6": {
+      "text": "3 см",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:7": {
+      "text": "3 см",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:8": {
+      "text": "3 см",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:13": {
+      "text": "1 м",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:14": {
+      "text": "",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:16": {
+      "text": "2 м",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:17": {
+      "text": "4 м",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:18": {
+      "text": "1 м",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:19": {
+      "text": "2 м",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L061:20": {
+      "text": "4 м",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "R058:additions": {
+      "regions": [
+        {
+          "bbox": [
+            476,
+            229,
+            500,
+            254
+          ],
+          "text": "C",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            286,
+            401,
+            311,
+            425
+          ],
+          "text": "A",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            461,
+            400,
+            484,
+            425
+          ],
+          "text": "O",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R058:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            50,
+            901,
+            851,
+            1091
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R060:additions": {
+      "regions": [
+        {
+          "bbox": [
+            316,
+            192,
+            339,
+            222
+          ],
+          "text": "c",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            435,
+            355,
+            458,
+            386
+          ],
+          "text": "b",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R060:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            52,
+            903,
+            853,
+            1091
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R063:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            81,
+            931,
+            884,
+            1096
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R065:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            88,
+            951,
+            889,
+            1098
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R067:additions": {
+      "regions": [
+        {
+          "bbox": [
+            547,
+            335,
+            576,
+            362
+          ],
+          "text": "б)",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R067:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            86,
+            942,
+            888,
+            1093
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R068:additions": {
+      "regions": [
+        {
+          "bbox": [
+            485,
+            447,
+            514,
+            478
+          ],
+          "text": "б)",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R069:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            93,
+            961,
+            895,
+            1103
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R071:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            92,
+            953,
+            896,
+            1098
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R061:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            645,
+            399,
+            676,
+            457
+          ],
+          "text": "5 см",
+          "source_line_ids": [
+            "9",
+            "10"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "L075:5": {
+      "text": "200",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:6": {
+      "text": "300",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:7": {
+      "text": "10",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:8": {
+      "text": "100",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:11": {
+      "text": "100",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:9": {
+      "text": "400",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:10": {
+      "text": "50",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:13": {
+      "text": "50",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:12": {
+      "text": "400",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:15": {
+      "text": "SPORTS",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:16": {
+      "text": "SPORTS",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:19": {
+      "text": "RPM 60",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L075:21": {
+      "text": "RPM 60",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L085:15": {
+      "text": "Суретін салғандар / Художники: Б. Б. Булатов, Е. А. Ромахова",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L085:17": {
+      "text": "Беттеуші / Верстка – Г. А. Матакбаева",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "a"
+    },
+    "L077:2": {
+      "text": "треугольник по двум",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L085:68": {
+      "text": "· пр. Гагарина, 76, тел. +7 (727) 338 50 52;",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "L085:69": {
+      "text": "· ул. Майлина, 224а, тел. +7 (727) 386 15 19;",
+      "reason": "Primary directly compared original full page and enlarged line crop: preserve source spelling/case, mathematical symbols and proper geometry; graph ticks are not prose.",
+      "selected_proposal": "b"
+    },
+    "R074:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            126,
+            340,
+            758,
+            493
+          ],
+          "text": "Скорость | Время | Расстояние\n95 км/ч | Одинаковое | 665 км\n?, на 13 км/ч больше | Одинаковое | ?",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            125,
+            919,
+            757,
+            1095
+          ],
+          "text": "Скорость | Время | Расстояние\n?, на 200 км/ч больше | ? | Одинаковое\n100 км/ч | 6 ч | Одинаковое",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R076:additions": {
+      "regions": [
+        {
+          "bbox": [
+            115,
+            478,
+            137,
+            502
+          ],
+          "text": "O",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            417,
+            400,
+            439,
+            423
+          ],
+          "text": "T",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            555,
+            473,
+            579,
+            498
+          ],
+          "text": "N",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        },
+        {
+          "bbox": [
+            610,
+            465,
+            630,
+            489
+          ],
+          "text": "F",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R077:additions": {
+      "regions": [
+        {
+          "bbox": [
+            486,
+            783,
+            517,
+            812
+          ],
+          "text": "б)",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R085:additions": {
+      "regions": [
+        {
+          "bbox": [
+            176,
+            483,
+            490,
+            502
+          ],
+          "text": "Пішімі 70х90 ¹/₁₆. Есептік баспа табағы 2,10.",
+          "source_line_ids": [],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "a"
+    },
+    "R072:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            47,
+            953,
+            846,
+            1094
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "36",
+            "37",
+            "38",
+            "39"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R073:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            95,
+            947,
+            894,
+            1090
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R075:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            217,
+            380,
+            397,
+            555
+          ],
+          "text": "0 10 20 30 40 50 60\n100 200 300 400\nSPORTS\n0000\nkm/h RPM 60",
+          "source_line_ids": [
+            "2",
+            "7",
+            "8",
+            "9",
+            "10",
+            "14",
+            "15",
+            "18",
+            "19"
+          ],
+          "reason": "Primary directly inspected both original instruments. Retain visible RPM 60; unreadable last odometer wheel is not invented and remains uncertain."
+        },
+        {
+          "bbox": [
+            557,
+            382,
+            738,
+            558
+          ],
+          "text": "0 10 20 30 40 50 60\n100 200 300 400\nSPORTS\n0000\nkm/h RPM 60",
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "11",
+            "12",
+            "13",
+            "16",
+            "17",
+            "20",
+            "21"
+          ],
+          "reason": "Primary directly inspected both original instruments. Retain visible RPM 60; unreadable last odometer wheel is not invented and remains uncertain."
+        },
+        {
+          "bbox": [
+            92,
+            959,
+            892,
+            1086
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "27",
+            "28",
+            "29",
+            "30"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R079:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            96,
+            945,
+            896,
+            1086
+          ],
+          "text": "№ | Я могу\n1. |\n2. |",
+          "source_line_ids": [
+            "29",
+            "30",
+            "31",
+            "32"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    },
+    "R081:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            93,
+            890,
+            893,
+            1082
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |",
+          "source_line_ids": [
+            "25",
+            "26",
+            "27",
+            "28",
+            "29"
+          ],
+          "reason": "Literal transcription directly compared with source; blank answer regions remain blank and source visual geometry retained."
+        }
+      ],
+      "reason": "Explicit source-based region selection by primary reviewer; no inferred solution or automatic majority choice.",
+      "selected_proposal": "b"
+    }
+  },
+  "extra_line_corrections": {},
+  "unresolved_by_page": {
+    "37": [
+      {
+        "bbox": [
+          265,
+          345,
+          380,
+          418
+        ],
+        "reason": "Original packaging stylized lower small word not reliably readable. Do not infer it from task prose. Original image retained; only Творог and 9% transcribed."
+      }
+    ]
+  },
+  "notes": [
+    "All85 full originals inspected via22 contact sheets, disputed lines and fine details directly enlarged. Two independent AI rounds, not human confirmation.",
+    "PDF82–84 are original blank grid exercise pages and retained.",
+    "Primary rejected incorrect 1 РУБЛЬ coin reading on PDF23: source coin is 1 копейка; no serial numbers invented."
+  ],
+  "instructions": "Compare full original scans, then crops. Each line: {text,reason}; each region group: {regions:[{bbox,text,reason,source_line_ids?}],reason}. math_regions text is literal transcription, not inferred answers. Use empty regions to reject all proposals. Never fabricate approval."
+}

@@ -1,0 +1,244 @@
+{
+  "page": 64,
+  "pdf_page_number": 64,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        697,
+        24
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          697,
+          0
+        ],
+        [
+          697,
+          24
+        ],
+        [
+          238,
+          24
+        ]
+      ],
+      "score": 0.9668202996253967,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "160. Симметричные фигуры. Закрепление",
+      "bbox": [
+        68,
+        95,
+        647,
+        133
+      ],
+      "poly": [
+        [
+          68,
+          95
+        ],
+        [
+          647,
+          98
+        ],
+        [
+          646,
+          133
+        ],
+        [
+          68,
+          129
+        ]
+      ],
+      "score": 0.9835760593414307,
+      "raw_text": "160. Симметричные фигуры. Закрепление",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "Ты будешь различать и строить фигуры.",
+      "bbox": [
+        76,
+        169,
+        626,
+        202
+      ],
+      "poly": [
+        [
+          76,
+          169
+        ],
+        [
+          626,
+          172
+        ],
+        [
+          626,
+          202
+        ],
+        [
+          76,
+          199
+        ]
+      ],
+      "score": 0.9761041402816772,
+      "raw_text": "Ты будешь различать и строить фигуры.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "1. Построй симметричные фигуры по клеткам.",
+      "bbox": [
+        49,
+        267,
+        687,
+        303
+      ],
+      "poly": [
+        [
+          50,
+          267
+        ],
+        [
+          687,
+          271
+        ],
+        [
+          687,
+          303
+        ],
+        [
+          49,
+          298
+        ]
+      ],
+      "score": 0.992928683757782,
+      "raw_text": "1.Построй симметричные фигуры по клеткам.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "63",
+      "bbox": [
+        809,
+        1122,
+        851,
+        1155
+      ],
+      "poly": [
+        [
+          809,
+          1122
+        ],
+        [
+          851,
+          1122
+        ],
+        [
+          851,
+          1155
+        ],
+        [
+          809,
+          1155
+        ]
+      ],
+      "score": 0.9976825714111328,
+      "raw_text": "63",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        226,
+        1190,
+        712,
+        1212
+      ],
+      "poly": [
+        [
+          226,
+          1190
+        ],
+        [
+          712,
+          1192
+        ],
+        [
+          712,
+          1212
+        ],
+        [
+          226,
+          1210
+        ]
+      ],
+      "score": 0.996146023273468,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1210,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          91,
+          1211
+        ],
+        [
+          841,
+          1210
+        ],
+        [
+          841,
+          1228
+        ],
+        [
+          91,
+          1229
+        ]
+      ],
+      "score": 0.990109384059906,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary source-scan reviewer",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "3a6f82c0df941fdf286f5446eeb2a79357bac852aba22f0a6d77065871cc319b"
+  }
+}

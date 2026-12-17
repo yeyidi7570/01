@@ -1,0 +1,37 @@
+{
+  "page": 17,
+  "corrections": {
+    "5": "1. Сначала упрости, затем подставь значения и вычисли.",
+    "8": "134 · (a − b) − 767 · b + 490 · a",
+    "7": "456 · (c + d) − 55 · d",
+    "9": "306 · c − (15 · d + 45 · d)"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        91,
+        457,
+        887,
+        505
+      ],
+      "transcription": "a = 3 | b = 2 | c = 4 | d = 5",
+      "reason": "Түпнұсқадағы аймақтың орналасуы мен таңбаларын сақтау.",
+      "source_line_ids": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      17
+    ]
+  }
+}

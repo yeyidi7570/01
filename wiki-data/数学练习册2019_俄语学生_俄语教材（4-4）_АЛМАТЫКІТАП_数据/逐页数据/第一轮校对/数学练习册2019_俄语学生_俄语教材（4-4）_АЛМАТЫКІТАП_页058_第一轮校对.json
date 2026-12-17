@@ -1,0 +1,67 @@
+{
+  "page": 58,
+  "corrections": {
+    "1": "2. Измерь",
+    "5": "изменится"
+  },
+  "additions": [
+    {
+      "bbox": [
+        476,
+        229,
+        500,
+        254
+      ],
+      "text": "C",
+      "reason": "OCR түсіріп кеткен баспа белгісі."
+    },
+    {
+      "bbox": [
+        286,
+        401,
+        311,
+        425
+      ],
+      "text": "A",
+      "reason": "OCR түсіріп кеткен баспа белгісі."
+    },
+    {
+      "bbox": [
+        461,
+        400,
+        484,
+        425
+      ],
+      "text": "O",
+      "reason": "OCR түсіріп кеткен баспа белгісі."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        50,
+        901,
+        851,
+        1091
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |",
+      "reason": "Өзін бағалау кестесі; жауап ұяшықтары бос.",
+      "source_line_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      58
+    ]
+  }
+}

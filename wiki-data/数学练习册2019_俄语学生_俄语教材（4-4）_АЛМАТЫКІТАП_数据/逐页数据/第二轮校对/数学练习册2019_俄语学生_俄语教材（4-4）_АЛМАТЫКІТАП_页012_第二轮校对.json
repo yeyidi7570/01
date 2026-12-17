@@ -1,0 +1,37 @@
+{
+  "page": 12,
+  "corrections": {
+    "3": "1 590 + 17 550 : k = 1 860",
+    "6": "135 789 357 – 128 765 456 =",
+    "7": "578 900 576 – 100 135 434 =",
+    "8": "17 600 065 – 7 135 940 ="
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        45,
+        975,
+        845,
+        1099
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |",
+      "source_line_ids": [
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "reason": "Кесте не сандық шкала құрылымы түпнұсқа бойынша сақталды."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      12
+    ]
+  }
+}

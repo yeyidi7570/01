@@ -1,0 +1,275 @@
+{
+  "page": 1,
+  "pdf_page_number": 1,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        237,
+        1,
+        696,
+        24
+      ],
+      "poly": [
+        [
+          237,
+          1
+        ],
+        [
+          696,
+          1
+        ],
+        [
+          696,
+          24
+        ],
+        [
+          237,
+          24
+        ]
+      ],
+      "score": 0.8068500757217407,
+      "raw_text": "Все учебники Казахстана на ОкUЛуК.КZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "4",
+      "bbox": [
+        429,
+        152,
+        490,
+        225
+      ],
+      "poly": [
+        [
+          429,
+          152
+        ],
+        [
+          490,
+          152
+        ],
+        [
+          490,
+          225
+        ],
+        [
+          429,
+          225
+        ]
+      ],
+      "score": 0.997717022895813,
+      "raw_text": "4",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "класс",
+      "bbox": [
+        411,
+        225,
+        511,
+        254
+      ],
+      "poly": [
+        [
+          411,
+          225
+        ],
+        [
+          511,
+          225
+        ],
+        [
+          511,
+          254
+        ],
+        [
+          411,
+          254
+        ]
+      ],
+      "score": 0.41548341512680054,
+      "raw_text": "kлаsс",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "МАТЕМАТИКА",
+      "bbox": [
+        125,
+        295,
+        780,
+        395
+      ],
+      "poly": [
+        [
+          125,
+          295
+        ],
+        [
+          780,
+          297
+        ],
+        [
+          779,
+          395
+        ],
+        [
+          125,
+          392
+        ]
+      ],
+      "score": 0.5601666569709778,
+      "raw_text": "МАТEМАТИКA",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "Рабочая тетрадь №4",
+      "bbox": [
+        234,
+        544,
+        687,
+        598
+      ],
+      "poly": [
+        [
+          234,
+          544
+        ],
+        [
+          687,
+          546
+        ],
+        [
+          687,
+          598
+        ],
+        [
+          234,
+          596
+        ]
+      ],
+      "score": 0.9772440791130066,
+      "raw_text": "Рабочая тетрадь №4",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "АЛМАТЫКИТАП",
+      "bbox": [
+        364,
+        1152,
+        555,
+        1176
+      ],
+      "poly": [
+        [
+          364,
+          1152
+        ],
+        [
+          555,
+          1152
+        ],
+        [
+          555,
+          1176
+        ],
+        [
+          364,
+          1176
+        ]
+      ],
+      "score": 0.7668027877807617,
+      "raw_text": "АЛМАТЫКИТАП",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "add_1",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        225,
+        1190,
+        713,
+        1211
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          225,
+          1190
+        ],
+        [
+          713,
+          1190
+        ],
+        [
+          713,
+          1211
+        ],
+        [
+          225,
+          1211
+        ]
+      ]
+    },
+    {
+      "id": "add_2",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1211,
+        843,
+        1230
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          91,
+          1211
+        ],
+        [
+          843,
+          1211
+        ],
+        [
+          843,
+          1230
+        ],
+        [
+          91,
+          1230
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary source-scan reviewer",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "3a6f82c0df941fdf286f5446eeb2a79357bac852aba22f0a6d77065871cc319b"
+  }
+}
