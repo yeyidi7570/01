@@ -1,0 +1,33 @@
+{
+  "page": 43,
+  "corrections": {
+    "2": "Ты",
+    "5": "1. Вычисли, записывая по действиям."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        111,
+        316,
+        878,
+        355
+      ],
+      "transcription": "358 · 108 – (10 000 – 25 · 306) – 101 352 : 328 = ________",
+      "reason": "Формуланың теңдік таңбасы мен бос жауап орнын сақтау.",
+      "source_line_ids": [
+        "6",
+        "7"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      43
+    ]
+  }
+}

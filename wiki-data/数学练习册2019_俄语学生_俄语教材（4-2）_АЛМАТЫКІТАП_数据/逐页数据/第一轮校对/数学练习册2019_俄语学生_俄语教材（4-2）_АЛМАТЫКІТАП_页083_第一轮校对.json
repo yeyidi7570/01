@@ -1,0 +1,57 @@
+{
+  "page": 83,
+  "corrections": {
+    "10": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        160,
+        175,
+        186,
+        205
+      ],
+      "text": "1",
+      "reason": "Бірінші карточка цифры OCR-де жоқ"
+    },
+    {
+      "bbox": [
+        294,
+        174,
+        320,
+        204
+      ],
+      "text": "8",
+      "reason": "Екінші карточка цифры OCR-де жоқ"
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        94,
+        842,
+        906,
+        1095
+      ],
+      "transcription": "№ | Я могу\n1. | \n2. | \n3. | \n4. | ",
+      "reason": "Өзіндік бағалау кестесінің бос ұяшықтары сақталды",
+      "source_line_ids": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      83
+    ]
+  }
+}

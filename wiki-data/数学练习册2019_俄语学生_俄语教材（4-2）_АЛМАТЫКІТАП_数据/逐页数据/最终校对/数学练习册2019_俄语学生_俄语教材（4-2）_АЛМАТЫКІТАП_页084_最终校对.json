@@ -1,0 +1,120 @@
+{
+  "page": 84,
+  "pdf_page_number": 84,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        698,
+        23
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          698,
+          0
+        ],
+        [
+          698,
+          23
+        ],
+        [
+          238,
+          23
+        ]
+      ],
+      "score": 0.9688366651535034,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        225,
+        1190,
+        713,
+        1212
+      ],
+      "poly": [
+        [
+          225,
+          1190
+        ],
+        [
+          713,
+          1192
+        ],
+        [
+          713,
+          1212
+        ],
+        [
+          225,
+          1210
+        ]
+      ],
+      "score": 0.9937546253204346,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1210,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          91,
+          1212
+        ],
+        [
+          841,
+          1210
+        ],
+        [
+          841,
+          1227
+        ],
+        [
+          91,
+          1229
+        ]
+      ],
+      "score": 0.9948874711990356,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary original-source visual adjudication",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "4926eee9bc439e28a3da59d2a7d31f5cca30b0b19d64170a8b22f478987cf650"
+  }
+}

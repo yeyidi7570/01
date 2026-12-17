@@ -1,0 +1,2835 @@
+{
+  "input_fingerprint": "4926eee9bc439e28a3da59d2a7d31f5cca30b0b19d64170a8b22f478987cf650",
+  "reviewer_type": "AI",
+  "reviewer": "Codex primary original-source visual adjudication",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "decisions": {
+    "R001:additions": {
+      "regions": [
+        {
+          "bbox": [
+            226,
+            1190,
+            713,
+            1212
+          ],
+          "text": "*Книга предоставлена исключительно в образовательных целях",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        },
+        {
+          "bbox": [
+            91,
+            1211,
+            843,
+            1230
+          ],
+          "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R004:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            58,
+            340,
+            834,
+            566
+          ],
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": "№ | Я могу\n1. | Записывать задачу кратко.\n2. | Решать по действиям.\n3. | Составлять выражение по задаче."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L005:9": {
+      "text": "660 : (3 · 2) =",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L005:12": {
+      "text": "19 · (20 · 5) =",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R005:additions": {
+      "regions": [
+        {
+          "bbox": [
+            151,
+            923,
+            181,
+            952
+          ],
+          "text": "б)",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L006:5": {
+      "text": "Форма а)",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L006:6": {
+      "text": "Да /Нет",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L006:8": {
+      "text": "Да /Нет",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L006:10": {
+      "text": "Да /Нет",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L006:11": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R006:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            75,
+            616,
+            812,
+            808
+          ],
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": "Форма клумбы | Хватит ли 35 м ленты?\nФорма а) | Да /Нет\nФорма б) | Да /Нет\nФорма в) | Да /Нет"
+        },
+        {
+          "bbox": [
+            36,
+            893,
+            847,
+            1081
+          ],
+          "source_line_ids": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R007:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            193,
+            901,
+            843,
+            1096
+          ],
+          "source_line_ids": [
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": "Месяц | Стоимость\nИюнь | 1 800 тенге\nИюль | 2 500 тенге\nАвгуст | 2 000 тенге"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L008:1": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R008:additions": {
+      "regions": [
+        {
+          "bbox": [
+            819,
+            1132,
+            838,
+            1158
+          ],
+          "text": "7",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R008:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            37,
+            893,
+            849,
+            1118
+          ],
+          "source_line_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R009:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            89,
+            928,
+            902,
+            1106
+          ],
+          "source_line_ids": [
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": " | Проживание на одного человека в сутки\nВзрослый | 7 000 тенге\nРебёнок | 3 250 тенге"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L010:1": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R010:additions": {
+      "regions": [
+        {
+          "bbox": [
+            812,
+            1144,
+            834,
+            1171
+          ],
+          "text": "9",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R010:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            33,
+            906,
+            845,
+            1131
+          ],
+          "source_line_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L012:9": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R012:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            40,
+            915,
+            853,
+            1104
+          ],
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L014:9": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R014:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            40,
+            916,
+            843,
+            1106
+          ],
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L016:5": {
+      "text": "1600",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:6": {
+      "text": "Количество отдыхающих",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:7": {
+      "text": "1400",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:8": {
+      "text": "1200",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:9": {
+      "text": "1000",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:10": {
+      "text": "800",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:11": {
+      "text": "600",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:12": {
+      "text": "400",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:13": {
+      "text": "200",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:16": {
+      "text": "Март",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:17": {
+      "text": "Июнь",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:18": {
+      "text": "Июль",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:19": {
+      "text": "Сент.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:21": {
+      "text": "Нояб.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:22": {
+      "text": "Янв.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:15": {
+      "text": "Фев.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:20": {
+      "text": "Окт.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:24": {
+      "text": "Дек.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L016:23": {
+      "text": "Авг.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R016:additions": {
+      "regions": [],
+      "reason": "Explicit original-source geometry/text adjudication. Reject duplicate added month/v labels already present in full graphic transcription."
+    },
+    "R016:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            98,
+            243,
+            784,
+            603
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ],
+          "text": "Количество отдыхающих\n1600\n1400\n1200\n1000\n800\n600\n400\n200\n0\nЯнв. | Фев. | Март | Апр. | Май | Июнь | Июль | Авг. | Сент. | Окт. | Нояб. | Дек.\nМесяцы"
+        },
+        {
+          "bbox": [
+            40,
+            914,
+            842,
+            1100
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "26",
+            "27",
+            "28",
+            "29",
+            "30"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R018:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            40,
+            902,
+            842,
+            1111
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        },
+        {
+          "bbox": [
+            250,
+            169,
+            591,
+            434
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "text": "8 м\n6 м\nокно | окно | окно | окно\n2 м\n1 м\n1 м 50 см\n2 м"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L020:8": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R020:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            44,
+            911,
+            846,
+            1118
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L022:5": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R022:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            44,
+            863,
+            844,
+            1097
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L024:4": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R024:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            46,
+            865,
+            848,
+            1097
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L026:4": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R026:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            867,
+            850,
+            1098
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L028:5": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R028:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            47,
+            847,
+            858,
+            1080
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L030:4": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L030:5": {
+      "text": "Я могу",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L030:6": {
+      "text": "1.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L030:7": {
+      "text": "2.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L030:8": {
+      "text": "3.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R030:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            50,
+            899,
+            859,
+            1084
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L032:9": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L032:10": {
+      "text": "Я могу",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L032:11": {
+      "text": "1.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L032:12": {
+      "text": "2.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L032:13": {
+      "text": "3.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R032:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            49,
+            914,
+            857,
+            1100
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L034:10": {
+      "text": "10 000",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L034:14": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L034:15": {
+      "text": "Я могу",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L034:16": {
+      "text": "1.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L034:17": {
+      "text": "2.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R034:additions": {
+      "regions": [
+        {
+          "bbox": [
+            104,
+            365,
+            288,
+            463
+          ],
+          "text": "20 000",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        },
+        {
+          "bbox": [
+            305,
+            365,
+            473,
+            461
+          ],
+          "text": "5 000",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        },
+        {
+          "bbox": [
+            488,
+            365,
+            652,
+            455
+          ],
+          "text": "1 000",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        },
+        {
+          "bbox": [
+            662,
+            369,
+            818,
+            453
+          ],
+          "text": "200",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        },
+        {
+          "bbox": [
+            305,
+            476,
+            475,
+            568
+          ],
+          "text": "2 000",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        },
+        {
+          "bbox": [
+            489,
+            477,
+            650,
+            565
+          ],
+          "text": "500",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R034:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            51,
+            962,
+            859,
+            1101
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "text": "№ | Я могу\n1. |\n2. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L036:5": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L036:6": {
+      "text": "Я могу",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L036:7": {
+      "text": "1.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L036:8": {
+      "text": "2.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L036:9": {
+      "text": "3.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R036:additions": {
+      "regions": [
+        {
+          "bbox": [
+            184,
+            284,
+            221,
+            323
+          ],
+          "text": "+",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        },
+        {
+          "bbox": [
+            666,
+            275,
+            705,
+            299
+          ],
+          "text": "=",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R036:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            56,
+            918,
+            864,
+            1102
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L037:10": {
+      "text": "14 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L037:8": {
+      "text": "а) Вдоль",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:22": {
+      "text": "8 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L037:25": {
+      "text": "12 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L037:29": {
+      "text": "2",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L037:35": {
+      "text": "4 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R037:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            548,
+            780,
+            881,
+            1049
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "10",
+            "22",
+            "25",
+            "29",
+            "35"
+          ],
+          "text": "14 м\n12 м\n8 м\n4 м"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L038:3": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L038:4": {
+      "text": "Я могу",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L038:5": {
+      "text": "1.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L038:6": {
+      "text": "2.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L038:7": {
+      "text": "3.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R038:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            55,
+            909,
+            853,
+            1094
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L040:3": {
+      "text": "Количество",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:4": {
+      "text": "Цена",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:5": {
+      "text": "Стоимость",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:6": {
+      "text": "6 шт.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:7": {
+      "text": "1 050 тенге",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:9": {
+      "text": "2 080 тенге",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:8": {
+      "text": "6 шт.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:11": {
+      "text": "4 200 тенге",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:10": {
+      "text": "6 пар",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:12": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:13": {
+      "text": "Я могу",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:14": {
+      "text": "1.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:15": {
+      "text": "2.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L040:16": {
+      "text": "3.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R040:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            56,
+            173,
+            853,
+            530
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "text": "Количество | Цена | Стоимость\n6 шт. | 1 050 тенге |\n6 шт. | 2 080 тенге |\n6 пар | 4 200 тенге |"
+        },
+        {
+          "bbox": [
+            59,
+            909,
+            857,
+            1095
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L042:4": {
+      "text": "14 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:5": {
+      "text": "8 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:6": {
+      "text": "12 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:7": {
+      "text": "4 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:8": {
+      "text": "1 м",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:9": {
+      "text": "№",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:10": {
+      "text": "Я могу",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:11": {
+      "text": "1.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:12": {
+      "text": "2.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L042:13": {
+      "text": "3.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R042:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            288,
+            189,
+            623,
+            486
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "text": "14 м\n12 м\n8 м\n4 м\n1 м"
+        },
+        {
+          "bbox": [
+            58,
+            911,
+            858,
+            1097
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L043:6": {
+      "text": "358 · 108 – (10 000 – 25 · 306) – 101 352 : 328 =",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L043:7": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R043:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            111,
+            316,
+            878,
+            355
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "6",
+            "7"
+          ],
+          "text": "358 · 108 – (10 000 – 25 · 306) – 101 352 : 328 = ________"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L045:17": {
+      "text": "a =",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L045:18": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L045:19": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R045:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            112,
+            984,
+            481,
+            1022
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "17",
+            "18",
+            "19"
+          ],
+          "text": "a = □ · □ + □, r □ b"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L047:8": {
+      "text": "__________________, десятки – под",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L047:9": {
+      "text": "__________________).",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L047:19": {
+      "text": "на ___________:",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L047:21": {
+      "text": "десятка. Пишу",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L047:20": {
+      "text": "десятка",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L047:23": {
+      "text": "— под сотнями,",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R047:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            115,
+            632,
+            882,
+            669
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "20",
+            "21"
+          ],
+          "text": "____ · ______ десятка = ______ десятка. Пишу ______"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L048:1": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:2": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:3": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:4": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:6": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:8": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:5": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:7": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:9": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:10": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:11": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:12": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:13": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:14": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:17": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:15": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:18": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:19": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:16": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:20": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:21": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:22": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:23": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:24": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:25": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:26": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:27": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:28": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:29": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:30": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:31": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:32": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:34": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:35": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:36": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:37": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:33": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:39": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:38": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:40": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:41": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:42": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:43": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:44": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:46": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:45": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "L048:47": {
+      "text": "",
+      "reason": "Original cropped fragment belongs to one of six source-verified stacked examples. Clear partial OCR fragments only because the complete literal region below explicitly includes every original raw ID; retain printed incorrect results."
+    },
+    "R048:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            95,
+            157,
+            285,
+            320
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "1",
+            "4",
+            "5",
+            "10",
+            "15",
+            "16",
+            "20"
+          ],
+          "text": "  835\n× 809\n 7515\n+6680\n104315"
+        },
+        {
+          "bbox": [
+            368,
+            157,
+            556,
+            350
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "2",
+            "6",
+            "7",
+            "11",
+            "12",
+            "17",
+            "18",
+            "21",
+            "23"
+          ],
+          "text": "   507\n×  925\n  1521\n+ 2535\n 4563\n483171"
+        },
+        {
+          "bbox": [
+            646,
+            158,
+            837,
+            351
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "3",
+            "8",
+            "9",
+            "13",
+            "14",
+            "19",
+            "22",
+            "24"
+          ],
+          "text": "   908\n×  538\n  7264\n+ 2724\n 4540\n488504"
+        },
+        {
+          "bbox": [
+            64,
+            370,
+            282,
+            534
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "25",
+            "28",
+            "30",
+            "33",
+            "34",
+            "35",
+            "38",
+            "40",
+            "41",
+            "45"
+          ],
+          "text": "  607\n× 420\n 1214\n+2428\n25494"
+        },
+        {
+          "bbox": [
+            340,
+            373,
+            557,
+            535
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "26",
+            "31",
+            "36",
+            "39",
+            "42",
+            "43",
+            "46"
+          ],
+          "text": "  706\n× 240\n 2824\n+1412\n16944"
+        },
+        {
+          "bbox": [
+            647,
+            370,
+            838,
+            537
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "27",
+            "29",
+            "32",
+            "37",
+            "44",
+            "47"
+          ],
+          "text": "  670\n×  42\n 1340\n+2680\n28140"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L049:5": {
+      "text": "v = A t",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:6": {
+      "text": "t = A v",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:7": {
+      "text": "A = v□ t",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:11": {
+      "text": "A",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:10": {
+      "text": "t",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:9": {
+      "text": "v",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:14": {
+      "text": "работа",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:12": {
+      "text": "производительность",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:13": {
+      "text": "время",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:15": {
+      "text": "Мастер",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:16": {
+      "text": "25 дет./ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:17": {
+      "text": "6 ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:18": {
+      "text": "?",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:19": {
+      "text": "Ученик мастера",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:20": {
+      "text": "14 дет./ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:21": {
+      "text": "4 ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:22": {
+      "text": "?",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:23": {
+      "text": "Швея",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:25": {
+      "text": "2 дня",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:26": {
+      "text": "24 блузки",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:24": {
+      "text": "?",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:27": {
+      "text": "Плотник",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:28": {
+      "text": "?",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:29": {
+      "text": "12 дней",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:30": {
+      "text": "360 досок",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:31": {
+      "text": "Кулинар",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:32": {
+      "text": "30 блинов/ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:34": {
+      "text": "120 блинов",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L049:33": {
+      "text": "?",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R049:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            112,
+            369,
+            251,
+            502
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7"
+          ],
+          "text": "v = A □ t\nt = A □ v\nA = v □ t"
+        },
+        {
+          "bbox": [
+            82,
+            578,
+            880,
+            979
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34"
+          ],
+          "text": " | v\nпроизводительность | t\nвремя | A\nработа\nМастер | 25 дет./ч | 6 ч | ?\nУченик мастера | 14 дет./ч | 4 ч | ?\nШвея | ? | 2 дня | 24 блузки\nПлотник | ? | 12 дней | 360 досок\nКулинар | 30 блинов/ч | ? | 120 блинов"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L051:5": {
+      "text": "t",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:6": {
+      "text": "A",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:4": {
+      "text": "v",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:7": {
+      "text": "Опытный мастер",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:8": {
+      "text": "24 дет./ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:9": {
+      "text": "? ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:10": {
+      "text": "96 дет.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:12": {
+      "text": "18 дет./ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:11": {
+      "text": "Молодой рабочий",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:13": {
+      "text": "4 ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:14": {
+      "text": "? дет.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:15": {
+      "text": "Ученик мастера",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:16": {
+      "text": "? дет./ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:17": {
+      "text": "2 ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L051:18": {
+      "text": "26 дет.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R051:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            73,
+            280,
+            889,
+            427
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "text": " | v | t | A\nОпытный мастер | 24 дет./ч | ? ч | 96 дет.\nМолодой рабочий | 18 дет./ч | 4 ч | ? дет.\nУченик мастера | ? дет./ч | 2 ч | 26 дет."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L052:6": {
+      "text": "производительности.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:7": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:8": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:9": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:10": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:12": {
+      "text": "го труда, надо",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:14": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:15": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:18": {
+      "text": "надо",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L052:20": {
+      "text": "·t",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R052:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            92,
+            341,
+            325,
+            378
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "text": "v₁ + v₂ = vсовм."
+        },
+        {
+          "bbox": [
+            88,
+            441,
+            739,
+            489
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "14",
+            "15"
+          ],
+          "text": "на совместную производительность. t = A : vсовм."
+        },
+        {
+          "bbox": [
+            91,
+            548,
+            441,
+            583
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "20"
+          ],
+          "text": "время работы. A = vсовм. · t"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L053:6": {
+      "text": "t",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:7": {
+      "text": "A",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:5": {
+      "text": "v",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:8": {
+      "text": "1-й рабочий",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:9": {
+      "text": "90 кг/сут.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:10": {
+      "text": "630 кг",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:12": {
+      "text": "одинаковое",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:13": {
+      "text": "2-й рабочий",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:11": {
+      "text": "75 кr/сут.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L053:14": {
+      "text": "? кг",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R053:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            70,
+            290,
+            884,
+            406
+          ],
+          "reason": "Source t cell spans both worker rows and contains одинаковое once. Do not duplicate that printed word in the second row; merged-cell geometry retained in source graphic.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "text": " | v | t | A\n1-й рабочий | 90 кг/сут. | одинаковое | 630 кг\n2-й рабочий | 75 кг/сут. | | ? кг"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L057:21": {
+      "text": "Macca",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L057:22": {
+      "text": "Кол-во",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L057:23": {
+      "text": "Масса всех",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L057:24": {
+      "text": "1 мешка",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L057:25": {
+      "text": "мешков",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L057:26": {
+      "text": "мешков",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L057:27": {
+      "text": "1-й участок",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L057:28": {
+      "text": "2-й участок",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R057:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            71,
+            469,
+            882,
+            656
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28"
+          ],
+          "text": " | Масса 1 мешка | Кол-во мешков | Масса всех мешков\n1-й участок | | |\n2-й участок | | |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L058:9": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R058:additions": {
+      "regions": [
+        {
+          "bbox": [
+            842,
+            450,
+            866,
+            469
+          ],
+          "text": "–",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R058:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            51,
+            820,
+            862,
+            1100
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30"
+          ],
+          "text": "№ | Я могу\n1. |\n2. |\n3. |\n4. |\n5. |"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L060:6": {
+      "text": "● – обозначает",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R060:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            103,
+            164,
+            777,
+            415
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "text": "Мороженое | Количество ребят\nВанильное | ● ● ●\nШоколадное | ●\nКлубничное | ● ●\nЛимонное | ● ● ● ●\n● – обозначает 4 ребёнка"
+        },
+        {
+          "bbox": [
+            44,
+            970,
+            846,
+            1112
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R062:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            41,
+            904,
+            843,
+            1091
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R064:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            41,
+            881,
+            845,
+            1074
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R066:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            41,
+            908,
+            844,
+            1102
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R067:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            258,
+            471,
+            787,
+            624
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12"
+          ],
+          "text": "v₁ =             t =             v₂ =\nS ="
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R068:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            38,
+            913,
+            842,
+            1109
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L069:7": {
+      "text": "Скорость одного из них –",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L069:8": {
+      "text": "13 км/ч, встретились они",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L069:11": {
+      "text": " расстояние между посёлками 100 км?",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L070:9": {
+      "text": "2. По какому из следующих правил можно по-",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R070:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            38,
+            963,
+            852,
+            1113
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "19",
+            "20",
+            "21",
+            "22"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R072:additions": {
+      "regions": [
+        {
+          "bbox": [
+            452,
+            359,
+            474,
+            388
+          ],
+          "text": "0",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R072:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            37,
+            911,
+            850,
+            1120
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R074:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            31,
+            921,
+            846,
+            1114
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R075:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            208,
+            288,
+            779,
+            442
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "5",
+            "6",
+            "7"
+          ],
+          "text": "v₁ →\n← v₂\nS"
+        },
+        {
+          "bbox": [
+            85,
+            919,
+            898,
+            1105
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L076:4": {
+      "text": "←",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R077:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            82,
+            919,
+            895,
+            1109
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R078:additions": {
+      "regions": [],
+      "reason": "Explicit original-source geometry/text adjudication. Reject duplicate added month/v labels already present in full graphic transcription."
+    },
+    "R078:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            302,
+            369,
+            820,
+            411
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "6",
+            "7",
+            "8"
+          ],
+          "text": "S = □ · t    v = □ : t    t = □ : v"
+        },
+        {
+          "bbox": [
+            105,
+            397,
+            249,
+            584
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "12",
+            "20"
+          ],
+          "text": "S\nv · t"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L079:4": {
+      "text": "t = 4 ч",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L079:6": {
+      "text": "",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L079:7": {
+      "text": "S = ? км",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R079:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            264,
+            526,
+            756,
+            687
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "text": "t = 4 ч\nv₁ = 46 км/ч    v₂ = 58 км/ч\nS = ? км"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L082:12": {
+      "text": "S = ? км",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R082:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            78,
+            346,
+            393,
+            576
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "5"
+          ],
+          "text": "v₁ →    ← v₂\n[ ]"
+        },
+        {
+          "bbox": [
+            466,
+            351,
+            781,
+            583
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "6"
+          ],
+          "text": "← v₁    v₂ →\n[ ]"
+        },
+        {
+          "bbox": [
+            38,
+            634,
+            830,
+            866
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "text": "t = 2 ч\nv₁ = 35 км/ч    v₂ = 10 км/ч\nS = ? км"
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R083:additions": {
+      "regions": [
+        {
+          "bbox": [
+            160,
+            175,
+            186,
+            205
+          ],
+          "text": "1",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        },
+        {
+          "bbox": [
+            294,
+            174,
+            320,
+            204
+          ],
+          "text": "8",
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "R083:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            94,
+            842,
+            906,
+            1095
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "text": "№ | Я могу\n1. | \n2. | \n3. | \n4. | "
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    },
+    "L085:21": {
+      "text": "Формат 70x90 ¹/₁₆. Уч.-изд. л. 2,10.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "L085:20": {
+      "text": "Пішімі 70x90 ¹/₁₆. Есептік баспа табағы 2,10.",
+      "reason": "Primary directly inspected original full page and original line crop; exact printed characters, case, spacing, units and layout retained. No default round selection."
+    },
+    "R085:math_regions": {
+      "regions": [
+        {
+          "bbox": [
+            185,
+            500,
+            498,
+            520
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "20"
+          ],
+          "text": "Пішімі 70х90 ¹/₁₆. Есептік баспа табағы 2,10."
+        },
+        {
+          "bbox": [
+            520,
+            499,
+            765,
+            519
+          ],
+          "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers.",
+          "source_line_ids": [
+            "21"
+          ],
+          "text": "Формат 70х90 ¹/₁₆. Уч.-изд. л. 2,10."
+        }
+      ],
+      "reason": "Original source inspected; complete graphic/table/formula regions retained with explicit source-line references. No automatic model-label acceptance."
+    }
+  },
+  "extra_line_corrections": {
+    "L037:11": {
+      "text": "всего",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:9": {
+      "text": "забора",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:12": {
+      "text": "дачного",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:13": {
+      "text": "участка",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:14": {
+      "text": "выложили",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:15": {
+      "text": "дорожку",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:18": {
+      "text": "одной",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:19": {
+      "text": "каменной",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:16": {
+      "text": "в",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:17": {
+      "text": "ширину",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:24": {
+      "text": "размером",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:20": {
+      "text": "50×50",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:21": {
+      "text": "см.",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:23": {
+      "text": "плитки",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:26": {
+      "text": "Сколько",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:27": {
+      "text": "каменных",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:28": {
+      "text": "плиток",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:30": {
+      "text": "потребовалось",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:31": {
+      "text": "для",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:32": {
+      "text": "укладки",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:33": {
+      "text": "дорожки? (Обрати",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:34": {
+      "text": "особое вни-",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:36": {
+      "text": "мание на плитки,",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:37": {
+      "text": "уложенные",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    },
+    "L037:38": {
+      "text": "в углах участка.)",
+      "reason": "Primary source comparison: restore the justified paragraph fragment to its original raw ID and bbox; never place an entire paragraph in the tiny id8 box."
+    }
+  },
+  "unresolved_by_page": {
+    "34": [
+      {
+        "bbox": [
+          90,
+          350,
+          830,
+          585
+        ],
+        "reason": "Main banknote denominations directly inspected enlarged; tiny serial/decorative print remains unconfirmed and is preserved as source imagery."
+      }
+    ],
+    "37": [
+      {
+        "bbox": [
+          78,
+          776,
+          537,
+          1085
+        ],
+        "reason": "Justified paragraph retained as original source fragments and coordinates. Reading order must follow source physical rows and x positions; no long-text assignment to a tiny bbox."
+      }
+    ]
+  },
+  "notes": [
+    "All85 original pages and all24 disagreement sheets directly inspected. Banknotes, handwritten stacked examples and other difficult regions enlarged.",
+    "Original printed3–83 continuous; no supplement or reordering invented.",
+    "Two independent AI review rounds and primary AI adjudication, not a recorded human/teacher confirmation."
+  ],
+  "instructions": "Compare full original scans, then crops. Each line: {text,reason}; each region group: {regions:[{bbox,text,reason,source_line_ids?}],reason}. math_regions text is literal transcription, not inferred answers. Use empty regions to reject all proposals. Never fabricate approval."
+}

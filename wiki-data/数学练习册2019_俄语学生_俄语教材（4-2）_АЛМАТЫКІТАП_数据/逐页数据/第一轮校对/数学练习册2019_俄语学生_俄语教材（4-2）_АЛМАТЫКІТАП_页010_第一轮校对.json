@@ -1,0 +1,46 @@
+{
+  "page": 10,
+  "corrections": {
+    "1": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        810,
+        1131,
+        841,
+        1171
+      ],
+      "text": "9",
+      "reason": "Бет нөмірі түсіп қалған."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        33,
+        906,
+        845,
+        1131
+      ],
+      "source_line_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |",
+      "reason": "Кесте мен бос жауап ұяшықтарын сақтау."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      10
+    ]
+  }
+}

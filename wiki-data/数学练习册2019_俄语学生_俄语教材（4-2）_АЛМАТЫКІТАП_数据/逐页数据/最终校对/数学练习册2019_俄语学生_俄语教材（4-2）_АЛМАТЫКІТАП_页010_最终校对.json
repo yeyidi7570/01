@@ -1,0 +1,359 @@
+{
+  "page": 10,
+  "pdf_page_number": 10,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        696,
+        23
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          696,
+          0
+        ],
+        [
+          696,
+          23
+        ],
+        [
+          238,
+          23
+        ]
+      ],
+      "score": 0.9745843410491943,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "",
+      "bbox": [
+        51,
+        928,
+        93,
+        962
+      ],
+      "poly": [
+        [
+          51,
+          928
+        ],
+        [
+          93,
+          928
+        ],
+        [
+          93,
+          962
+        ],
+        [
+          51,
+          962
+        ]
+      ],
+      "score": 0.7955244183540344,
+      "raw_text": "N",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "№"
+    },
+    {
+      "id": "2",
+      "text": "",
+      "bbox": [
+        430,
+        932,
+        525,
+        966
+      ],
+      "poly": [
+        [
+          432,
+          932
+        ],
+        [
+          525,
+          937
+        ],
+        [
+          523,
+          966
+        ],
+        [
+          430,
+          961
+        ]
+      ],
+      "score": 0.9926429390907288,
+      "raw_text": "Я могу",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "Я могу"
+    },
+    {
+      "id": "3",
+      "text": "",
+      "bbox": [
+        52,
+        989,
+        88,
+        1025
+      ],
+      "poly": [
+        [
+          52,
+          989
+        ],
+        [
+          88,
+          989
+        ],
+        [
+          88,
+          1025
+        ],
+        [
+          52,
+          1025
+        ]
+      ],
+      "score": 0.9989650249481201,
+      "raw_text": "1.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "1."
+    },
+    {
+      "id": "4",
+      "text": "",
+      "bbox": [
+        50,
+        1036,
+        87,
+        1073
+      ],
+      "poly": [
+        [
+          50,
+          1036
+        ],
+        [
+          87,
+          1036
+        ],
+        [
+          87,
+          1073
+        ],
+        [
+          50,
+          1073
+        ]
+      ],
+      "score": 0.9981255531311035,
+      "raw_text": "2.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "2."
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        51,
+        1086,
+        85,
+        1119
+      ],
+      "poly": [
+        [
+          51,
+          1086
+        ],
+        [
+          85,
+          1086
+        ],
+        [
+          85,
+          1119
+        ],
+        [
+          51,
+          1119
+        ]
+      ],
+      "score": 0.9931241273880005,
+      "raw_text": "3.",
+      "review_decision": "explicit_source_reviewed_math_replacement",
+      "suppressed_region_text": "3."
+    },
+    {
+      "id": "6",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        226,
+        1190,
+        713,
+        1212
+      ],
+      "poly": [
+        [
+          226,
+          1190
+        ],
+        [
+          713,
+          1192
+        ],
+        [
+          713,
+          1212
+        ],
+        [
+          226,
+          1210
+        ]
+      ],
+      "score": 0.9958460330963135,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1210,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          91,
+          1211
+        ],
+        [
+          841,
+          1210
+        ],
+        [
+          841,
+          1228
+        ],
+        [
+          91,
+          1229
+        ]
+      ],
+      "score": 0.990109384059906,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "math_1",
+      "text": "№ | Я могу\n1. |\n2. |\n3. |",
+      "bbox": [
+        33,
+        906,
+        845,
+        1131
+      ],
+      "source_line_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          33,
+          906
+        ],
+        [
+          845,
+          906
+        ],
+        [
+          845,
+          1131
+        ],
+        [
+          33,
+          1131
+        ]
+      ]
+    },
+    {
+      "id": "add_1",
+      "text": "9",
+      "bbox": [
+        812,
+        1144,
+        834,
+        1171
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          812,
+          1144
+        ],
+        [
+          834,
+          1144
+        ],
+        [
+          834,
+          1171
+        ],
+        [
+          812,
+          1171
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [
+    {
+      "bbox": [
+        33,
+        906,
+        845,
+        1131
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |",
+      "reason": "Primary compared source region: preserve literal text, source graphic geometry, original blank cells and deliberate errors. No inferred answers."
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary original-source visual adjudication",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "4926eee9bc439e28a3da59d2a7d31f5cca30b0b19d64170a8b22f478987cf650"
+  }
+}

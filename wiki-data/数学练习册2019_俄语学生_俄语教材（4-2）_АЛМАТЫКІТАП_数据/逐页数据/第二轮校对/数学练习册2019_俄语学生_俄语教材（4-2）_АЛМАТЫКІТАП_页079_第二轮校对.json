@@ -1,0 +1,44 @@
+{
+  "page": 79,
+  "corrections": {
+    "4": "t = 4 ч",
+    "6": "",
+    "7": "S = ? км"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        319,
+        559,
+        473,
+        592
+      ],
+      "transcription": "v₁ = 46 км/ч",
+      "reason": "Индексті жылдамдық белгісі",
+      "source_line_ids": [
+        "5"
+      ]
+    },
+    {
+      "bbox": [
+        527,
+        558,
+        677,
+        592
+      ],
+      "transcription": "v₂ = 58 км/ч",
+      "reason": "Түсіп қалған жылдамдық белгісі",
+      "source_line_ids": []
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      79
+    ]
+  }
+}

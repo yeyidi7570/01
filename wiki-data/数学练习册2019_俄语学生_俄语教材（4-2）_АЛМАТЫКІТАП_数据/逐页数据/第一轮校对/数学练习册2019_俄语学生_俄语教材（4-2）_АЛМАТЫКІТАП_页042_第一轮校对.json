@@ -1,0 +1,35 @@
+{
+  "page": 42,
+  "corrections": {
+    "9": "№"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        288,
+        189,
+        623,
+        486
+      ],
+      "transcription": "14 м\n12 м\n8 м\n4 м\n1 м",
+      "reason": "Сызбаның бұрылған өлшем жазуларын сақтау.",
+      "source_line_ids": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      42
+    ]
+  }
+}

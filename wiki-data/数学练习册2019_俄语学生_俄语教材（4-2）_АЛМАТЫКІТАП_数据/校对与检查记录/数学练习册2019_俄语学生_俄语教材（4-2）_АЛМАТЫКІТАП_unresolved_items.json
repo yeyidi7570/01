@@ -1,0 +1,51 @@
+{
+  "pages": [
+    {
+      "pdf_page_number": 34,
+      "items": [
+        {
+          "bbox": [
+            97,
+            361,
+            823,
+            572
+          ],
+          "reason": "Банкноталардағы ұсақ мәтін анық оқылмайды; толық сурет аймағы сақталады."
+        },
+        {
+          "bbox": [
+            98,
+            361,
+            820,
+            574
+          ],
+          "reason": "Банкноттардың ұсақ жазуы мен сериялық таңбалары толық сенімді оқылмайды; көрінетін негізгі номиналдар ғана берілді."
+        },
+        {
+          "bbox": [
+            90,
+            350,
+            830,
+            585
+          ],
+          "reason": "Main banknote denominations directly inspected enlarged; tiny serial/decorative print remains unconfirmed and is preserved as source imagery."
+        }
+      ]
+    },
+    {
+      "pdf_page_number": 37,
+      "items": [
+        {
+          "bbox": [
+            78,
+            776,
+            537,
+            1085
+          ],
+          "reason": "Justified paragraph retained as original source fragments and coordinates. Reading order must follow source physical rows and x positions; no long-text assignment to a tiny bbox."
+        }
+      ]
+    }
+  ],
+  "human_confirmation_status": "not_recorded"
+}

@@ -1,0 +1,61 @@
+{
+  "page": 82,
+  "corrections": {
+    "7": "2. Составь и реши задачу."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        78,
+        346,
+        393,
+        576
+      ],
+      "transcription": "v₁ →    ← v₂\n[ ]",
+      "reason": "Сызба мен бос жақтау сақталды",
+      "source_line_ids": [
+        "5"
+      ]
+    },
+    {
+      "bbox": [
+        466,
+        351,
+        781,
+        583
+      ],
+      "transcription": "← v₁    v₂ →\n[ ]",
+      "reason": "Жылдамдық индекстері мен бос жақтау сақталды",
+      "source_line_ids": [
+        "6"
+      ]
+    },
+    {
+      "bbox": [
+        38,
+        634,
+        830,
+        866
+      ],
+      "transcription": "t = 2 ч\nv₁ = 35 км/ч    v₂ = 10 км/ч\nS = ? км",
+      "reason": "Қозғалыс иллюстрациясындағы шамалар",
+      "source_line_ids": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      82
+    ]
+  }
+}

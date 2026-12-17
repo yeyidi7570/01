@@ -1,0 +1,181 @@
+{
+  "processed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "source_total_pages": 85,
+  "full_book": true,
+  "structural_checks_passed": true,
+  "textual_accuracy_not_proven": true,
+  "human_confirmation_status": "not_recorded",
+  "warnings": [
+    {
+      "page": 16,
+      "line_id": "math_1",
+      "issue": "number/newline/letter; inspect expression vs prose, never auto-join"
+    }
+  ],
+  "unresolved_review_items": [
+    {
+      "page": 34,
+      "stage": "final",
+      "issue": {
+        "bbox": [
+          97,
+          361,
+          823,
+          572
+        ],
+        "reason": "Банкноталардағы ұсақ мәтін анық оқылмайды; толық сурет аймағы сақталады."
+      }
+    },
+    {
+      "page": 34,
+      "stage": "final",
+      "issue": {
+        "bbox": [
+          98,
+          361,
+          820,
+          574
+        ],
+        "reason": "Банкноттардың ұсақ жазуы мен сериялық таңбалары толық сенімді оқылмайды; көрінетін негізгі номиналдар ғана берілді."
+      }
+    },
+    {
+      "page": 34,
+      "stage": "final",
+      "issue": {
+        "bbox": [
+          90,
+          350,
+          830,
+          585
+        ],
+        "reason": "Main banknote denominations directly inspected enlarged; tiny serial/decorative print remains unconfirmed and is preserved as source imagery."
+      }
+    },
+    {
+      "page": 34,
+      "round": 1,
+      "issue": {
+        "bbox": [
+          97,
+          361,
+          823,
+          572
+        ],
+        "reason": "Банкноталардағы ұсақ мәтін анық оқылмайды; толық сурет аймағы сақталады."
+      }
+    },
+    {
+      "page": 34,
+      "round": 2,
+      "issue": {
+        "bbox": [
+          98,
+          361,
+          820,
+          574
+        ],
+        "reason": "Банкноттардың ұсақ жазуы мен сериялық таңбалары толық сенімді оқылмайды; көрінетін негізгі номиналдар ғана берілді."
+      }
+    },
+    {
+      "page": 37,
+      "stage": "final",
+      "issue": {
+        "bbox": [
+          78,
+          776,
+          537,
+          1085
+        ],
+        "reason": "Justified paragraph retained as original source fragments and coordinates. Reading order must follow source physical rows and x positions; no long-text assignment to a tiny bbox."
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "page": 36,
+  "corrections": {
+    "5": "№",
+    "4": "= 950 тенге"
+  },
+  "additions": [
+    {
+      "bbox": [
+        184,
+        284,
+        221,
+        323
+      ],
+      "text": "+",
+      "reason": "Суретті теңдіктегі түсіп қалған таңба."
+    },
+    {
+      "bbox": [
+        666,
+        275,
+        705,
+        299
+      ],
+      "text": "=",
+      "reason": "Суретті теңдіктегі түсіп қалған таңба."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      36
+    ]
+  }
+}

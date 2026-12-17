@@ -1,0 +1,49 @@
+{
+  "page": 72,
+  "corrections": {
+    "5": "точки",
+    "7": "по",
+    "12": "угольнике, нарисуй.",
+    "13": "а)"
+  },
+  "additions": [
+    {
+      "bbox": [
+        452,
+        359,
+        474,
+        388
+      ],
+      "text": "0",
+      "reason": "OCR өткізіп алған сызба белгісі"
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        37,
+        911,
+        850,
+        1120
+      ],
+      "transcription": "№ | Я могу\n1. | \n2. | \n3. | ",
+      "reason": "Өзіндік бағалау кестесінің бос ұяшықтары сақталды",
+      "source_line_ids": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      72
+    ]
+  }
+}

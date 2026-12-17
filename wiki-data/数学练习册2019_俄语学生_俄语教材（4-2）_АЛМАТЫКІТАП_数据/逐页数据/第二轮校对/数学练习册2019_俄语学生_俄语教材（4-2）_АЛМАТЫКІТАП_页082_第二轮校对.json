@@ -1,0 +1,107 @@
+{
+  "page": 82,
+  "corrections": {
+    "7": "2. Составь и реши задачу.",
+    "12": "S = ? км"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        100,
+        344,
+        127,
+        375
+      ],
+      "transcription": "v₁",
+      "reason": "Индексті белгі",
+      "source_line_ids": [
+        "5"
+      ]
+    },
+    {
+      "bbox": [
+        345,
+        345,
+        375,
+        377
+      ],
+      "transcription": "v₂",
+      "reason": "Түсіп қалған белгі",
+      "source_line_ids": []
+    },
+    {
+      "bbox": [
+        540,
+        349,
+        570,
+        381
+      ],
+      "transcription": "v₁",
+      "reason": "Түсіп қалған белгі",
+      "source_line_ids": []
+    },
+    {
+      "bbox": [
+        659,
+        349,
+        692,
+        382
+      ],
+      "transcription": "v₂",
+      "reason": "Индексті белгі",
+      "source_line_ids": [
+        "6"
+      ]
+    },
+    {
+      "bbox": [
+        412,
+        665,
+        492,
+        695
+      ],
+      "transcription": "t = 2 ч",
+      "reason": "Уақыт белгісі",
+      "source_line_ids": [
+        "8",
+        "9"
+      ]
+    },
+    {
+      "bbox": [
+        253,
+        725,
+        405,
+        760
+      ],
+      "transcription": "v₁ = 35 км/ч",
+      "reason": "Жылдамдық белгісі",
+      "source_line_ids": [
+        "10"
+      ]
+    },
+    {
+      "bbox": [
+        481,
+        726,
+        635,
+        760
+      ],
+      "transcription": "v₂ = 10 км/ч",
+      "reason": "Жылдамдық белгісі",
+      "source_line_ids": [
+        "11"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      82
+    ]
+  }
+}

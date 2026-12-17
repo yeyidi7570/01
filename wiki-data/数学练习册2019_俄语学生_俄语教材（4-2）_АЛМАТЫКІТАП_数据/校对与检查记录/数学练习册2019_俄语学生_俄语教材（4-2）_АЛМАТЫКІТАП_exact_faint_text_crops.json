@@ -1,0 +1,49 @@
+{
+  "regions": {
+    "37": [
+      [
+        78,
+        776,
+        537,
+        1085
+      ]
+    ],
+    "47": [
+      [
+        109,
+        266,
+        890,
+        916
+      ]
+    ],
+    "52": [
+      [
+        88,
+        273,
+        880,
+        584
+      ]
+    ],
+    "70": [
+      [
+        118,
+        173,
+        752,
+        245
+      ],
+      [
+        95,
+        398,
+        870,
+        640
+      ]
+    ]
+  },
+  "reason": "Preserve original justified fragment-row appearance after restoring each original raw ID; do not squeeze a paragraph into one word bbox.",
+  "reasons_by_page": {
+    "37": "Preserve source fragment row layout.",
+    "47": "Preserve original italic fill-in form text and blanks; font sampling created inconsistent tiny fragments.",
+    "52": "Preserve inline formulas, subscripts and shared fill-in blanks without baseline distortion.",
+    "70": "Preserve number sequence and original option text sizes; unselected circles rebuilt separately as vectors."
+  }
+}
