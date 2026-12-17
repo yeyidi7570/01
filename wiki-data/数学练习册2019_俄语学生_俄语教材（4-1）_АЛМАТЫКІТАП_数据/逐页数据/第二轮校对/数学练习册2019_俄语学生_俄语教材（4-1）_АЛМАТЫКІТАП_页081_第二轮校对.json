@@ -1,0 +1,37 @@
+{
+  "page": 81,
+  "corrections": {
+    "4": "8 м",
+    "5": "2 м",
+    "6": "3 м",
+    "7": "10 м",
+    "8": "4. Я могу составить задачу на нахождение объёма."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        280,
+        955,
+        694,
+        1078
+      ],
+      "transcription": "a | b | c | V\n | | | ?",
+      "reason": "Кестенің жолдары мен бос ұяшықтары түпнұсқа бойынша сақталды.",
+      "source_line_ids": [
+        "10",
+        "11",
+        "12"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      81
+    ]
+  }
+}

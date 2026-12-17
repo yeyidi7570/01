@@ -1,0 +1,49 @@
+{
+  "page": 71,
+  "corrections": {
+    "4": "скорость, время, расстояние."
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        90,
+        418,
+        289,
+        693
+      ],
+      "transcription": "    S\n  :   :\n  v · t",
+      "reason": "Кесте не формула құрылымы түпнұсқа бойынша сақталды.",
+      "source_line_ids": [
+        "8",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "bbox": [
+        337,
+        483,
+        388,
+        635
+      ],
+      "transcription": "S =\nv =\nt =",
+      "reason": "Кесте не формула құрылымы түпнұсқа бойынша сақталды.",
+      "source_line_ids": [
+        "6",
+        "7",
+        "9",
+        "10"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      71
+    ]
+  }
+}

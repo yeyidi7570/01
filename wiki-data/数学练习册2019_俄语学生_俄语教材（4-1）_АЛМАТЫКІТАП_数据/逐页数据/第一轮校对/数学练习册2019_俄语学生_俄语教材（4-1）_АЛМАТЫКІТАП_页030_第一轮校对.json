@@ -1,0 +1,38 @@
+{
+  "page": 30,
+  "corrections": {
+    "30": "5)"
+  },
+  "additions": [
+    {
+      "bbox": [
+        82,
+        349,
+        113,
+        378
+      ],
+      "text": "4)",
+      "reason": "OCR өткізіп алған нөмір."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [
+    {
+      "bbox": [
+        54,
+        120,
+        790,
+        844
+      ],
+      "reason": "Ақша суреттеріндегі ұсақ латын жазуы мен қолтаңбалардың бір бөлігі анық оқылмайды; OCR үзінділері сенімсіз."
+    }
+  ],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      30
+    ]
+  }
+}

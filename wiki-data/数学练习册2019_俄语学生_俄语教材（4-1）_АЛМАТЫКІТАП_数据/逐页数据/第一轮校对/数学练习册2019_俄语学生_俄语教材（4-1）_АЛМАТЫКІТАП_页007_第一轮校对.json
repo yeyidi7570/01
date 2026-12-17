@@ -1,0 +1,32 @@
+{
+  "page": 7,
+  "corrections": {
+    "7": "264 см",
+    "8": "270 см",
+    "9": "276 см",
+    "10": "279 см",
+    "13": "639 и 3."
+  },
+  "additions": [
+    {
+      "bbox": [
+        100,
+        1110,
+        120,
+        1137
+      ],
+      "text": "6",
+      "reason": "Бет саны OCR-де жоқ."
+    }
+  ],
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      7
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "structural_checks_passed": true,
+  "visual_dispositions": [
+    {
+      "page": 18,
+      "line_id": "math_1",
+      "issue": "possible typesetting hyphenation; inspect before readability suggestion",
+      "source_visual_disposition": "Inspected source and adjudicated region. Retain literal table/currency/mathematical line arrangement and typesetting word break; automatic warning does not justify joining cells or mathematical rows. Local source graphic retained.",
+      "human_confirmation_status": "not_recorded"
+    },
+    {
+      "page": 21,
+      "line_id": "math_1",
+      "issue": "number/newline/letter; inspect expression vs prose, never auto-join",
+      "source_visual_disposition": "Inspected source and adjudicated region. Retain literal table/currency/mathematical line arrangement and typesetting word break; automatic warning does not justify joining cells or mathematical rows. Local source graphic retained.",
+      "human_confirmation_status": "not_recorded"
+    },
+    {
+      "page": 29,
+      "line_id": "math_1",
+      "issue": "number/newline/letter; inspect expression vs prose, never auto-join",
+      "source_visual_disposition": "Inspected source and adjudicated region. Retain literal table/currency/mathematical line arrangement and typesetting word break; automatic warning does not justify joining cells or mathematical rows. Local source graphic retained.",
+      "human_confirmation_status": "not_recorded"
+    },
+    {
+      "page": 29,
+      "line_id": "math_2",
+      "issue": "number/newline/letter; inspect expression vs prose, never auto-join",
+      "source_visual_disposition": "Inspected source and adjudicated region. Retain literal table/currency/mathematical line arrangement and typesetting word break; automatic warning does not justify joining cells or mathematical rows. Local source graphic retained.",
+      "human_confirmation_status": "not_recorded"
+    },
+    {
+      "page": 57,
+      "line_id": "math_1",
+      "issue": "number/newline/letter; inspect expression vs prose, never auto-join",
+      "source_visual_disposition": "Inspected source and adjudicated region. Retain literal table/currency/mathematical line arrangement and typesetting word break; automatic warning does not justify joining cells or mathematical rows. Local source graphic retained.",
+      "human_confirmation_status": "not_recorded"
+    }
+  ],
+  "remaining_textual_uncertainties": "See final per-page uncertainties and unresolved_items.json; program success does not establish perfect accuracy."
+}

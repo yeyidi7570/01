@@ -1,0 +1,50 @@
+{
+  "page": 41,
+  "corrections": {
+    "8": "№"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        113,
+        593,
+        614,
+        668
+      ],
+      "transcription": "Взрослый | 8 440 тенге\nДетский |",
+      "reason": "Кесте не екіөлшемді математикалық жазылым түпнұсқадан тікелей көшірілді.",
+      "source_line_ids": [
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "bbox": [
+        78,
+        912,
+        878,
+        1099
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |",
+      "reason": "Кесте не екіөлшемді математикалық жазылым түпнұсқадан тікелей көшірілді.",
+      "source_line_ids": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 2,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      41
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "page": 83,
+  "pdf_page_number": 83,
+  "width": 936,
+  "height": 1230,
+  "lines": [
+    {
+      "id": "0",
+      "text": "Все учебники Казахстана на OKULYK.KZ",
+      "bbox": [
+        238,
+        0,
+        697,
+        23
+      ],
+      "poly": [
+        [
+          238,
+          0
+        ],
+        [
+          697,
+          0
+        ],
+        [
+          697,
+          23
+        ],
+        [
+          238,
+          23
+        ]
+      ],
+      "score": 0.9745873212814331,
+      "raw_text": "Все учебники Казахстана на OKULYK.KZ",
+      "review_decision": "Primary inspected original full page and this original line crop. Preserve printed spelling, source-aligned fragments, mathematical operators and explicitly Latin set names. Real pale watermark text must not be deleted; no generic round preference."
+    },
+    {
+      "id": "1",
+      "text": "82",
+      "bbox": [
+        91,
+        1113,
+        131,
+        1143
+      ],
+      "poly": [
+        [
+          91,
+          1113
+        ],
+        [
+          131,
+          1113
+        ],
+        [
+          131,
+          1143
+        ],
+        [
+          91,
+          1143
+        ]
+      ],
+      "score": 0.999795138835907,
+      "raw_text": "82",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "*Книга предоставлена исключительно в образовательных целях",
+      "bbox": [
+        225,
+        1190,
+        713,
+        1212
+      ],
+      "poly": [
+        [
+          225,
+          1190
+        ],
+        [
+          713,
+          1192
+        ],
+        [
+          713,
+          1212
+        ],
+        [
+          225,
+          1210
+        ]
+      ],
+      "score": 0.9937546253204346,
+      "raw_text": "*Книга предоставлена исключительно в образовательных целях",
+      "review_decision": "Primary inspected original full page and this original line crop. Preserve printed spelling, source-aligned fragments, mathematical operators and explicitly Latin set names. Real pale watermark text must not be deleted; no generic round preference."
+    },
+    {
+      "id": "3",
+      "text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "bbox": [
+        91,
+        1210,
+        841,
+        1229
+      ],
+      "poly": [
+        [
+          91,
+          1212
+        ],
+        [
+          841,
+          1210
+        ],
+        [
+          841,
+          1227
+        ],
+        [
+          91,
+          1229
+        ]
+      ],
+      "score": 0.9948874711990356,
+      "raw_text": "согласно Приказа Министра образования и науки Республики Казахстан от 17 мая 2019 года № 217",
+      "review_decision": "Primary inspected original full page and this original line crop. Preserve printed spelling, source-aligned fragments, mathematical operators and explicitly Latin set names. Real pale watermark text must not be deleted; no generic round preference."
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "ru-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary direct source-image adjudication",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "39a8f2f05ce28990abe908247e89424387f63a1d7ccd66185b521444c3ecf160"
+  }
+}

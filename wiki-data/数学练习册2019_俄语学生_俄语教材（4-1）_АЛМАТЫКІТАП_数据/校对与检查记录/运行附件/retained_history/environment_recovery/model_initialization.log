@@ -1,0 +1,97 @@
+Creating model: ('PP-OCRv5_mobile_det', None, None)
+Connectivity check to the model hoster has been skipped because `PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK` is enabled.
+Using official model (PP-OCRv5_mobile_det), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/PP-OCRv5_mobile_det`.
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]{"timestamp":"2026-12-17T02:50:13.193217Z","level":"ERROR","fields":{"message":"Error logging to file \"/home/agent/.cache/huggingface/xet/logs/xet_20261217T025013192+0000_3287.log\" (Read-only file system (os error 30)); falling back to console logging."},"filename":"/home/runner/work/xet-core/xet-core/xet_runtime/src/logging/init.rs","line_number":64}
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Encountering exception when download model `PP-OCRv5_mobile_det` from huggingface: 
+I/O error: I/O error: Read-only file system (os error 30), will try to download from other model sources: `aistudio`.
+Using official model (PP-OCRv5_mobile_det), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/PP-OCRv5_mobile_det`.
+Model packages ['PP-OCRv5_mobile_det'] were not found on aistudio, will try model source `modelscope`.
+Using official model (PP-OCRv5_mobile_det), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/PP-OCRv5_mobile_det`.
+2026-12-17 02:50:20,117 | INFO    | modelscope_hub.download | Downloading 6 files from PaddlePaddle/PP-OCRv5_mobile_det@master
+<Response [404]>
+Downloading:   0%|          | 0/6 [00:00<?, ?file/s]2026-12-17 02:50:20,142 | ERROR   | modelscope_hub.download | Failed to download .gitattributes: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:20,143 | ERROR   | modelscope_hub.download | Failed to download inference.pdiparams: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:20,143 | ERROR   | modelscope_hub.download | Failed to download inference.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:20,143 | ERROR   | modelscope_hub.download | Failed to download config.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:20,143 | ERROR   | modelscope_hub.download | Failed to download inference.yml: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:20,143 | ERROR   | modelscope_hub.download | Failed to download README.md: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+Downloading: 100%|██████████| 6/6 [00:00<00:00, 20989.01file/s]
+Encountering exception when download model `PP-OCRv5_mobile_det` from modelscope: 
+[E1003] 6 of 6 file(s) failed to download from PaddlePaddle/PP-OCRv5_mobile_det@master
+  - .gitattributes: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - inference.pdiparams: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - inference.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - config.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - inference.yml: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - README.md: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope', will try to download from other model sources: `bos`.
+Using official model (PP-OCRv5_mobile_det), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/PP-OCRv5_mobile_det`.
+Connecting to https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_det_infer.tar ...
+Downloading PP-OCRv5_mobile_det_infer.tar ...
+[                                                  ] 0.08%[                                                  ] 0.75%[                                                  ] 1.41%[                                                  ] 1.74%[=                                                 ] 2.41%[=                                                 ] 3.07%[=                                                 ] 3.40%[=                                                 ] 3.73%[==                                                ] 4.07%[==                                                ] 4.40%[==                                                ] 4.73%[==                                                ] 5.06%[==                                                ] 5.39%[==                                                ] 5.73%[===                                               ] 6.06%[===                                               ] 6.39%[===                                               ] 6.72%[===                                               ] 7.05%[===                                               ] 7.39%[===                                               ] 7.72%[====                                              ] 8.05%[====                                              ] 8.38%[====                                              ] 8.71%[====                                              ] 9.05%[====                                              ] 9.38%[====                                              ] 9.71%[=====                                             ] 10.04%[=====                                             ] 10.37%[=====                                             ] 10.71%[=====                                             ] 11.04%[=====                                             ] 11.37%[=====                                             ] 11.70%[======                                            ] 12.03%[======                                            ] 12.37%[======                                            ] 12.70%[======                                            ] 13.03%[======                                            ] 13.36%[======                                            ] 13.69%[=======                                           ] 14.02%[=======                                           ] 14.36%[=======                                           ] 14.69%[=======                                           ] 15.02%[=======                                           ] 15.35%[=======                                           ] 15.68%[========                                          ] 16.02%[========                                          ] 16.35%[========                                          ] 16.68%[========                                          ] 17.01%[========                                          ] 17.34%[========                                          ] 17.68%[=========                                         ] 18.34%[=========                                         ] 19.00%[=========                                         ] 19.67%[==========                                        ] 20.33%[==========                                        ] 21.00%[==========                                        ] 21.66%[===========                                       ] 22.32%[===========                                       ] 22.99%[===========                                       ] 23.65%[============                                      ] 24.32%[============                                      ] 25.31%[=============                                     ] 26.31%[=============                                     ] 27.30%[==============                                    ] 28.30%[==============                                    ] 29.29%[===============                                   ] 30.12%[===============                                   ] 31.95%[================                                  ] 33.28%[=================                                 ] 34.61%[==================                                ] 36.27%[==================                                ] 37.93%[===================                               ] 39.59%[====================                              ] 41.24%[=====================                             ] 43.24%[======================                            ] 45.23%[=======================                           ] 47.22%[========================                          ] 49.54%[=========================                         ] 51.87%[===========================                       ] 54.19%[============================                      ] 56.85%[=============================                     ] 59.83%[===============================                   ] 62.82%[=================================                 ] 66.14%[==================================                ] 69.46%[====================================              ] 73.11%[======================================            ] 77.10%[========================================          ] 81.08%[==========================================        ] 85.39%[=============================================     ] 90.04%[===============================================   ] 95.02%[==================================================] 100.00%
+Extracting PP-OCRv5_mobile_det_infer.tar
+[                                                  ] 0.00%[==================================================] 100.00%
+/workspace/workbook2019_paddle_env/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('cyrillic_PP-OCRv5_mobile_rec', None, None)
+Using official model (cyrillic_PP-OCRv5_mobile_rec), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/cyrillic_PP-OCRv5_mobile_rec`.
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:01,  3.22it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:02,  2.36it/s]
+Encountering exception when download model `cyrillic_PP-OCRv5_mobile_rec` from huggingface: 
+I/O error: I/O error: Read-only file system (os error 30), will try to download from other model sources: `aistudio`.
+Using official model (cyrillic_PP-OCRv5_mobile_rec), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/cyrillic_PP-OCRv5_mobile_rec`.
+Model packages ['cyrillic_PP-OCRv5_mobile_rec'] were not found on aistudio, will try model source `modelscope`.
+Using official model (cyrillic_PP-OCRv5_mobile_rec), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/cyrillic_PP-OCRv5_mobile_rec`.
+2026-12-17 02:50:50,957 | INFO    | modelscope_hub.download | Downloading 6 files from PaddlePaddle/cyrillic_PP-OCRv5_mobile_rec@master
+<Response [404]>
+Downloading:   0%|          | 0/6 [00:00<?, ?file/s]2026-12-17 02:50:50,960 | ERROR   | modelscope_hub.download | Failed to download inference.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:50,960 | ERROR   | modelscope_hub.download | Failed to download README.md: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:50,960 | ERROR   | modelscope_hub.download | Failed to download .gitattributes: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:50,960 | ERROR   | modelscope_hub.download | Failed to download config.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:50,960 | ERROR   | modelscope_hub.download | Failed to download inference.pdiparams: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:50:50,960 | ERROR   | modelscope_hub.download | Failed to download inference.yml: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+Downloading: 100%|██████████| 6/6 [00:00<00:00, 9085.14file/s]
+Encountering exception when download model `cyrillic_PP-OCRv5_mobile_rec` from modelscope: 
+[E1003] 6 of 6 file(s) failed to download from PaddlePaddle/cyrillic_PP-OCRv5_mobile_rec@master
+  - inference.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - README.md: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - .gitattributes: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - config.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - inference.pdiparams: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - inference.yml: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope', will try to download from other model sources: `bos`.
+Using official model (cyrillic_PP-OCRv5_mobile_rec), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/cyrillic_PP-OCRv5_mobile_rec`.
+Connecting to https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/cyrillic_PP-OCRv5_mobile_rec_infer.tar ...
+Downloading cyrillic_PP-OCRv5_mobile_rec_infer.tar ...
+[                                                  ] 0.05%[                                                  ] 1.05%[=                                                 ] 3.85%[=====                                             ] 10.04%[======                                            ] 13.63%[========                                          ] 17.43%[==========                                        ] 21.62%[=============                                     ] 26.02%[===============                                   ] 30.61%[=================                                 ] 35.61%[====================                              ] 40.80%[=======================                           ] 46.39%[==========================                        ] 52.18%[=============================                     ] 58.38%[================================                  ] 64.97%[===================================               ] 71.96%[=======================================           ] 79.35%[===========================================       ] 87.34%[===============================================   ] 95.73%[==================================================] 100.00%
+Extracting cyrillic_PP-OCRv5_mobile_rec_infer.tar
+[                                                  ] 0.00%[==================================================] 100.00%
+Using official model (PP-DocLayout-S), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/PP-DocLayout-S`.
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  5.33it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:01,  3.38it/s]
+Encountering exception when download model `PP-DocLayout-S` from huggingface: 
+I/O error: I/O error: Read-only file system (os error 30), will try to download from other model sources: `aistudio`.
+Using official model (PP-DocLayout-S), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/PP-DocLayout-S`.
+Model packages ['PP-DocLayout-S'] were not found on aistudio, will try model source `modelscope`.
+Using official model (PP-DocLayout-S), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/PP-DocLayout-S`.
+2026-12-17 02:51:02,960 | INFO    | modelscope_hub.download | Downloading 6 files from PaddlePaddle/PP-DocLayout-S@master
+<Response [404]>
+Downloading:   0%|          | 0/6 [00:00<?, ?file/s]2026-12-17 02:51:03,138 | ERROR   | modelscope_hub.download | Failed to download README.md: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:51:03,138 | ERROR   | modelscope_hub.download | Failed to download .gitattributes: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:51:03,138 | ERROR   | modelscope_hub.download | Failed to download inference.pdiparams: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:51:03,138 | ERROR   | modelscope_hub.download | Failed to download inference.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:51:03,138 | ERROR   | modelscope_hub.download | Failed to download config.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+2026-12-17 02:51:03,138 | ERROR   | modelscope_hub.download | Failed to download inference.yml: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+Downloading: 100%|██████████| 6/6 [00:00<00:00, 19909.67file/s]
+Encountering exception when download model `PP-DocLayout-S` from modelscope: 
+[E1003] 6 of 6 file(s) failed to download from PaddlePaddle/PP-DocLayout-S@master
+  - README.md: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - .gitattributes: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - inference.pdiparams: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - inference.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - config.json: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope'
+  - inference.yml: [Errno 30] Read-only file system: '/home/agent/.cache/modelscope', will try to download from other model sources: `bos`.
+Using official model (PP-DocLayout-S), the model files will be automatically downloaded and saved in `/workspace/workbook2019_model_cache/official_models/PP-DocLayout-S`.
+Connecting to https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-DocLayout-S_infer.tar ...
+Downloading PP-DocLayout-S_infer.tar ...
+[                                                  ] 0.08%[======                                            ] 13.68%[=============                                     ] 26.72%[=====================                             ] 42.31%[=============================                     ] 58.53%[=====================================             ] 75.07%[==============================================    ] 92.88%[==================================================] 100.00%
+Extracting PP-DocLayout-S_infer.tar
+[                                                  ] 0.00%[==================================================] 100.00%
+INITIALIZED_THREE_OFFICIAL_MODELS

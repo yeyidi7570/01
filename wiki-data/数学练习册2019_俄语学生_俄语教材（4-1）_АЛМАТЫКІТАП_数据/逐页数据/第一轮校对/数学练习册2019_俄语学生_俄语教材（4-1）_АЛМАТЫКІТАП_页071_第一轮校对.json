@@ -1,0 +1,45 @@
+{
+  "page": 71,
+  "corrections": {
+    "4": "скорость, время, расстояние.",
+    "9": "v"
+  },
+  "additions": [
+    {
+      "bbox": [
+        340,
+        609,
+        390,
+        638
+      ],
+      "text": "t =",
+      "reason": "Суреттегі бос формуланың бастапқы таңбалары OCR-де түсіп қалған."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        90,
+        420,
+        290,
+        693
+      ],
+      "transcription": "S\n:   :\nv · t",
+      "reason": "Үшбұрыштағы үстіңгі S, бөлу белгілері және төменгі v · t тура көшірілді.",
+      "source_line_ids": [
+        "8",
+        "11",
+        "12"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      71
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "regions": {
+    "24": [
+      [
+        70,
+        310,
+        850,
+        388
+      ]
+    ],
+    "8": [
+      [
+        75,
+        655,
+        836,
+        697
+      ]
+    ],
+    "33": [
+      [
+        102,
+        285,
+        424,
+        321
+      ]
+    ],
+    "34": [
+      [
+        407,
+        617,
+        781,
+        657
+      ]
+    ],
+    "37": [
+      [
+        112,
+        105,
+        428,
+        132
+      ]
+    ],
+    "45": [
+      [
+        108,
+        180,
+        884,
+        212
+      ]
+    ],
+    "50": [
+      [
+        85,
+        117,
+        852,
+        153
+      ]
+    ],
+    "56": [
+      [
+        45,
+        740,
+        228,
+        1080
+      ]
+    ],
+    "65": [
+      [
+        116,
+        339,
+        899,
+        374
+      ]
+    ],
+    "80": [
+      [
+        40,
+        225,
+        860,
+        430
+      ]
+    ]
+  },
+  "reason": "Primary final render/source comparison found faint or clipped native font fitting in these localized source text areas. Exact source ink retained, with existing literal Unicode text; no original/OCR modification. Complete colored number labels and overlapping physical text rows retain whole source objects, not clipped OCR fragments."
+}

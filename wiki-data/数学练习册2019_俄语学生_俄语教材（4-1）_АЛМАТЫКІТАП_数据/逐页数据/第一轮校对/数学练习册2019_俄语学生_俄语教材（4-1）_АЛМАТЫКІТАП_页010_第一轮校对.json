@@ -1,0 +1,48 @@
+{
+  "page": 10,
+  "corrections": {
+    "2": "меньше числа 100 003;",
+    "7": "№"
+  },
+  "additions": [
+    {
+      "bbox": [
+        816,
+        1110,
+        841,
+        1138
+      ],
+      "text": "9",
+      "reason": "Бет саны OCR-де жоқ."
+    }
+  ],
+  "math_regions": [
+    {
+      "bbox": [
+        51,
+        822,
+        860,
+        1098
+      ],
+      "transcription": "№ | Я могу\n1. |\n2. |\n3. |\n4. |",
+      "reason": "Кесте ұяшықтары мен бос жауап орындары сақталды.",
+      "source_line_ids": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      10
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "page": 72,
+  "corrections": {
+    "3": "Выбери выражение, соответствующее чертежу. Отметь.",
+    "4": "v = 24 км/ч",
+    "5": "t = 4 ч",
+    "6": "S = ?",
+    "7": "24 · 4"
+  },
+  "additions": [],
+  "math_regions": [
+    {
+      "bbox": [
+        178,
+        737,
+        759,
+        821
+      ],
+      "transcription": "v | t | S\n58 км/ч | 6 ч | ? км",
+      "reason": "Кесте ұяшықтарының орналасуы сақталды.",
+      "source_line_ids": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "review": {
+    "round": 1,
+    "reviewer_type": "AI",
+    "source_images_directly_viewed": true,
+    "viewed_pages": [
+      72
+    ]
+  }
+}
