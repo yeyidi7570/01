@@ -1,0 +1,59 @@
+{
+  "tests": [
+    {
+      "test": "additive_commit_preserves_default_index_HEAD_and_existing_blob",
+      "passed": true,
+      "files_verified": 99
+    },
+    {
+      "test": "second_prepare_does_not_overwrite_local_files",
+      "passed": true,
+      "rejection": "Destination exists locally; preserve it and investigate"
+    },
+    {
+      "test": "destination_already_in_remote_base_rejected",
+      "passed": true,
+      "rejection": "Destination now exists in base; stop"
+    },
+    {
+      "test": "wrong_origin_rejected",
+      "passed": true,
+      "rejection": "origin differs from explicitly requested repository"
+    },
+    {
+      "test": "stale_visual_report_rejected",
+      "passed": true,
+      "rejection": "Visual declaration absent or for another PDF"
+    },
+    {
+      "test": "mismatched_final_revision_rejected",
+      "passed": true,
+      "rejection": "PDF and exported final OCR are different revisions"
+    },
+    {
+      "test": "modified_prepared_pdf_rejected",
+      "passed": true,
+      "rejection": "Git filter, stale snapshot or blob mismatch: 数学练习册2019_俄语学生_俄语教材（4-4）_АЛМАТЫКІТАП_OCR.pdf"
+    },
+    {
+      "test": "credential_candidate_stops_with_path_only",
+      "passed": true,
+      "rejection": "Possible sensitive information; STOP, inspect privately; paths only: ['synthetic_secret.txt']"
+    },
+    {
+      "test": "push_without_session_authorization_stops_before_network",
+      "passed": true,
+      "rejection": "Publish only when authorized by current user/session; pass --publish-authorized once authorization exists"
+    },
+    {
+      "test": "missing_source_image_detected",
+      "passed": true,
+      "rejection": "Checksum manifest incomplete or has extra stale files"
+    }
+  ],
+  "all_passed": true,
+  "network_calls": 0,
+  "real_repository_modified": false,
+  "new_remote_commits": 0,
+  "note": "Local fixtures test fail-closed safeguards; historical real push evidence is separate."
+}

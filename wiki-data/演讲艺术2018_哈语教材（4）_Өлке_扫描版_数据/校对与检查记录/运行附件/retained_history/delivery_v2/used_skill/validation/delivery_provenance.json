@@ -1,0 +1,97 @@
+{
+  "historical_source_book": "数学练习册2019_俄语学生_俄语教材（4-4）_АЛМАТЫКІТАП",
+  "historical_commit": "15bebff46f1d09b15e5cbe6d81361c3aa71d5726",
+  "sources": [
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/render_book.py",
+      "packaged_path": "references/historical/ru4/render_book.py",
+      "sha256": "84d76ca88cfdcd1877b3fdcab870cbab0347771228d41611ff3935f9b005e1bb",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/finish_pdf.py",
+      "packaged_path": "references/historical/ru4/finish_pdf.py",
+      "sha256": "65137d0b8475de9af3f785c1789760c7242a39ee9719aad852e4528462b233e8",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/select_graphics.py",
+      "packaged_path": "references/historical/ru4/select_graphics.py",
+      "sha256": "a8112b37fcc2b175229cd5f64466fe602ad6003f2a41f5e244fb7ff3c917a95e",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/prepare_publication.py",
+      "packaged_path": "references/historical/ru4/prepare_publication.py",
+      "sha256": "9832c494f42e6c15bf0224140ad385684bb1850654fcc60c3a7aa0e9274899a3",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/publish_scoped.py",
+      "packaged_path": "references/historical/ru4/publish_scoped.py",
+      "sha256": "51a9dec5dbe44b0fd3be44274f15c66d5b54d07d21b74ca7d941da2aaa33ae2d",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/verify_commit.py",
+      "packaged_path": "references/historical/ru4/verify_commit.py",
+      "sha256": "a5e63427dc8b58882d76d412fb854b2d84c9be2f338d289bae0362d486326552",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/verify_remote.py",
+      "packaged_path": "references/historical/ru4/verify_remote.py",
+      "sha256": "1c26b6db5fbb0dd8bf870761ac8642c0d42b960cf3424144b67361ae4d877152",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/check_answer_lines.py",
+      "packaged_path": "references/historical/ru4/check_answer_lines.py",
+      "sha256": "a5ba8fc09e2d74576975d98d18a8eb6149eaf72f0868dae96f18189b0019d826",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/record_visual_validation.py",
+      "packaged_path": "references/historical/ru4/record_visual_validation.py",
+      "sha256": "ca7533275026aa0f5df299df919cfbd57ae398353cb9baa5b4746bd486f70848",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/activate_refined_candidate.py",
+      "packaged_path": "references/historical/ru4/activate_refined_candidate.py",
+      "sha256": "8c76e5e1a3655ec5b583f49d3609241d108154b687c527a4ba345b41863bd311",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/archive_evidence.py",
+      "packaged_path": "references/historical/ru4/archive_evidence.py",
+      "sha256": "f56a41de240315a7c158e04f94f216593c4dd12ecee84cc0ededcb21647184fc",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/dataset_README.md",
+      "packaged_path": "references/historical/ru4/dataset_README.md",
+      "sha256": "c0ff1e812a1415a47bc834e3dda1c778848f603ea810e83c78054e5d9dc256a5",
+      "role": "Historical executed book-specific reference; do not execute unchanged for a new book."
+    },
+    {
+      "original_path": "/workspace/ocr_restore/runtime_helpers/kazakh_reference2012_work/render_book.py",
+      "packaged_path": "references/historical/runtime_helpers/kazakh_reference2012_work/render_book.py",
+      "sha256": "6efa5925ae6dcee9870d86969f239340e5d0652e3a33ed89d2342bb7b8206f09",
+      "role": "Historical helper source; portable module below extracts only functions actually used."
+    },
+    {
+      "original_path": "/workspace/ocr_restore/runtime_helpers/math2023p2_work/rebuild.py",
+      "packaged_path": "references/historical/runtime_helpers/math2023p2_work/rebuild.py",
+      "sha256": "51bee652b5101b3701e6e078c02e6fb34efa91fe95a9ef0b3442de278965ab88",
+      "role": "Historical helper source; portable module below extracts only functions actually used."
+    },
+    {
+      "original_path": "/workspace/workbook2019ru4_ocr_work/check_review_geometry.py",
+      "packaged_path": "references/historical/ru4/check_review_geometry.py",
+      "sha256": "6133b2bf813f0b38ef2e3275caabf5da3defb2561477199bbb6ff8395383f016",
+      "role": "Historical executed raw-ID/geometry check; portable counterpart is parameterized."
+    }
+  ],
+  "scope": "Existing execution evidence copied, not new OCR, human confirmation, or a new publication."
+}

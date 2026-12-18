@@ -1,0 +1,20 @@
+{
+  "source_and_v3_pages_directly_compared": [
+    4,
+    16,
+    32,
+    37,
+    38,
+    49,
+    53,
+    54,
+    60,
+    75
+  ],
+  "heuristic_checked": 2326,
+  "low_coverage_candidates": 80,
+  "diagnosis": "Faint source rounded frames and form/separator rules lost contrast; candidates also include redundant line detections. Source-viewed exact positions repaired with26vectorpaths; citation mixedfont block retained locally.",
+  "source_untouched": true,
+  "raw_and_final_untouched": true,
+  "v4_resume": "First vector drawing placement ran before page creation; halted at16 without output for16. Corrected insertion after PDF page creation; resumed16–84. Prior1–15 unaffected by vector branch except source citation crop already rendered from unchanged config."
+}

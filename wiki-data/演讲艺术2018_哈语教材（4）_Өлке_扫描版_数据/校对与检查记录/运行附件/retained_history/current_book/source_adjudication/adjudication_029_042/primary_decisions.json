@@ -1,0 +1,72 @@
+{
+  "L038:18": {
+    "text": "• Сау басына сақина тілеп.",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "a"
+  },
+  "L031:20": {
+    "text": "– Аязды қыс",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "L032:13": {
+    "text": "– Бармаймын. Үлкенмін деп, жұмсай бересің, шананы да үнемі мен",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "L038:0": {
+    "text": "– Менің қазіргі талқыға салып отырған тәртіпсіз-",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "L040:16": {
+    "text": "Көп хайуан таласып: «Біз көреміз, біз көреміз», – деп тұрғанда, ең",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "L042:18": {
+    "text": "6. – Менің қымбаттыларым! Бәрің қандай әдемі, сұлу, шыдамдысың-",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "R030:math_regions": {
+    "regions": [
+      {
+        "bbox": [
+          160,
+          312,
+          1034,
+          600
+        ],
+        "text": "СӨЗ | ШАРТТЫ БЕЛГІЛЕР | ЛОГИКАЛЫҚ ЕКПІН\nДауыс құбылысы (екпін) | баяу | жеңді | | жеңді\n | жылдам | | | жеңді\nДауыс қаттылығы | күшею | | | жеңді\nДауыс мәнері (үн) | өзгеру | | | жеңді\nБуынға бөліп айту: | жең-ді",
+        "source_line_ids": [
+          "4",
+          "5",
+          "3",
+          "6",
+          "7",
+          "9",
+          "10",
+          "8",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "21",
+          "19",
+          "20",
+          "22",
+          "24",
+          "23"
+        ],
+        "reason": "Primary enlarged original table: literal printed words only. Nontext dotted/wavy/angled voice marks and merged-cell layout retained as original graphic, not replaced with invented prose descriptions."
+      }
+    ],
+    "reason": "Primary compared entire source region and explicit source IDs; all independent proposals retained separately.",
+    "selected_proposal": "primary_literal_table"
+  }
+}

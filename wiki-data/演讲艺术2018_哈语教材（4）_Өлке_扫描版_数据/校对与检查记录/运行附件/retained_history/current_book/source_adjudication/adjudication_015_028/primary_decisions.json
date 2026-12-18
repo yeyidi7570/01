@@ -1,0 +1,95 @@
+{
+  "L023:7": {
+    "text": "Буырқанып бұрсанды,",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "a"
+  },
+  "L023:30": {
+    "text": "Туған жердің аңдарын.",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "a"
+  },
+  "L027:3": {
+    "text": "ашып / әбден сұр болған, / соғымнан сақтаған шеке, / жамбас, / басқа",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "a"
+  },
+  "L018:36": {
+    "text": "– 16 –",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "L020:31": {
+    "text": "– 18 –",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "L023:16": {
+    "text": "Шоршып кетіп барады.",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "L026:14": {
+    "text": "// – Ұзын кідіріс",
+    "reason": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning.",
+    "selected_proposal": "b"
+  },
+  "R020:additions": {
+    "regions": [
+      {
+        "bbox": [
+          590,
+          602,
+          626,
+          622
+        ],
+        "text": "...",
+        "source_line_ids": [],
+        "reason": "Direct source-based literal transcription in original geometry; no answers added."
+      },
+      {
+        "bbox": [
+          590,
+          826,
+          626,
+          846
+        ],
+        "text": "...",
+        "source_line_ids": [],
+        "reason": "Direct source-based literal transcription in original geometry; no answers added."
+      },
+      {
+        "bbox": [
+          590,
+          1307,
+          626,
+          1327
+        ],
+        "text": "...",
+        "source_line_ids": [],
+        "reason": "Direct source-based literal transcription in original geometry; no answers added."
+      }
+    ],
+    "reason": "Primary compared entire source region and explicit source IDs; all independent proposals retained separately.",
+    "selected_proposal": "a"
+  },
+  "R026:math_regions": {
+    "regions": [
+      {
+        "bbox": [
+          238,
+          982,
+          950,
+          1025
+        ],
+        "text": "━ / ━ // ━ // ━ /// – Кідірістердің арасы",
+        "source_line_ids": [
+          "16"
+        ],
+        "reason": "Direct source-based literal transcription in original geometry; no answers added."
+      }
+    ],
+    "reason": "Primary compared entire source region and explicit source IDs; all independent proposals retained separately.",
+    "selected_proposal": "b"
+  }
+}

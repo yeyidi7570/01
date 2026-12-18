@@ -1,0 +1,275 @@
+{
+  "page": 68,
+  "pdf_page_number": 68,
+  "width": 1168,
+  "height": 1639,
+  "lines": [
+    {
+      "id": "0",
+      "text": "2. Төмендегі жол белгілері нені білдіреді? Әрқайсысының тұсына жаз.",
+      "bbox": [
+        90,
+        97,
+        902,
+        134
+      ],
+      "poly": [
+        [
+          90,
+          97
+        ],
+        [
+          902,
+          99
+        ],
+        [
+          902,
+          134
+        ],
+        [
+          90,
+          132
+        ]
+      ],
+      "score": 0.9951965808868408,
+      "raw_text": "2. Төмендегі жол белгілері нені білдіреді? Әрқайсысының тұсына жаз.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "",
+      "bbox": [
+        149,
+        444,
+        208,
+        507
+      ],
+      "poly": [
+        [
+          149,
+          447
+        ],
+        [
+          204,
+          444
+        ],
+        [
+          208,
+          504
+        ],
+        [
+          153,
+          507
+        ]
+      ],
+      "score": 0.46419844031333923,
+      "raw_text": "+",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "",
+      "bbox": [
+        408,
+        453,
+        457,
+        513
+      ],
+      "poly": [
+        [
+          408,
+          461
+        ],
+        [
+          446,
+          453
+        ],
+        [
+          457,
+          505
+        ],
+        [
+          418,
+          513
+        ]
+      ],
+      "score": 0.19291743636131287,
+      "raw_text": "Yg",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "* Тағы қандай жол белгілерін білесің, есіңе түсіріп көр. Жаңадан жол белгілерін",
+      "bbox": [
+        96,
+        989,
+        1006,
+        1022
+      ],
+      "poly": [
+        [
+          96,
+          989
+        ],
+        [
+          1006,
+          989
+        ],
+        [
+          1006,
+          1022
+        ],
+        [
+          96,
+          1022
+        ]
+      ],
+      "score": 0.9796364903450012,
+      "raw_text": "* Тағы қандай жол белгілерін білесің, есіңе түсіріп көр. Жаңадан жол белгілерін",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "ойлап тап. Суретін сал.",
+      "bbox": [
+        122,
+        1023,
+        389,
+        1050
+      ],
+      "poly": [
+        [
+          122,
+          1023
+        ],
+        [
+          389,
+          1023
+        ],
+        [
+          389,
+          1050
+        ],
+        [
+          122,
+          1050
+        ]
+      ],
+      "score": 0.9923424124717712,
+      "raw_text": "ойлап тап. Суретін сал.",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "6",
+      "text": "",
+      "bbox": [
+        928,
+        1086,
+        991,
+        1151
+      ],
+      "poly": [
+        [
+          928,
+          1134
+        ],
+        [
+          973,
+          1086
+        ],
+        [
+          991,
+          1103
+        ],
+        [
+          945,
+          1151
+        ]
+      ],
+      "score": 0.12214332073926926,
+      "raw_text": "S",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        995,
+        1107,
+        1008,
+        1263
+      ],
+      "poly": [
+        [
+          996,
+          1107
+        ],
+        [
+          1008,
+          1107
+        ],
+        [
+          1007,
+          1263
+        ],
+        [
+          995,
+          1263
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "7",
+      "text": "– 66 –",
+      "bbox": [
+        510,
+        1475,
+        586,
+        1504
+      ],
+      "poly": [
+        [
+          510,
+          1475
+        ],
+        [
+          586,
+          1475
+        ],
+        [
+          586,
+          1504
+        ],
+        [
+          510,
+          1504
+        ]
+      ],
+      "score": 0.7522644996643066,
+      "raw_text": "— 66 -",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary source-scan reviewer",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "ac476a9e835d4fe6f1048add4615b2153fe895a80901d85cbc626b1420dabde1"
+  }
+}

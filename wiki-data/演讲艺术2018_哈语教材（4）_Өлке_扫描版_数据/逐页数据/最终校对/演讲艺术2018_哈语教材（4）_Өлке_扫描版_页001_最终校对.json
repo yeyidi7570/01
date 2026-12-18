@@ -1,0 +1,244 @@
+{
+  "page": 1,
+  "pdf_page_number": 1,
+  "width": 1168,
+  "height": 1639,
+  "lines": [
+    {
+      "id": "0",
+      "text": "",
+      "bbox": [
+        412,
+        91,
+        735,
+        250
+      ],
+      "poly": [
+        [
+          412,
+          91
+        ],
+        [
+          735,
+          91
+        ],
+        [
+          735,
+          250
+        ],
+        [
+          412,
+          250
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "",
+      "bbox": [
+        649,
+        187,
+        659,
+        197
+      ],
+      "poly": [
+        [
+          649,
+          192
+        ],
+        [
+          654,
+          187
+        ],
+        [
+          659,
+          192
+        ],
+        [
+          654,
+          197
+        ]
+      ],
+      "score": 0.2205885797739029,
+      "raw_text": "–",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "Шешендік",
+      "bbox": [
+        186,
+        1379,
+        741,
+        1474
+      ],
+      "poly": [
+        [
+          188,
+          1379
+        ],
+        [
+          741,
+          1390
+        ],
+        [
+          739,
+          1474
+        ],
+        [
+          186,
+          1463
+        ]
+      ],
+      "score": 0.648004949092865,
+      "raw_text": "ШешенДк",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "өнер",
+      "bbox": [
+        754,
+        1397,
+        991,
+        1464
+      ],
+      "poly": [
+        [
+          754,
+          1397
+        ],
+        [
+          991,
+          1397
+        ],
+        [
+          991,
+          1464
+        ],
+        [
+          754,
+          1464
+        ]
+      ],
+      "score": 0.6937628984451294,
+      "raw_text": "OHEP",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "–сынып",
+      "bbox": [
+        474,
+        1512,
+        753,
+        1579
+      ],
+      "poly": [
+        [
+          476,
+          1512
+        ],
+        [
+          753,
+          1519
+        ],
+        [
+          751,
+          1579
+        ],
+        [
+          474,
+          1572
+        ]
+      ],
+      "score": 0.4313235580921173,
+      "raw_text": "-с66",
+      "review_decision": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning."
+    },
+    {
+      "id": "5",
+      "text": "",
+      "bbox": [
+        957,
+        1556,
+        983,
+        1563
+      ],
+      "poly": [
+        [
+          957,
+          1556
+        ],
+        [
+          983,
+          1556
+        ],
+        [
+          983,
+          1563
+        ],
+        [
+          957,
+          1563
+        ]
+      ],
+      "score": 0.0,
+      "raw_text": "",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "add_1",
+      "text": "4",
+      "bbox": [
+        430,
+        1487,
+        475,
+        1567
+      ],
+      "source_line_ids": [],
+      "source_graphic": true,
+      "origin": "main_source_reviewed_region",
+      "poly": [
+        [
+          430,
+          1487
+        ],
+        [
+          475,
+          1487
+        ],
+        [
+          475,
+          1567
+        ],
+        [
+          430,
+          1567
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary source-scan reviewer",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "ac476a9e835d4fe6f1048add4615b2153fe895a80901d85cbc626b1420dabde1"
+  }
+}

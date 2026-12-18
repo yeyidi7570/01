@@ -1,0 +1,213 @@
+{
+  "page": 3,
+  "pdf_page_number": 3,
+  "width": 1168,
+  "height": 1639,
+  "lines": [
+    {
+      "id": "0",
+      "text": "М. Кулькенов, К. Ерешева",
+      "bbox": [
+        321,
+        138,
+        737,
+        185
+      ],
+      "poly": [
+        [
+          321,
+          144
+        ],
+        [
+          737,
+          138
+        ],
+        [
+          737,
+          180
+        ],
+        [
+          322,
+          185
+        ]
+      ],
+      "score": 0.855977475643158,
+      "raw_text": "M. Кулькенов, К. Ерешева",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "1",
+      "text": "ШЕШЕНДІК ӨНЕР",
+      "bbox": [
+        207,
+        419,
+        909,
+        515
+      ],
+      "poly": [
+        [
+          207,
+          422
+        ],
+        [
+          908,
+          419
+        ],
+        [
+          909,
+          512
+        ],
+        [
+          207,
+          515
+        ]
+      ],
+      "score": 0.9484687447547913,
+      "raw_text": "ШЕШЕНДІК ӨНЕР",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "2",
+      "text": "4-сынып",
+      "bbox": [
+        435,
+        751,
+        683,
+        827
+      ],
+      "poly": [
+        [
+          438,
+          751
+        ],
+        [
+          683,
+          759
+        ],
+        [
+          681,
+          827
+        ],
+        [
+          435,
+          819
+        ]
+      ],
+      "score": 0.9304653406143188,
+      "raw_text": "4-сынып",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "3",
+      "text": "АЛМАТЫ",
+      "bbox": [
+        526,
+        1337,
+        590,
+        1362
+      ],
+      "poly": [
+        [
+          526,
+          1337
+        ],
+        [
+          590,
+          1337
+        ],
+        [
+          590,
+          1362
+        ],
+        [
+          526,
+          1362
+        ]
+      ],
+      "score": 0.9529862403869629,
+      "raw_text": "АЛМАТЫ",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    },
+    {
+      "id": "4",
+      "text": "өлке",
+      "bbox": [
+        531,
+        1360,
+        583,
+        1377
+      ],
+      "poly": [
+        [
+          531,
+          1362
+        ],
+        [
+          582,
+          1360
+        ],
+        [
+          583,
+          1375
+        ],
+        [
+          532,
+          1377
+        ]
+      ],
+      "score": 0.5453996658325195,
+      "raw_text": "олкe",
+      "review_decision": "Primary directly inspected full original and enlarged disputed line. Preserve printed letters, punctuation, case and spacing; do not normalize by meaning."
+    },
+    {
+      "id": "5",
+      "text": "БАСПАСЫ",
+      "bbox": [
+        539,
+        1370,
+        576,
+        1384
+      ],
+      "poly": [
+        [
+          539,
+          1370
+        ],
+        [
+          576,
+          1370
+        ],
+        [
+          576,
+          1384
+        ],
+        [
+          539,
+          1384
+        ]
+      ],
+      "score": 0.6674009561538696,
+      "raw_text": "ACIAC",
+      "review_decision": "two_AI_rounds_agree_not_human_confirmation"
+    }
+  ],
+  "provenance": {
+    "engine": "PP-OCRv5",
+    "detection": "PP-OCRv5_mobile_det",
+    "recognition": "cyrillic_PP-OCRv5_mobile_rec",
+    "language": "kk-Cyrl",
+    "paddleocr_version": "3.7.0",
+    "paddlepaddle_version": "3.2.2"
+  },
+  "math_regions": [],
+  "uncertainties": [],
+  "review": {
+    "rounds": 2,
+    "reviewer_type": "AI",
+    "main_reviewer": "Codex primary source-scan reviewer",
+    "main_adjudication": "source_scan_comparison",
+    "source_preserved": true,
+    "human_confirmation_status": "not_recorded",
+    "input_fingerprint": "ac476a9e835d4fe6f1048add4615b2153fe895a80901d85cbc626b1420dabde1"
+  }
+}

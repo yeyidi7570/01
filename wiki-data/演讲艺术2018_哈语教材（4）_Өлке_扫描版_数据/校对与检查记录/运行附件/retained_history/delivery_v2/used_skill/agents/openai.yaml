@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材 OCR 与 GitHub 完整交付"
+  short_description: "复用原图，PP-OCRv5与独立校对、PDF重建、受权上传和远端字节核验"
+  default_prompt: "使用 $textbook-ocr。先核对本轮教材、范围、已有成果和任务边界；保留原图与原始OCR，实际完成两轮独立校对、PDF重建和逐页验收。用户已授权发布时，只新增本书到指定GitHub仓库，验证远端文件和实际下载后提供链接；未授权或仅维护Skill时不发布。不修改Wiki、Base、KLP或其他教材。"
